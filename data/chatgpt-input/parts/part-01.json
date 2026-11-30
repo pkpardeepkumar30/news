@@ -1,49 +1,16 @@
 {
   "task": "Review every supplied part, discover the most consequential events from the supplied evidence, cluster related reports, assign the best-fit broad news category dynamically and produce up to 150 processed stories using schema/processed-news.schema.json. The final portfolio must contain at least five well-supported stories in every category. Treat social attention as a discovery signal rather than verification. More than half of the final stories must originate with independent, local or social discovery, using the first source in each story as the discovery source; established outlets may account for no more than half.",
-  "prepared_at": "2026-11-29T22:47:18.958981+00:00",
-  "input_count": 429,
+  "prepared_at": "2026-11-30T08:37:00.529336+00:00",
+  "input_count": 456,
   "supplied_count": 200,
   "source_mix": {
-    "independent_social": 115,
-    "established_or_other": 85,
+    "independent_social": 142,
+    "established_or_other": 58,
     "independent_social_majority_required": true
   },
   "part": 1,
   "part_count": 5,
   "items": [
-    {
-      "raw_id": "173e96ac04c7ce70e2",
-      "title": "Chhattisgarh: किसान करेंगे चरणबद्ध आंदोलन, आदान राशि बढ़ाने की मांग; धान खरीदी और रकबा कटौती पर होगा प्रदर्शन",
-      "url": "https://theruralpress.in/agriculture/farmers-to-launch-phased-agitation/",
-      "summary": "Farmers will stage a phased protest: रविवार 29 नवम्बर को आज कलेक्ट्रेट गार्डन रायपुर में प्रदेश के विभिन्न किसान संगठन (संयुक्त किसान मोर्चा ) के प्रतिनिधियों का आवश्यक बैठक सम्पन्न हुई जिसकी संयुक्त रूप से अध्यक्षता तेजराम विद्रोही प्रदेश अध्यक्ष भारतीय किसान यूनियन (टिकैत), जनकलाल ठाकुर पूर्व विधायक एव संरक्षक जिला किसान संघ बालोद और […]",
-      "published_at": "Sun, 29 Nov 2026 16:27:56 +0000",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-rural-press",
-        "name": "The Rural Press",
-        "type": "local",
-        "selection_group": "independent_social",
-        "ownership": "SSB Media House"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "local"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "Protests": 9
-        },
-        "candidate_categories": [
-          "Protests"
-        ]
-      }
-    },
     {
       "raw_id": "10445f78ea24e9e679",
       "title": "Anganwadi Workers Protest in Chhattisgarh: छत्तीसगढ़ में आंगनबाड़ी कार्यकर्ताओं का प्रदर्शन, थाली बजाकर और काली साड़ी पहनकर जताया विरोध, जानें क्या है मांग",
@@ -78,6 +45,62 @@
           "Protests"
         ]
       }
+    },
+    {
+      "raw_id": "4ecfb8615f150c5595",
+      "title": "Karnataka ASHA workers call off 13-day protest after government’s written assurance",
+      "url": "https://www.thenewsminute.com/karnataka/karnataka-asha-workers-call-off-13-day-protest-after-governments-written-assurance",
+      "summary": "ASHA workers in Karnataka on Sunday, November 29, called off their 13-day round-the-clock protest at Freedom Park after the State government issued a written assurance confirming a Rs 2,000 increase in their monthly honorarium from January 1, 2027. The decision came after the Chief Minister’s Office issued an official communication to the Principal Secretary of the Health and Family Welfare Department, directing the department to initiate the process of enhancing the monthly honorarium by Rs 2,000 on priority. However, several other demands remain unresolved. These include retirement benefits, mobile phones to access the government's health-related app, and at least three months of paid leave with honorarium and incentives for workers undergoing treatment for serious illnesses. The development followed a meeting between Chief Minister DK Shivakumar and representatives of the Karnataka Joint ASHA Workers' Association on Saturday, during which he announced that the State government's monthly contribution to their honorarium would be increased from Rs 5,000 to Rs 7,000. Although the delegation that met the Chief Minister initially said the agitation would be withdrawn, workers at Free",
+      "published_at": "Mon, 30 Nov 2026 07:42:21 +0000",
+      "image_url": "",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-news-minute",
+        "name": "The News Minute",
+        "type": "local",
+        "selection_group": "independent_social",
+        "ownership": "Independent regional digital newsroom"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 40,
+        "observed_report_count": 2,
+        "distinct_source_count": 2,
+        "distinct_source_types": [
+          "local",
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "2 distinct source desks report a similar event; includes local or independent reporting",
+        "category_candidate_scores": {
+          "Protests": 5,
+          "States & Local": 1,
+          "Economy & Employment": 4,
+          "Society, Rights & Justice": 1,
+          "Environment, Health & Science": 1
+        },
+        "candidate_categories": [
+          "Economy & Employment",
+          "Environment, Health & Science",
+          "Protests",
+          "Society, Rights & Justice",
+          "States & Local"
+        ]
+      },
+      "related_reports": [
+        {
+          "title": "ASHA workers in Karnataka call off 13-day agitation after written assurance on honorarium hike",
+          "url": "https://www.thehindu.com/news/cities/bangalore/asha-workers-in-karnataka-call-off-13-day-agitation-after-written-assurance-on-honorarium-hike/article71757456.ece",
+          "source": {
+            "id": "the-hindu-national",
+            "name": "The Hindu — National",
+            "type": "mainstream",
+            "selection_group": "established",
+            "ownership": "The Hindu Group"
+          },
+          "social_attention": null
+        }
+      ]
     },
     {
       "raw_id": "835675326855ec5e08",
@@ -286,6 +309,39 @@
       }
     },
     {
+      "raw_id": "9c9576f2631c31e893",
+      "title": "Manipur: Thousands of displaced people rally for safe return home",
+      "url": "https://eastmojo.com/manipur/2026/11/30/manipur-thousands-of-displaced-people-rally-for-safe-return-home/",
+      "summary": "Imphal: Mangaleima, a four-month-old baby girl, was among the youngest participants at a mass rally in Imphal on Sunday, where thousands of internally displaced persons (IDPs) demanded their immediate and safe return to their homes. Mangaleima’s family is originally from Napat in Bishnupur district. They were forced to flee their home after ethnic violence erupted […] The post Manipur: Thousands of displaced people rally for safe return home appeared first on EastMojo .",
+      "published_at": "Mon, 30 Nov 2026 05:48:14 +0000",
+      "image_url": "",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "eastmojo",
+        "name": "EastMojo",
+        "type": "local",
+        "selection_group": "independent_social",
+        "ownership": "Independent regional digital publication"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "local"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "Protests": 1
+        },
+        "candidate_categories": [
+          "Protests"
+        ]
+      }
+    },
+    {
       "raw_id": "5d5629cd0d7b441f45",
       "title": "India A vs UAE, Asia Cup Rising Stars 2026: वैभव सूर्यवंशी ने फिर बनाया रिकॉर्ड, 52 गेंदों में दोहरा शतक लगाकर सबको चौंकाया",
       "url": "https://khabarlahariya.org/india-a-vs-uae-asia-cup-rising-stars-2026-vaibhav-suryavanshi-sets-another-record-stuns-everyone-by-smashing-a-double-century-off-just-52-balls/",
@@ -387,20 +443,20 @@
       }
     },
     {
-      "raw_id": "5fb97b29f24e2289f6",
-      "title": "Parliament March: A Sea of Youth Took to Delhi Streets!",
-      "url": "https://www.newsclick.in/parliament-march-sea-youth-took-delhi-streets",
-      "summary": "After facing lathi-charge and teargas, the protesters declared that their struggle would continue until their demands were met and Pradhan resigned.",
-      "published_at": "Tue, 21 Jul 2026 12:43:00 +0530",
-      "image_url": "",
+      "raw_id": "0a45f387e559d4751c",
+      "title": "Supreme Court allows Hockey India elections on December 5",
+      "url": "https://www.barandbench.com/news/litigation/supreme-court-clears-december-5-hockey-india-elections-sets-aside-orissa-high-court-stay",
+      "summary": "The Supreme Court recently cleared the deck for the Hockey India elections scheduled for December 5, setting aside interim orders of the Orissa High Court that had stayed the electoral process [ Hockey India vs. Hockey Association of Odisha & Ors. ]. In an order passed on November 28, a bench of Justices KV Viswanathan and Arun Palli set aside the interim orders of the Orissa High Court that had stayed the electoral process. The apex court lamented that \"even the national sport has been dragged into litigation\" and disposed off parallel writ petitions pending before both the Orissa and Delhi High Courts so that players can compete without administrative uncertainty. \"We hope and trust that the sport which has brought so much fame to the nation, is not dragged into litigation and the players play with a free mind and bring greater glory to the nation,\" the Bench observed. Justices KV Viswanathan and Arun Palli The dispute arose after Hockey India notified its election calendar on September 29 under former Deputy Election Commissioner Sudhir Tripathi, scheduling polling for December 5 ahead of the December 31 deadline mandated by the Union Sports Ministry and the International Hockey",
+      "published_at": "Mon, 30 Nov 2026 13:12:52 +0530",
+      "image_url": "https://cf-images.assettype.com/barandbench/2026-11-30/nig8adkv/66E8B545-7DFD-4E6E-B530-52DC157F1B8E.PNG",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
-        "id": "newsclick",
-        "name": "Newsclick",
+        "id": "bar-and-bench",
+        "name": "Bar & Bench",
         "type": "independent",
         "selection_group": "independent_social",
-        "ownership": "Independent digital news publication"
+        "ownership": "Legal news publication"
       },
       "selection_signals": {
         "dynamic_rank_score": 20,
@@ -412,10 +468,55 @@
         "social_attention_score": 0,
         "rationale": "includes local or independent reporting",
         "category_candidate_scores": {
-          "Protests": 1
+          "Politics & Elections": 6,
+          "Society, Rights & Justice": 1,
+          "Sports": 6,
+          "International & Geopolitics": 1
         },
         "candidate_categories": [
-          "Protests"
+          "International & Geopolitics",
+          "Politics & Elections",
+          "Society, Rights & Justice",
+          "Sports"
+        ]
+      }
+    },
+    {
+      "raw_id": "a21c13c28205330d58",
+      "title": "Supreme Court stays Kolkata Municipal Corporation elections until Calcutta HC decides validity of delimitation",
+      "url": "https://www.barandbench.com/news/supreme-court-stays-kolkata-municipal-corporation-elections-until-calcutta-hc-decides-validity-of-delimitation",
+      "summary": "The Supreme Court on Monday restrained the West Bengal State Election Commission (SEC) from notifying the Kolkata Municipal Corporation (KMC) elections until the Calcutta High Court decides on a pending challenge to a delimitation exercise that increased the number of wards in KMC. The High Court had on November 6 passed an interim order , directing that KMC elections should not be held based on the redrawn wards until a petition challenging the validity of the delimitation exercise is decided. A delimitation notification issued in September proposed to increase the number of civic wards in KMC from 144 to 209. The High Court's interim order has been challenged by the West Bengal government before the Supreme Court. The top court today stayed the polls. \"The observations/findings in the impugned order (High Court interim order) shall not be treated as final or binding on the parties in the proceedings. The interim direction given in paragraph 71 of the order stands modified. The State Election Commission is restrained from issuing a notification for the election to the Kolkata Municipal Corporation till the disposal of the writ petition before the High Court challenging the delimit",
+      "published_at": "Mon, 30 Nov 2026 11:58:13 +0530",
+      "image_url": "https://cf-images.assettype.com/barandbench/2026-03-23/t5suknk8/Karnataka-copy.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "bar-and-bench",
+        "name": "Bar & Bench",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Legal news publication"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "independent"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "Politics & Elections": 6,
+          "Governance & Administration": 1,
+          "States & Local": 4,
+          "Society, Rights & Justice": 1
+        },
+        "candidate_categories": [
+          "Governance & Administration",
+          "Politics & Elections",
+          "Society, Rights & Justice",
+          "States & Local"
         ]
       }
     },
@@ -519,37 +620,37 @@
       }
     },
     {
-      "raw_id": "348c4a9164d79ad624",
-      "title": "Kadapa registers 77.66% polling in second phase of gram panchayat elections",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/kadapa-registers-7766-polling-in-second-phase-of-gram-panchayat-elections/article71758208.ece",
-      "summary": "Most polling stations witnessed brisk turnout right from the start, as voters stayed in the queue lines until the end to cast votes",
-      "published_at": "Sun, 29 Nov 2026 21:43:50 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/26hgxs/article71758374.ece/alternates/LANDSCAPE_1200/10215_29_11_2026_21_12_35_1_WHATSAPPIMAGE2026_11_29AT84651PM.JPEG",
+      "raw_id": "cfff77e25f7ec6cf01",
+      "title": "Live blog: Delimitation debate intensifies as DMK backs Bill",
+      "url": "https://www.thenewsminute.com/blog/parliament-special-session-delimitation-debate-intensifies-as-dmk-backs-bill",
+      "summary": "The special Parliamentary sitting convened to discuss the delimitation Bill is underway in the Lok Sabha. The sitting will discuss three Constitutions amendment bills, including the Constitution (One Hundred and Thirty-Second Amendment) Bill of 2026, which proposes the expansion of the Lok Sabha strength to 850, 50% increase in seats of all states and Union Territories, and delimitation of constituencies based on the latest Census. The delimitation Bill proposes a 50% increase in the number of Lok Sabha and Legislative Assembly seats in all states and UTs. The Union government has presented the delimitation exercise as necessary to implement the 33% reservation for women guaranteed in the Constitution (One Hundred and Twenty Eighth Amendment) Act of 2023. Criticisms and accusations have intensified across party lines, after a last-minute outreach effort from the Congress and the rest of the INDIA bloc failed to change the DMK’s stance to now support the delimitation Bill. Follow this Live Blog for updates regarding the discussions in the Lok Sabha. Union Law Minister Arjun Ram Meghwal reintroduces three Bills in the Lok Sabha with the House’s permission: the Constitution (132nd Ame",
+      "published_at": "Mon, 30 Nov 2026 07:25:13 +0000",
+      "image_url": "https://cf-images.assettype.com/thenewsminute/2023-11/97cfd223-8f20-41d1-8002-4176a26a952d/Modi_looking_at_Parliament_.jpg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
+        "id": "the-news-minute",
+        "name": "The News Minute",
+        "type": "local",
+        "selection_group": "independent_social",
+        "ownership": "Independent regional digital newsroom"
       },
       "selection_signals": {
-        "dynamic_rank_score": 16,
+        "dynamic_rank_score": 20,
         "observed_report_count": 1,
         "distinct_source_count": 1,
         "distinct_source_types": [
-          "mainstream"
+          "local"
         ],
         "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
+        "rationale": "includes local or independent reporting",
         "category_candidate_scores": {
-          "Politics & Elections": 5,
-          "States & Local": 4
+          "Politics & Elections": 1,
+          "Governance & Administration": 7
         },
         "candidate_categories": [
-          "Politics & Elections",
-          "States & Local"
+          "Governance & Administration",
+          "Politics & Elections"
         ]
       }
     },
@@ -558,7 +659,7 @@
       "title": "Spain vote in an election dominated by housing issues and potential far-right gains",
       "url": "https://www.thehindu.com/news/international/spain-vote-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains/article71757302.ece",
       "summary": "Turnout reached 68.1% ‌by 6 p.m. (1700 GMT), up from ‌53.1% recorded at the same time during ‌the previous ‌national ⁠ballot in July ⁠2023",
-      "published_at": "Mon, 30 Nov 2026 00:09:46 +0530",
+      "published_at": "Mon, 30 Nov 2026 06:57:40 +0530",
       "image_url": "https://th-i.thgim.com/public/incoming/3pddzm/article71757312.ece/alternates/LANDSCAPE_1200/2026-11-29T091602Z_1692081982_RC2KXOAJ52FD_RTRMADP_3_SPAIN-ELECTION.JPG",
       "suggested_category": "International & Geopolitics",
       "priority_discovery": false,
@@ -694,12 +795,12 @@
       }
     },
     {
-      "raw_id": "7d2a4690c11b77c7e1",
-      "title": "China says ‘reunification' cannot be stopped, after Taiwan election",
-      "url": "https://www.thehindu.com/news/international/china-says-reunification-cannot-be-stopped-after-taiwan-election/article71756917.ece",
-      "summary": "China views democratically governed Taiwan as its own territory and has never renounced the use of force to bring the island under its control. Taiwan’s government ‌rejects Beijing’s territorial claims",
-      "published_at": "Sun, 29 Nov 2026 10:04:12 +0530",
-      "image_url": "https://th-i.thgim.com/public/news/international/wcso25/article71756923.ece/alternates/LANDSCAPE_1200/China-Taiwan.jpg",
+      "raw_id": "509738487911d12e3f",
+      "title": "Spain's conservative leader Feijoo mum on coalition plans after election win",
+      "url": "https://www.thehindu.com/news/international/spains-conservative-leader-feijoo-mum-on-coalition-plans-after-election-win/article71759638.ece",
+      "summary": "The Socialist Party ​of Prime Minister Pedro Sanchez ⁠came second and Mr. Sanchez has conceded defeat.",
+      "published_at": "Mon, 30 Nov 2026 11:15:39 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/7x53jo/article71759663.ece/alternates/LANDSCAPE_1200/2026-11-29T233808Z_532794581_RC2YXOAEKOOT_RTRMADP_3_SPAIN-ELECTION.JPG",
       "suggested_category": "International & Geopolitics",
       "priority_discovery": false,
       "source": {
@@ -729,12 +830,12 @@
       }
     },
     {
-      "raw_id": "3c9b3fae9b8a68d078",
-      "title": "Taiwan votes in local elections as China sends warplanes, lambastes Taipei candidate",
-      "url": "https://www.thehindu.com/news/international/taiwan-votes-in-key-local-elections-as-china-looks-on/article71753506.ece",
-      "summary": "The main race to watch is for the Taipei mayorship, where Chiang ‌has faced a stiff challenge from Shen, an academic-turned-lawmaker and an expert on China’s information warfare",
-      "published_at": "Sat, 28 Nov 2026 10:01:57 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/mupmcb/article71753509.ece/alternates/LANDSCAPE_1200/Taiwan_Election_73887.jpg",
+      "raw_id": "c75cedb7561419c28f",
+      "title": "Spain election results: Europe loses its loudest left-wing leader as Pedro Sanchez defeated",
+      "url": "https://www.thehindu.com/news/international/spain-election-results-pedro-sanchez-defeated-europe-loses-its-loudest-left-wing-leader-as/article71758886.ece",
+      "summary": "The Socialists lost to the People’s Party (PP), which is expected to form ​a coalition with Vox; there are only three centre-left EU heads of government remaining: Denmark’s Frederiksen, Lithuania’s Mindaugas Sinkevicius and Malta’s Robert ⁠Abela",
+      "published_at": "Mon, 30 Nov 2026 10:08:23 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/irhqdg/article71758891.ece/alternates/LANDSCAPE_1200/2026-11-29T222935Z_812720146_RC2YXOA8J3P8_RTRMADP_3_SPAIN-ELECTION.JPG",
       "suggested_category": "International & Geopolitics",
       "priority_discovery": false,
       "source": {
@@ -764,90 +865,125 @@
       }
     },
     {
-      "raw_id": "efada1a5e3a35f3658",
-      "title": "Bluenami – Republican rout in midterm election",
-      "url": "https://www.thehindu.com/news/international/us-elections/bluenami-republican-rout-in-midterm-election/article71697862.ece",
-      "summary": "Democrats now control Congress, and Trump must deal with them on prices, immigration and the Iran war; the presidential veto limits what they can change and neither party has a clear leader for 2028",
-      "published_at": "Fri, 27 Nov 2026 19:13:12 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/wkoqyb/article71731215.ece/alternates/LANDSCAPE_1200/AFP_D7A44LW.jpg",
-      "suggested_category": "International & Geopolitics",
+      "raw_id": "2a7823ed27565d6bd0",
+      "title": "Raipur ED Raid: फूड अफसर के नाम राइस मिल और कई फैक्ट्रियां! रायपुर के भनपुरी में तड़के 5 बजे ED की दबिश",
+      "url": "https://theruralpress.in/chhattisgarh/raipur-ed-raid-food-officer-bhupendra-mishra-bhanpuri-rice-mill-properties-investigation/",
+      "summary": "Raipur ED Raid Bhupendra Mishra: रायपुर के भनपुरी इलाके में सोमवार, 30 नवंबर की सुबह प्रवर्तन निदेशालय (ED) ने खाद्य विभाग के अधिकारी भूपेंद्र मिश्रा के घर छापेमारी की। सुबह करीब 5 बजे पहुंची टीम में लगभग 10 अधिकारी शामिल हैं। जांच के दौरान अधिकारी आवास के भीतर दस्तावेज खंगाल रहे हैं और भूपेंद्र मिश्रा […]",
+      "published_at": "Mon, 30 Nov 2026 05:16:02 +0000",
+      "image_url": "",
+      "suggested_category": "",
       "priority_discovery": false,
       "source": {
-        "id": "the-hindu-international",
-        "name": "The Hindu - International",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
+        "id": "the-rural-press",
+        "name": "The Rural Press",
+        "type": "local",
+        "selection_group": "independent_social",
+        "ownership": "SSB Media House"
       },
       "selection_signals": {
-        "dynamic_rank_score": 16,
+        "dynamic_rank_score": 20,
         "observed_report_count": 1,
         "distinct_source_count": 1,
         "distinct_source_types": [
-          "mainstream"
+          "local"
         ],
         "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
+        "rationale": "includes local or independent reporting",
         "category_candidate_scores": {
-          "Politics & Elections": 4,
-          "International & Geopolitics": 8
+          "Governance & Administration": 4
         },
         "candidate_categories": [
-          "International & Geopolitics",
-          "Politics & Elections"
+          "Governance & Administration"
         ]
       }
     },
     {
-      "raw_id": "cc9fecb3f197145976",
-      "title": "Supreme Court clears way for Hockey India elections, restores Odisha’s membership",
-      "url": "https://www.thehindu.com/news/national/supreme-court-clears-way-for-hockey-india-election-on-december-5-sets-aside-orissa-hc-orders/article71754025.ece",
-      "summary": "A Bench of Justices K.V. Viswanathan and Arun Palli, while setting aside the Orissa HC orders staying the elections, also directed continuation of Hockey Odisha as a permanent member and recalled the two show-cause notices issued to it",
-      "published_at": "Sat, 28 Nov 2026 18:41:53 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/1148xs/article71754030.ece/alternates/LANDSCAPE_1200/iStock-2207778462.jpg",
-      "suggested_category": "Sports",
+      "raw_id": "4693633b49d2e22e8e",
+      "title": "Allahabad High Court bars BCI from granting approvals to new law colleges after June 15 each year",
+      "url": "https://www.barandbench.com/news/litigation/allahabad-high-court-bars-bci-from-granting-approvals-to-new-law-colleges-after-june-15-each-year",
+      "summary": "The Allahabad High Court has directed the Bar Council of India (BCI) not to grant affiliation approvals to new law colleges/ Centres of Legal Education after June 15 of each year, clarifying that any nod issued past the deadline will take effect only from the next academic session [ R J Law College vs State of UP & Ors. ]. A Bench of Justice Saurabh Shyam Shamshery passed the order on November 27 while closing petitions filed by R J Law College, Aligarh, and Maharshi College of Law, Kaushambi. The two colleges challenged the refusal of the Raja Mahendra Pratap Singh University, Aligarh, and Prof Rajendra Singh (Rajju Bhaiya) University, Prayagraj, to allow their first-year five-year BA LLB students to register for first-semester exams scheduled for December 2026 and January 2027. Under Rule 10 of the BCI’s Rules of Legal Education, 2008, institutions must complete a mandatory 18 weeks of classes (at least 30 class hours per week) per semester before exams can be held. Because the BCI granted affiliation approvals to both colleges on October 22, 2026, the mandatory 18-week period counted strictly from the approval date cannot conclude before March 2027. Holding that the crisis resul",
+      "published_at": "Mon, 30 Nov 2026 12:14:49 +0530",
+      "image_url": "https://cf-images.assettype.com/barandbench/2026-07-22/olidp2cp/DELHI-WEB-PAGE-1600x900-copy.jpg",
+      "suggested_category": "",
       "priority_discovery": false,
       "source": {
-        "id": "the-hindu-sport",
-        "name": "The Hindu - Sport",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
+        "id": "bar-and-bench",
+        "name": "Bar & Bench",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Legal news publication"
       },
       "selection_signals": {
-        "dynamic_rank_score": 16,
+        "dynamic_rank_score": 20,
         "observed_report_count": 1,
         "distinct_source_count": 1,
         "distinct_source_types": [
-          "mainstream"
+          "independent"
         ],
         "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
+        "rationale": "includes local or independent reporting",
         "category_candidate_scores": {
-          "Politics & Elections": 4,
-          "Sports": 12
+          "Governance & Administration": 4,
+          "Society, Rights & Justice": 4
         },
         "candidate_categories": [
-          "Politics & Elections",
+          "Governance & Administration",
+          "Society, Rights & Justice"
+        ]
+      }
+    },
+    {
+      "raw_id": "2c7683a0977cbe8312",
+      "title": "Tata Trusts vs. Tata Sons: Thirteen Senior Advocates, four law firms battle it out in Bombay High Court",
+      "url": "https://www.barandbench.com/news/tata-trusts-vs-tata-trusts-thirteen-senior-advocates-three-law-firms-battle-it-out-in-bombay-high-court",
+      "summary": "Thirteen senior advocates addressed the Bombay High Court for over three hours on November 27 in the governance dispute between the Tata Trusts and Tata Sons. [Sir Dorabji Tata Trust v. Tata Sons Pvt Ltd & Ors. and connected suit] The suits before the High Court were filed by Tata Trusts challenging the September 17 board resolution of Tata Sons reappointing N Chandrasekaran as its executive chairman. The suits have raised dispute over the interpretation of Articles 104B and 121 of the Articles of Association of Tata sons. Justice Abhay Ahuja on Friday refused to stay Tata Sons' November 30 board meeting, directing that any decisions taken remain subject to the petitions' outcome. Justice Abhay Ahuja The following are the lawyers who appeared in the matter for various parties: Sir Dorabji Tata Trust and Ratan D Tata Trust Law Firm: Cyril Amarchand Mangaldas Senior Advocates: Abhishek Manu Singhvi and Aspi Chinoy Counsel: Avishkar Singhvi, Uday Bhatia, Vivek Kumar Singh and Rohaan Cama CAM Team: Cyril Shroff, Indranil Deshmukh, Gathi Prakash, Nidhi Asher, Aishwarya Gupta, Shivani Varade,Chandni Turakhiya, Vidushi Trivedi, Harshit Jindal, Anusha Sarkar and Keshav Menon Senior advocat",
+      "published_at": "Sun, 29 Nov 2026 17:49:32 +0530",
+      "image_url": "https://cf-images.assettype.com/barandbench/2026-11-29/44k3et2g/ChatGPT-Image-29-Nov-2026-172655.png",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "bar-and-bench",
+        "name": "Bar & Bench",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Legal news publication"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "independent"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "Governance & Administration": 4,
+          "Society, Rights & Justice": 1,
+          "Sports": 1
+        },
+        "candidate_categories": [
+          "Governance & Administration",
+          "Society, Rights & Justice",
           "Sports"
         ]
       }
     },
     {
-      "raw_id": "31e0757ff0926d6ec0",
-      "title": "DMK Delimitation Bill Support: परिसीमन बिल, नहीं माने स्टालिन, बोले- ‘सरकार का साथ देने के अलावा कोई विकल्प नहीं’",
-      "url": "https://theruralpress.in/national/dmk-to-support-delimitation-bill-mk-stalin-meets-sonia-rahul-gandhi-congress-setback/",
-      "summary": "DMK Delimitation Bill Support: संसद के विशेष सत्र से ठीक पहले परिसीमन विधेयक (Delimitation Bill) को लेकर विपक्षी गठबंधन ‘इंडिया’ में बड़ी दरार सामने आई है। इस बिल के विरोध में डीएमके (DMK) को साथ लाने की कांग्रेस की तमाम कोशिशें नाकाम साबित हुई हैं। तमिलनाडु के डीएमके प्रमुख एमके स्टालिन ने स्पष्ट कर दिया […]",
-      "published_at": "Sun, 29 Nov 2026 13:58:44 +0000",
-      "image_url": "",
+      "raw_id": "13fb131a93bb8e4dba",
+      "title": "Bengaluru police inspect 1,154 spas, issue 91 notices in citywide drive",
+      "url": "https://www.thenewsminute.com/karnataka/bengaluru-police-inspect-1154-spas-issue-91-notices-in-citywide-drive",
+      "summary": "The Bengaluru City Police inspected 1,154 massage parlours and spa establishments across the city and detected 11 violations during a special enforcement drive on Saturday, November 28. Police issued notices to 91 establishments for various compliance-related lapses under the Karnataka Public Safety (Measures) Enforcement Act. The drive was conducted across the five police commissionerates and the Anti-Rowdy Squad following the initiative of Home Minister Priyank Kharge to ensure these establishments operate in a safe and legally compliant environment. The inspections focused on compliance with safety requirements, including CCTV installation and footage storage, adherence to Standard Operating Procedures (SOPs) prescribed by the Health Department, and verification of the employment and visa status of foreign nationals working at these establishments. Police also sought to identify organised criminal activities allegedly operating through spas and massage parlours. Of the 1,154 establishments inspected, the Central Division checked 112, detected four violations and issued four notices. The North Division inspected 250 establishments and issued 26 notices, while the East Division ch",
+      "published_at": "Mon, 30 Nov 2026 04:42:26 +0000",
+      "image_url": "https://cf-images.assettype.com/thenewsminute/2026-11-30/jdyqt0iv/b46b197c-c83a-4e8c-aea5-9974dfa31b74.jpg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
-        "id": "the-rural-press",
-        "name": "The Rural Press",
+        "id": "the-news-minute",
+        "name": "The News Minute",
         "type": "local",
         "selection_group": "independent_social",
-        "ownership": "SSB Media House"
+        "ownership": "Independent regional digital newsroom"
       },
       "selection_signals": {
         "dynamic_rank_score": 20,
@@ -858,380 +994,416 @@
         ],
         "social_attention_score": 0,
         "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "Governance & Administration": 4
-        },
-        "candidate_categories": [
-          "Governance & Administration"
-        ]
-      }
-    },
-    {
-      "raw_id": "a4b8dc4a09fee985ee",
-      "title": "‘कट्टाबोम्मन’ बनाम ‘एट्टाप्पन’: स्टालिन के इस पोस्ट के बाद चेन्नई में जुटे विपक्षी दिग्गज, जानें क्या हुई बात",
-      "url": "https://theruralpress.in/national/delimitation-bill-opposition-meeting-chennai-rahul-sonia-kharge-meet-mk-stalin-dmk-stand/",
-      "summary": "MK Stalin Opposition Leaders Chennai Meeting Delimitation Bill: चेन्नई में रविवार, 29 नवंबर को परिसीमन विधेयक को लेकर विपक्षी राजनीति में अहम हलचल देखने को मिली। कांग्रेस अध्यक्ष मल्लिकार्जुन खरगे के नेतृत्व में सोनिया गांधी, राहुल गांधी और पश्चिम बंगाल की पूर्व मुख्यमंत्री ममता बनर्जी समेत विपक्षी नेताओं के प्रतिनिधिमंडल ने तमिलनाडु के पूर्व मुख्यमंत्री […]",
-      "published_at": "Sun, 29 Nov 2026 12:24:08 +0000",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-rural-press",
-        "name": "The Rural Press",
-        "type": "local",
-        "selection_group": "independent_social",
-        "ownership": "SSB Media House"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "local"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "Governance & Administration": 1
-        },
-        "candidate_categories": [
-          "Governance & Administration"
-        ]
-      }
-    },
-    {
-      "raw_id": "32c4074db1220083ad",
-      "title": "Last push before vote: INDIA bloc leaders to meet on November 30 on Delimitation Bills",
-      "url": "https://www.thehindu.com/news/national/last-push-before-vote-india-bloc-leaders-to-meet-on-november-30-on-delimitation-bills/article71757971.ece",
-      "summary": "Opposition leaders meet on the morning of November 30 to assess numbers, finalise strategy and mount a 'credible fight' against the Constitution (132nd Amendment) Bill, 2026",
-      "published_at": "Sun, 29 Nov 2026 21:55:42 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/9pej59/article71758397.ece/alternates/LANDSCAPE_1200/20261129515L.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Governance & Administration": 5
-        },
-        "candidate_categories": [
-          "Governance & Administration"
-        ]
-      }
-    },
-    {
-      "raw_id": "ec056c396ecd632221",
-      "title": "INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills",
-      "url": "https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece",
-      "summary": "Sharad Pawar makes no commitment; Rahul Gandhi, in a cryptic comment after the meeting, says “It’s all good”",
-      "published_at": "Mon, 30 Nov 2026 02:04:06 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/hhlghr/article71758681.ece/alternates/LANDSCAPE_1200/20261129533L.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Governance & Administration": 4
-        },
-        "candidate_categories": [
-          "Governance & Administration"
-        ]
-      }
-    },
-    {
-      "raw_id": "3ad3ab9cf14d7b206f",
-      "title": "Find courage to withstand pressure: Rohit Pawar urges Supriya Sule to oppose delimitation Bill",
-      "url": "https://www.thehindu.com/news/national/maharashtra/do-not-support-delimitation-bill-rohit-tells-sule-says-bjp-sympathisers-in-ncp-sp-pushing-move/article71758071.ece",
-      "summary": "In the letter addressed to Supriya Sule, the Karjat-Jamkhed MLA said there is widespread resentment among party workers against the Bill",
-      "published_at": "Mon, 30 Nov 2026 02:02:31 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/pdcwhl/article71758088.ece/alternates/LANDSCAPE_1200/PTI02_23_2026_000108B.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
           "Governance & Administration": 4,
-          "Economy & Employment": 1
+          "Economy & Employment": 1,
+          "Environment, Health & Science": 2
         },
         "candidate_categories": [
           "Economy & Employment",
-          "Governance & Administration"
-        ]
-      }
-    },
-    {
-      "raw_id": "fdc98819a71f68eda3",
-      "title": "Delimitation Bill updates: Fight is on, says Rahul Gandhi ahead of Parliament special session",
-      "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
-      "summary": "Sharad Pawar gave no commitment after Opposition leaders met him; Supriya Sule, Mr. Pawar’s daughter, was not present and updated her WhatsApp status to ‘Delhi’ after the meet",
-      "published_at": "Mon, 30 Nov 2026 01:00:54 +0530",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Governance & Administration": 4
-        },
-        "candidate_categories": [
-          "Governance & Administration"
-        ]
-      }
-    },
-    {
-      "raw_id": "b44fbabff221435577",
-      "title": "INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/india-blocs-outreach-fails-stalin-says-dmk-has-no-option-but-to-support-delimitation-bill/article71757894.ece",
-      "summary": "The support of the DMK’s 22 Lok Sabha MPs and eight Rajya Sabha members, is crucial for the passage of the Bill",
-      "published_at": "Mon, 30 Nov 2026 00:38:25 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/i4r58c/article71758067.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-11-29%20at%2019.57.55.jpeg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Governance & Administration": 4
-        },
-        "candidate_categories": [
-          "Governance & Administration"
-        ]
-      }
-    },
-    {
-      "raw_id": "373e6ea884bc7f4dae",
-      "title": "Support for the Delimitation Bill is ‘betrayal’: Uddhav Thackeray",
-      "url": "https://www.thehindu.com/news/cities/mumbai/support-for-the-delimitation-bill-is-betrayal-uddhav-thackeray/article71758255.ece",
-      "summary": "Thackeray urges DMK chief to reconsider, says he is betraying Tamil Nadu; says Sharad Pawar should consider interests of State and country, not just party; Shiv Sena (UBT) whip to MPs includes six who joined Eknath Shinde",
-      "published_at": "Sun, 29 Nov 2026 23:51:08 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/7pzdjh/article71758375.ece/alternates/LANDSCAPE_1200/20261129425L.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Governance & Administration": 4
-        },
-        "candidate_categories": [
-          "Governance & Administration"
-        ]
-      }
-    },
-    {
-      "raw_id": "04a75b91de717ba935",
-      "title": "Delimitation Bills: Keralam Congress MP Sudhakaran discharged from Dubai hospital, to reach Delhi",
-      "url": "https://www.thehindu.com/news/national/kerala/delimitation-bills-keralam-congress-mp-sudhakaran-discharged-from-dubai-hospital-to-reach-delhi/article71758544.ece",
-      "summary": "The Kannur MP is expected to reach Delhi on Monday morning and attend the Parliament session, during which the delimitation Bills are scheduled to be introduced, according to Congress leaders",
-      "published_at": "Sun, 29 Nov 2026 23:33:14 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/krxyc0/article71758572.ece/alternates/LANDSCAPE_1200/6663_20_2_2024_18_35_30_3_SUDHAKARAN06.JPG",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Governance & Administration": 4,
-          "Environment, Health & Science": 4
-        },
-        "candidate_categories": [
           "Environment, Health & Science",
           "Governance & Administration"
         ]
       }
     },
     {
-      "raw_id": "209fb72ae8f49a3a96",
-      "title": "Centre’s clarification has prompted several parties to extend support to Delimitation Bill: Palaniswami",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/centres-clarification-has-prompted-several-parties-to-extend-support-to-delimitation-bill-palaniswami/article71758215.ece",
-      "summary": "The DMK had extended support to the Bill after its demands were accepted by the Centre, says the AIADMK leader",
-      "published_at": "Sun, 29 Nov 2026 22:39:28 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/u8quhq/article71758487.ece/alternates/LANDSCAPE_1200/Palaniswami-seeG3TGRA1AF.3.jpg.jpg",
+      "raw_id": "247eea7df9cfe53e78",
+      "title": "Apeejay Stya & Svran Group appoints Ankit Rustagi as General Counsel",
+      "url": "https://www.barandbench.com/law-firms/corporate/apeejay-stya-svran-group-appoints-ankit-rustagi-as-general-counsel",
+      "summary": "Apeejay Stya & Svran Group has promoted Ankit Rustagi to the position of General Counsel in the Group's pharma vertical. Rustagi is a 2010 graduate of Savitribai Phule Pune University. With close to 15 years of experience, Rustagi shifted from law firms to an in-house role by joining Apeejay Stya & Svran Group in 2023. His expertise includes M&A, General Corporate advisory, Employment laws and regulatory across telecom and pharma verticals. If you would like your Deals, Columns, Press Releases to be published on Bar & Bench, please fill in the form available here .",
+      "published_at": "Mon, 30 Nov 2026 12:51:57 +0530",
+      "image_url": "https://cf-images.assettype.com/barandbench/2026-11-30/1pnsfk77/K-WEB-SITE-copy.jpg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
+        "id": "bar-and-bench",
+        "name": "Bar & Bench",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Legal news publication"
       },
       "selection_signals": {
-        "dynamic_rank_score": 16,
+        "dynamic_rank_score": 20,
         "observed_report_count": 1,
         "distinct_source_count": 1,
         "distinct_source_types": [
-          "mainstream"
+          "independent"
         ],
         "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
+        "rationale": "includes local or independent reporting",
         "category_candidate_scores": {
-          "Governance & Administration": 4
+          "Governance & Administration": 2,
+          "Economy & Employment": 1,
+          "Society, Rights & Justice": 1
         },
         "candidate_categories": [
-          "Governance & Administration"
+          "Economy & Employment",
+          "Governance & Administration",
+          "Society, Rights & Justice"
         ]
       }
     },
     {
-      "raw_id": "6624b1701f97993b1b",
-      "title": "Academics, activists urge DMK, NCP (SP) to oppose Delimitation Bills",
-      "url": "https://www.thehindu.com/news/national/academics-activists-urge-dmk-ncp-sp-to-oppose-delimitation-bills/article71758223.ece",
-      "summary": "The letter cautions the two parties, citing the examples of Assam and Jammu & Kashmir, that gerrymandering done in these two States could be replicated across the country",
-      "published_at": "Sun, 29 Nov 2026 22:08:07 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/qq6xhx/article71758424.ece/alternates/LANDSCAPE_1200/06_CBI_Raid_11_07_Del.jpg",
+      "raw_id": "208e55307548b1d717",
+      "title": "The DPDP regulatory landmine - The case for defensible compliance",
+      "url": "https://www.barandbench.com/law-firms/view-point/the-dpdp-regulatory-landmine-the-case-for-defensible-compliance",
+      "summary": "As organisations rush to comply with the Digital Personal Data Protection Act, 2023 ( Act ) before the regulatory deadline of May 13, 2027, they face a fundamental dilemma. What will the Data Protection Board of India ( Board ), the new regulator, consider as sufficient compliance? An entity may in good faith adopt privacy practices, and still find its approach to consent, retention or security safeguards questioned by the Board. As an organization can unwittingly step on a contravention without knowing where the boundary lay, the Act is a regulatory landmine for management and compliance teams. The missing map - Obligations without an interpretative framework The Act and the rules framed under it ( Rules ) prescribe obligations. However, they are not accompanied with an interpretative framework unlike the General Data Protection Regulation ( GDPR ). Take Article 32 of GDPR and its accompanying recitals, which sets out the factors relevant to assessing security measures. The DPDP framework relies instead on broad expressions such as “appropriate technical and organisational measures” and “reasonable security safeguards”. The Act and Rules prescribe certain requirements, but offer l",
+      "published_at": "Mon, 30 Nov 2026 12:01:54 +0530",
+      "image_url": "https://cf-images.assettype.com/barandbench/2025-10-10/9mrzfj27/ViewPoint-MIddle-Single-Image-copy.jpg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
+        "id": "bar-and-bench",
+        "name": "Bar & Bench",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Legal news publication"
       },
       "selection_signals": {
-        "dynamic_rank_score": 16,
+        "dynamic_rank_score": 20,
         "observed_report_count": 1,
         "distinct_source_count": 1,
         "distinct_source_types": [
-          "mainstream"
+          "independent"
         ],
         "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
+        "rationale": "includes local or independent reporting",
         "category_candidate_scores": {
-          "Governance & Administration": 4
+          "Governance & Administration": 2,
+          "International & Geopolitics": 1
         },
         "candidate_categories": [
-          "Governance & Administration"
+          "Governance & Administration",
+          "International & Geopolitics"
         ]
       }
     },
     {
-      "raw_id": "6c5817754ba826f8b5",
-      "title": "Ambiguity over K. Sudhakaran’s Lok Sabha attendance for Delimitation Bill vote leaves Congress in Keralam on tenterhooks",
-      "url": "https://www.thehindu.com/news/national/kerala/ambiguity-over-k-sudhakarans-lok-sabha-attendance-for-delimitation-bill-vote-leaves-congress-in-keralam-on-tenterhooks/article71758011.ece",
-      "summary": "Though TV channels broadcast images of the Kannur MP leaving a hospital in Dubai on wheelchair, the KPCC is yet to confirm or deny reports that he was heading to New Delhi to take part in the voting. Sudhakaran’s son reportedly said that the hospital authorities had barred the family from meeting the MP.",
-      "published_at": "Sun, 29 Nov 2026 21:27:34 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/p3egx9/article71758341.ece/alternates/LANDSCAPE_1200/Kerala-AssemblyGR9FR4B7C.3.jpg.jpg",
+      "raw_id": "6da02318a60aa8a8dd",
+      "title": "Develop dedicated AI platforms for courts to protect confidentiality: Delhi High Court Justice Pratibha Singh",
+      "url": "https://www.barandbench.com/news/develop-dedicated-ai-platforms-for-courts-to-protect-confidentiality-delhi-high-court-justice-pratibha-singh",
+      "summary": "Delhi High Court Justice Pratibha Singh on Saturday said that courts need dedicated AI platforms to facilitate use of the technology while protecting confidential case material. Confidential judicial files could not be uploaded to publicly available AI platforms and hence, development of dedicated platforms for courts is necessary, she underscored. She was speaking at fifth edition of the India Litigation and Alternative Dispute Resolution (ADR) Symposium at the Taj Mahal Hotel in New Delhi. Speaking at a session titled ‘Can Law Keep Pace With Economic Development?’ Justice Singh warned against relying blindly on artificial intelligence (AI) for legal research. She said AI could assist courts with legal research, document review and administrative work, but could not replace judicial reasoning, empathy and human judgment. She emphasised that AI should remain a tool to assist judges rather than replace their independent judgment. “I do believe that though we need AI platforms as tools for judges, we cannot substitute judges' own wisdom, judges' own empathy, judges' own humane mind with AI,” Justice Singh said. Recounting a GST matter, she said the department had cited four to five j",
+      "published_at": "Mon, 30 Nov 2026 11:00:09 +0530",
+      "image_url": "https://cf-images.assettype.com/barandbench/2021-12/8cfb0641-b7ca-49fb-a2a9-1b18b89f9593/Justice_Pratibha_M_Singh.jpg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
+        "id": "bar-and-bench",
+        "name": "Bar & Bench",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Legal news publication"
       },
       "selection_signals": {
-        "dynamic_rank_score": 16,
+        "dynamic_rank_score": 20,
         "observed_report_count": 1,
         "distinct_source_count": 1,
         "distinct_source_types": [
-          "mainstream"
+          "independent"
         ],
         "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
+        "rationale": "includes local or independent reporting",
         "category_candidate_scores": {
-          "Governance & Administration": 4,
+          "Governance & Administration": 2,
+          "Economy & Employment": 1,
+          "Society, Rights & Justice": 4,
+          "Environment, Health & Science": 1
+        },
+        "candidate_categories": [
+          "Economy & Employment",
+          "Environment, Health & Science",
+          "Governance & Administration",
+          "Society, Rights & Justice"
+        ]
+      }
+    },
+    {
+      "raw_id": "1e596336ac8f6ffd34",
+      "title": "Digital arrest scams: Supreme Court says banks should release frozen funds to victims within 48 hours of refund orders",
+      "url": "https://www.barandbench.com/news/digital-arrest-scams-supreme-court-says-banks-should-release-frozen-funds-to-victims-within-48-hours-of-refund-orders",
+      "summary": "The Supreme Court on Monday directed that money frozen or marked as lien in bank accounts during cyber fraud investigations should be released to the victims of the concerned cyber fraud crimes within 48 hours once competent authorities order the refund/ release of the same. A bench of Justices Joymalya Bagchi and V Mohana said that banks can defer the same only for specific reasons which have to be communicated in writing to the authority passing such refund orders. \"To ensure seamless refund of deposits which have been attached or marked as lien and maintained with banks, we direct the banks concerned to forthwith comply with such directions within 48 hours of communication of such order. Unless the bank would defer the release for specific reasons to be recorded in writing and communicated to the concerned authority,\" the order said. The Court also asked the Reserve Bank of India (RBI) to consider strengthening the proposed bank liability framework to hold financial institutions accountable for lapses in detecting suspicious transactions. Towards this end, it asked the RBI to consider incorporating safeguards concerning identification of suspicious transactions and velocity chec",
+      "published_at": "Mon, 30 Nov 2026 13:48:10 +0530",
+      "image_url": "https://cf-images.assettype.com/barandbench/2026-02-18/ffl4wrnw/Other-HC-WEB-PAGE-1600x900-Copy-Copy-copy.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "bar-and-bench",
+        "name": "Bar & Bench",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Legal news publication"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "independent"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "Governance & Administration": 1,
+          "Society, Rights & Justice": 1
+        },
+        "candidate_categories": [
+          "Governance & Administration",
+          "Society, Rights & Justice"
+        ]
+      }
+    },
+    {
+      "raw_id": "64f840a76441938360",
+      "title": "Supreme Court refuses to entertain plea for safeguards against algorithmic manipulation by social media, AI",
+      "url": "https://www.barandbench.com/news/litigation/supreme-court-refuses-to-entertain-plea-for-safeguards-against-algorithmic-manipulation-by-social-media-ai",
+      "summary": "The Supreme Court on Monday refused to entertain a public interest litigation (PIL) seeking recognition of the right to protect one's thoughts and decisions from manipulation by social media platforms and artificial intelligence [Puneet Bhasin v Union of India & Ors.] . The petition, filed by advocate Puneet Bhasin, argued that online platforms use algorithms to influence what people see, think and choose, often without their knowledge. A bench of Justice Joymalya Bagchi and Justice V Mohana on Monday observed that protecting individuals from such manipulation was an issue of great importance. \"Whenever I am seeking information from any source, be it an AI or a book, it is infringing on my cognitive process and thereby having an impact on the sovereignty. Cognitive process is so interlinked that the very idea of sovereignty is an interdependent one,\" noted Justice Bagchi. However, he said that it was a matter which fell within the policy domain of the government and the Court cannot issue any directions. \"It is beyond our domain to work out a policy,\" Justice Bagchi said. Since Bhasin had already submitted a representation to the Central government on October 18, 2026, the Court as",
+      "published_at": "Mon, 30 Nov 2026 12:28:48 +0530",
+      "image_url": "https://cf-images.assettype.com/barandbench/2022-06/39aeb260-9c22-4f9b-af99-07e3d40cedd5/16.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "bar-and-bench",
+        "name": "Bar & Bench",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Legal news publication"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "independent"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "Governance & Administration": 1,
+          "Society, Rights & Justice": 1,
           "Environment, Health & Science": 1
         },
         "candidate_categories": [
           "Environment, Health & Science",
-          "Governance & Administration"
+          "Governance & Administration",
+          "Society, Rights & Justice"
+        ]
+      }
+    },
+    {
+      "raw_id": "6f34b1ee37ebc9e0f0",
+      "title": "TVS family partition suit: Madras High Court allows Lakshmi Venu to sue Singapore-based brother",
+      "url": "https://www.barandbench.com/news/tvs-family-partition-suit-madras-high-court-allows-lakshmi-venu-to-sue-singapore-based-brother",
+      "summary": "The Madras High Court has allowed Lakshmi Venu to sue her Singapore-based brother in the dispute concerning the partition of the joint family assets of the Venu Srinivasan branch of the TVS family [Lakshmi Venu v. Venu Srinivasan]. Since Sudarshan Venu resides outside the territorial jurisdiction of Madras High Court, a formal permission was required to enable the Court to pass orders against him. The application for the same was listed before Justice Hemant Chandangoudar. He observed that the property in contention are the shares in the companies which are registered in Chennai. \"Cause of action has arisen within the territorial jurisdiction of this court. In light of the above application is allowed,\" the judge said. Justice Hemant Chandangoudar At the heart of the controversy is a 2024 arrangement involving Venu Srinivasan, his wife Mallika Srinivasan and their children - Lakshmi Venu and Sudarshan Venu. While Venu Srinivasan maintains that the arrangement effected a fair division between his children, Lakshmi and Mallika Srinivasan have disputed that claim. They have contended that assigning management roles within the family businesses did not settle their economic interests i",
+      "published_at": "Mon, 30 Nov 2026 12:16:13 +0530",
+      "image_url": "https://cf-images.assettype.com/barandbench/import/2018/11/madras-hc-edited-5.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "bar-and-bench",
+        "name": "Bar & Bench",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Legal news publication"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "independent"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "Governance & Administration": 1,
+          "Economy & Employment": 1,
+          "Society, Rights & Justice": 1
+        },
+        "candidate_categories": [
+          "Economy & Employment",
+          "Governance & Administration",
+          "Society, Rights & Justice"
+        ]
+      }
+    },
+    {
+      "raw_id": "965b920dd619b7e1d0",
+      "title": "VS Sunil Revuri joins Shivashakthi Group of Companies as General Counsel",
+      "url": "https://www.barandbench.com/law-firms/corporate/vs-sunil-revuri-joins-shivashakthi-group-of-companies-as-general-counsel",
+      "summary": "VS Sunil Revuri has joined Shivashakthi Group of Companies as General Counsel. Revuri has close to two decades of experience in corporate legal management, litigation strategy, debt recovery, regulatory compliance, risk management and corporate governance. He has extensive experience in handling complex commercial disputes, litigation and enforcement matters, contract negotiations, regulatory affairs, and strategic legal advisory functions. His expertise spans multiple industries, where he has successfully partnered with business leaders to strengthen governance frameworks, mitigate legal risks, and support business growth. Prior to this, Revuri was a Principal Counsel at KIA India. His previous roles include engagements at TV9 Network, Zee Entertainment Enterprises, Coromandel International Limited, PepsiCo India, and Suguna Foods. In his current role, Revuri will lead the Group's legal and compliance functions, overseeing litigation management, contracts, recoveries, regulatory matters, corporate governance, and enterprise risk management. He will also advise the management on strategic legal, regulatory, and business matters to support the Group's growth objectives. If you would",
+      "published_at": "Mon, 30 Nov 2026 11:16:54 +0530",
+      "image_url": "https://cf-images.assettype.com/barandbench/2026-11-30/tljure0c/K-WEB-SITE-copy.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "bar-and-bench",
+        "name": "Bar & Bench",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Legal news publication"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "independent"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "Governance & Administration": 1,
+          "Economy & Employment": 2,
+          "International & Geopolitics": 1
+        },
+        "candidate_categories": [
+          "Economy & Employment",
+          "Governance & Administration",
+          "International & Geopolitics"
+        ]
+      }
+    },
+    {
+      "raw_id": "4c199cbf5566050902",
+      "title": "42 years after conviction, Allahabad High Court acquits man of rape and murder of 8-year-old girl",
+      "url": "https://www.barandbench.com/news/litigation/42-years-after-conviction-allahabad-high-court-acquits-man-of-rape-and-murder-of-8-year-old-girl",
+      "summary": "The Allahabad High Court recently set aside a 1984 Ghaziabad sessions court judgment that sentenced a man to life imprisonment for the rape and murder of an eight-year-old girl [Brij Pal alias Vedpal vs State of UP]. A Bench of Justices Siddhartha Varma and Jai Krishna Upadhyay noted that there were no eyewitnesses to the crime and no credible \"last seen\" evidence. Justice Siddhartha Varma and Justice Jai Krishan Upadhyay In May 1984, the sessions court had convicted Brij Pal under Sections 302 (murder) and 376 (rape) of the Indian Penal Code, sentencing him to life imprisonment and 10 years’ rigorous imprisonment, respectively. According to the prosecution, in September 1982, the eight-year-old victim had gone to a grove to deliver lunch to her father. Brij Pal, who had also gone there to give food to his father, allegedly followed her back. When the girl failed to return home, a search was launched and her body was recovered the next evening from a sugarcane field, bearing signs of sexual assault and strangulation. Upon examining the record, the High Court noted that there was no direct evidence linking the convict to the crime. While the victim's father saw the appellant walking",
+      "published_at": "Mon, 30 Nov 2026 11:01:07 +0530",
+      "image_url": "https://cf-images.assettype.com/barandbench/2022-09/39f495e3-9ce7-4c7c-adc6-04e731a4f380/13.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "bar-and-bench",
+        "name": "Bar & Bench",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Legal news publication"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "independent"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "Governance & Administration": 1,
+          "Society, Rights & Justice": 1,
+          "Environment, Health & Science": 1
+        },
+        "candidate_categories": [
+          "Environment, Health & Science",
+          "Governance & Administration",
+          "Society, Rights & Justice"
+        ]
+      }
+    },
+    {
+      "raw_id": "3e1b37c32b8b13f10f",
+      "title": "Anagram Partners, Khaitan & Co act on Brookfield's $1.7 billion acquisition of PGP Glass from Blackstone",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/anagram-partners-khaitan-co-act-on-brookfields-17-billion-acquisition-of-pgp-glass-from-blackstone",
+      "summary": "Brookfield Asset Management has acquired PGP Glass Limited, a leading global specialty glass packaging manufacturer, from funds managed by Blackstone Private Equity for $1.7 billion. Anagram Partners advised Brookfield on this acquisition. The transaction team was led by Anchal Dhir (Partner) and Shubham Rastogi (Partner), and comprised Tanmaya Negi (Principal Associate), Varun Kannan (Senior Associate), Swini Khara (Senior Associate), Associates Kripal Ghosh and Sudhanva Bharadwaj. The following provided assistance: Due Diligence: Shubham Rastogi (Partner), Tanmaya Negi (Principal Associate), Varun Kannan (Senior Associate), Swini Khara (Senior Associate), Associates Yashvi M Jain, Aryan Shah, Mayuri Kalelkar, Yashasvi Kanodia, Aditi Sinha, Suroor Chandra and Sudhanva Bharadwaj. W&I policy workstream: Palaq Vora (Partner), Kavya Nagamangala (Associate). Simone Reis (Partner) advised on structuring and acquisition financing along with Rishabh Chhabaria (Senior Associate). Anchal Dhir, Shubham Rastogi, Palaq Vora, Simone Reis Khaitan & Co advised Blackstone on this transaction. The transaction team consisted of Shishir Jose Vayttaden (Partner), Aditi Singhvi (Partner), Atif Ahmed (P",
+      "published_at": "Mon, 30 Nov 2026 12:50:58 +0530",
+      "image_url": "https://cf-images.assettype.com/barandbench/2026-11-27/r7pyz8yp/1000705775.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "bar-and-bench",
+        "name": "Bar & Bench",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Legal news publication"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "independent"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "Economy & Employment": 3,
+          "Sports": 1
+        },
+        "candidate_categories": [
+          "Economy & Employment",
+          "Sports"
+        ]
+      }
+    },
+    {
+      "raw_id": "e74580a74fed6df3ae",
+      "title": "Senior citizens should not be made to repeatedly knock the doors of courts for relief: Bombay High Court",
+      "url": "https://www.barandbench.com/news/senior-citizens-should-not-be-made-to-repeatedly-knock-the-doors-of-courts-for-relief-bombay-high-court",
+      "summary": "Senior citizens should not have to repeatedly knock on court doors over disputes with banks and financial institutions, the Bombay High Court observed on Thursday [ Ashwin Shantilal Khandwala v. RBI & Ors. ]. A Division Bench of Chief Justice Mahesh Chandra Tripathi and Justice Advait M Sethna noted that elderly bank customers often face avoidable hardships due to the apathy shown by banks in dealing with issues raised by such customers. \"Unfortunately, we have come across situations where senior citizens, despite being long standing customers of banks and financial institutions face inconvenience, hardship and apathy in their dealings with these institutions, which can easily be mitigated and in-fact avoided. Despite having placed their life’s hard-earned savings which these institutions are repository of, in this context, they ought not to knock the doors of Courts time and again. This should be the last resort, an exception and not a rule,\" the Bench said in its order of November 26. Chief Justice Mahesh Chandra Tripathi and Justice Advait M Sethna The Bench pointed out that senior citizens are frequently made to run from pillar to post even over issues like KYC validation. It u",
+      "published_at": "Fri, 27 Nov 2026 09:39:36 +0530",
+      "image_url": "https://cf-images.assettype.com/barandbench/2022-07/d05b6ae3-85f5-4439-85a9-9fcb9b0d8120/9.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "bar-and-bench",
+        "name": "Bar & Bench",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Legal news publication"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "independent"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "Governance & Administration": 1,
+          "Economy & Employment": 2,
+          "Society, Rights & Justice": 1
+        },
+        "candidate_categories": [
+          "Economy & Employment",
+          "Governance & Administration",
+          "Society, Rights & Justice"
+        ]
+      }
+    },
+    {
+      "raw_id": "5251f72a34bd4ae1a2",
+      "title": "TVS Dispute: Lakshmi Venu gets Madras HC nod to sue brother Sudarshan Venu",
+      "url": "https://www.thenewsminute.com/tamil-nadu/tvs-dispute-lakshmi-venu-gets-madras-hc-nod-to-sue-brother-sudarshan-venu",
+      "summary": "The Madras High Court on Monday, November 30, granted Lakshmi Venu leave to sue her brother, Sudarshan Venu, in the suit for partition of joint family assets she filed on November 30. The application is a procedural step as Sudarshan, chairman and MD of TVS Motor Co, has been a citizen of Malta since 2018 and, more recently, a citizen of Singapore. With this, the Madras HC can hear the suit against the defendant though he lives outside the court’s territorial limits. Lakshmi is seeking a partition of the joint family assets of the Venu Srinivasan branch of the TVS family, which includes stakes in TVS Motor Company, Sundaram Clayton, TVS Credit Services and TVS Holdings. Before filing the suit , she issued a notice on November 16 asking her father, Venu Srinivasan, who is also chairman of Sundaram Clayton and chairman emeritus of TVS Motor Company, to carry out what she termed a fair and lawful partition. The combined market capitalisation of listed companies TVS Motor Co, Sundaram Clayton and TVS Holdings is estimated to be over Rs 2.3 lakh crore at recent prices. Lakshmi’s mother, Mallika Srinivas, who heads tractor manufacturer TAFE, has said she supports Lakshmi’s right in the f",
+      "published_at": "Mon, 30 Nov 2026 08:10:32 +0000",
+      "image_url": "https://cf-images.assettype.com/thenewsminute/2026-11-25/3uxo4jeb/WhatsApp-Image-2026-11-25-at-13.54.00.jpeg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-news-minute",
+        "name": "The News Minute",
+        "type": "local",
+        "selection_group": "independent_social",
+        "ownership": "Independent regional digital newsroom"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "local"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "Economy & Employment": 2,
+          "Society, Rights & Justice": 1
+        },
+        "candidate_categories": [
+          "Economy & Employment",
+          "Society, Rights & Justice"
         ]
       }
     },
@@ -1262,109 +1434,6 @@
         "rationale": "includes local or independent reporting",
         "category_candidate_scores": {
           "Economy & Employment": 1
-        },
-        "candidate_categories": [
-          "Economy & Employment"
-        ]
-      }
-    },
-    {
-      "raw_id": "47a40b1cad8254b2ba",
-      "title": "The climate risks behind pumped-storage expansion",
-      "url": "https://india.mongabay.com/2026/11/the-climate-risks-behind-pumped-storage-expansion/",
-      "summary": "In June 2005, heavy rainfall triggered a landslide at the site of Maharashtra’s Ghatghar pumped-storage project, then under construction in Thane district. Water, rocks and debris rapidly flowed into the project’s tailrace tunnel, trapping nearly 22 workers. Nearly two decades later, as India seeks to expand renewable energy and build storage capacity, the country is […]",
-      "published_at": "23 Nov 2026 14:27:44 +0000",
-      "image_url": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/11/23120856/pexels-dipinder-rainu-247864103-12435661-scaled-e1795416075233-768x512.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "mongabay-india",
-        "name": "Mongabay India",
-        "type": "independent",
-        "selection_group": "independent_social",
-        "ownership": "Nonprofit environmental journalism publication"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "independent"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "Economy & Employment": 1,
-          "Environment, Health & Science": 4
-        },
-        "candidate_categories": [
-          "Economy & Employment",
-          "Environment, Health & Science"
-        ]
-      }
-    },
-    {
-      "raw_id": "b2f50b85febcb0d457",
-      "title": "Noida: ‘How Can We Run a Household in Rs 10K?’",
-      "url": "https://www.newsclick.in/noida-how-can-we-run-household-rs-10k",
-      "summary": "In this ground report, Newsclick tries to find out why the workers in Noida in UP are protesting and what led to the violence.",
-      "published_at": "Tue, 14 Apr 2026 12:20:19 +0530",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "newsclick",
-        "name": "Newsclick",
-        "type": "independent",
-        "selection_group": "independent_social",
-        "ownership": "Independent digital news publication"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "independent"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "Protests": 1,
-          "Economy & Employment": 1
-        },
-        "candidate_categories": [
-          "Economy & Employment",
-          "Protests"
-        ]
-      }
-    },
-    {
-      "raw_id": "0398ba338b3510ead6",
-      "title": "Creating more blue collared jobs a focus amid AI rise: Labour Minister Vivek Venkataswamy",
-      "url": "https://www.thehindu.com/news/national/telangana/creating-more-blue-collared-jobs-a-focus-amid-ai-rise-labour-minister-vivek-venkataswamy/article71758459.ece",
-      "summary": "",
-      "published_at": "Mon, 30 Nov 2026 01:03:45 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/4uf4i4/article71758700.ece/alternates/LANDSCAPE_1200/_DSC0664.JPG",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Economy & Employment": 8
         },
         "candidate_categories": [
           "Economy & Employment"

@@ -1,7 +1,7 @@
 {
   "task": "Review every supplied part, discover the most consequential events from the supplied evidence, cluster related reports, assign the best-fit broad news category dynamically and produce up to 150 processed stories using schema/processed-news.schema.json. The final portfolio must contain at least five well-supported stories in every category. Treat social attention as a discovery signal rather than verification. More than half of the final stories must originate with independent, local or social discovery, using the first source in each story as the discovery source; established outlets may account for no more than half.",
-  "prepared_at": "2026-12-02T21:44:58.331652+00:00",
-  "input_count": 430,
+  "prepared_at": "2026-12-04T01:14:20.563093+00:00",
+  "input_count": 429,
   "supplied_count": 200,
   "source_mix": {
     "independent_social": 115,
@@ -12,17 +12,52 @@
   "part_count": 5,
   "items": [
     {
-      "raw_id": "5491edbf953d4487fd",
-      "title": "DMK supported delimitation Bill to evade ED cases, alleges Tamil Nadu Law Minister",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-supported-delimitation-bill-to-evade-ed-cases-alleges-tamil-nadu-law-minister/article71768166.ece",
-      "summary": "“We have not asked for fair delimitation. We have asked for no delimitation,” the TVK Minister said",
-      "published_at": "Thu, 03 Dec 2026 00:09:35 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/ifwxoy/article71768207.ece/alternates/LANDSCAPE_1200/2085_27_10_2026_13_29_50_2_CTRNIRMALKUMAR2.JPG",
+      "raw_id": "b2f50b85febcb0d457",
+      "title": "Noida: ‘How Can We Run a Household in Rs 10K?’",
+      "url": "https://www.newsclick.in/noida-how-can-we-run-household-rs-10k",
+      "summary": "In this ground report, Newsclick tries to find out why the workers in Noida in UP are protesting and what led to the violence.",
+      "published_at": "Tue, 14 Apr 2026 12:20:19 +0530",
+      "image_url": "",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
+        "id": "newsclick",
+        "name": "Newsclick",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Independent digital news publication"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "independent"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "Protests": 1,
+          "Economy & Employment": 1
+        },
+        "candidate_categories": [
+          "Economy & Employment",
+          "Protests"
+        ]
+      }
+    },
+    {
+      "raw_id": "44a4544fa7a37b60fa",
+      "title": "Should lower interest rates: Trump after Fed Chair Warsh spoke to him about strong U.S. economy",
+      "url": "https://www.thehindu.com/news/international/should-lower-interest-rates-trump-after-fed-chairwarsh-spoke-to-him-about-strong-us-economy/article71774801.ece",
+      "summary": "The number of Americans filing new claims for unemployment benefits fell last week to the lowest level in 57-1/2 years, the Labor ‌Department said, underscoring the labour market’s ​continued resilience.",
+      "published_at": "Fri, 04 Dec 2026 04:42:19 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/ciqrhh/article71774802.ece/alternates/LANDSCAPE_1200/Trump_19577.jpg",
+      "suggested_category": "International & Geopolitics",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-international",
+        "name": "The Hindu - International",
         "type": "mainstream",
         "selection_group": "established",
         "ownership": "The Hindu Group"
@@ -37,19 +72,56 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Governance & Administration": 8
+          "Economy & Employment": 8,
+          "International & Geopolitics": 8
         },
         "candidate_categories": [
-          "Governance & Administration"
+          "Economy & Employment",
+          "International & Geopolitics"
         ]
       }
     },
     {
-      "raw_id": "58c936d5dfeabc9a0a",
-      "title": "Special Parliament session on delimitation highlights: Rajya Sabha adjourned after late-night debate; PM appeals for unanimity on Bills",
-      "url": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
-      "summary": "In a clear indication that the Bills will be passed without any hurdles, parties like the NCP, AIADMK, BRS, BJD, and YSRCP also promised to support the legislation",
-      "published_at": "Thu, 03 Dec 2026 02:12:29 +0530",
+      "raw_id": "546c40401f6160bbef",
+      "title": "Special squads formed to expose single digit lottery trade in Kozhikode",
+      "url": "https://www.thehindu.com/news/national/kerala/special-squads-formed-to-expose-single-digit-lottery-trade-in-kozhikode/article70127605.ece",
+      "summary": "Action comes in the wake of confidential complaints submitted by the Lottery department furnishing the details of suspected tax evasion and financial loss",
+      "published_at": "Sun, 05 Oct 2025 15:29:54 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/r8b02a/article70127717.ece/alternates/LANDSCAPE_1200/Lottery%20img.jpg",
+      "suggested_category": "States & Local",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-states",
+        "name": "The Hindu - States",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "States & Local": 8,
+          "Economy & Employment": 5
+        },
+        "candidate_categories": [
+          "Economy & Employment",
+          "States & Local"
+        ]
+      }
+    },
+    {
+      "raw_id": "7e19230d052e18445e",
+      "title": "GHMC announces revised schedule for renewal of trade licences for 2027",
+      "url": "https://www.thehindu.com/news/national/telangana/ghmc-announces-revised-schedule-for-renewal-of-trade-licenses-for-2027/article71773891.ece",
+      "summary": "",
+      "published_at": "Fri, 04 Dec 2026 01:17:45 +0530",
       "image_url": "",
       "suggested_category": "",
       "priority_discovery": false,
@@ -70,20 +142,53 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Governance & Administration": 5
+          "Economy & Employment": 4
         },
         "candidate_categories": [
-          "Governance & Administration"
+          "Economy & Employment"
         ]
       }
     },
     {
-      "raw_id": "d02b219217f700c28b",
-      "title": "Andhra plans ‘Nari Shakti’ reception for Modi in Tirupati to thank him for women’s reservation Bill",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-plans-nari-shakti-reception-for-modi-in-tirupati-to-thank-him-for-womens-reservation-bill/article71763603.ece",
-      "summary": "‘Nari Shakti–Harathi’ programme to be organised to thank Prime Minister for women’s reservation legislation",
-      "published_at": "Tue, 01 Dec 2026 11:37:07 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/jg43vj/article71758287.ece/alternates/LANDSCAPE_1200/20261129464L.jpg",
+      "raw_id": "0482e5f131d7991661",
+      "title": "The curse of inflation is universal in Karnataka",
+      "url": "https://www.thehindu.com/news/national/karnataka/the-curse-of-inflation-is-universal-in-karnataka/article71773871.ece",
+      "summary": "From professionals to the working class, pensioners to housewives, and even small traders, the steady rise in the prices of basic commodities is crippling; Bengaluru residents blame both State and Central governments for ignoring inflation",
+      "published_at": "Fri, 04 Dec 2026 00:56:29 +0530",
+      "image_url": "https://th-i.thgim.com/public/news/national/2q6ms8/article71774476.ece/alternates/LANDSCAPE_1200/iStock-1444403867.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Economy & Employment": 4
+        },
+        "candidate_categories": [
+          "Economy & Employment"
+        ]
+      }
+    },
+    {
+      "raw_id": "fe78ab8e545723a4e2",
+      "title": "Andhra Pradesh raises age limit for government jobs to 44 years till 2027: how APPSC compares with Telangana, Kerala and UPSC",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-raises-age-limit-for-government-jobs-to-44-years-till-2027-how-appsc-compares-with-telangana-kerala-and-upsc/article71471544.ece",
+      "summary": "Relaxation for non-uniform posts runs till September 30, 2027; a separate order extends the two-year concession for uniformed services by a year",
+      "published_at": "Wed, 16 Sep 2026 15:40:25 +0530",
+      "image_url": "",
       "suggested_category": "States & Local",
       "priority_discovery": false,
       "source": {
@@ -103,27 +208,27 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Governance & Administration": 5,
-          "States & Local": 8
+          "States & Local": 8,
+          "Economy & Employment": 4
         },
         "candidate_categories": [
-          "Governance & Administration",
+          "Economy & Employment",
           "States & Local"
         ]
       }
     },
     {
-      "raw_id": "a0e028cf6ced2fc15d",
-      "title": "Epstein files Bill heads to Trump's desk after U.S. Senate passage",
-      "url": "https://www.thehindu.com/news/international/epstein-files-bill-heads-to-trumps-desk-after-us-senate-passage/article71770727.ece",
-      "summary": "Two Democratic senators had called on the chamber to take the rare step, ‌called unanimous consent, to approve the legislation",
-      "published_at": "Thu, 03 Dec 2026 00:36:41 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/nily1s/article71770763.ece/alternates/LANDSCAPE_1200/2026-12-02T165939Z_1346193768_RC2RZOAU9KTC_RTRMADP_3_USA-CONGRESS-EPSTEIN.JPG",
-      "suggested_category": "International & Geopolitics",
+      "raw_id": "66bf2f07638bb7a8d6",
+      "title": "Comfort fit for conservancy workers: how three Indian cities are getting the ‘measurements’ right",
+      "url": "https://www.thehindu.com/news/national/comfort-fit-for-conservancy-workers-how-three-indian-cities-are-getting-the-measurements-right/article70705975.ece",
+      "summary": "What does it take to design gloves, masks and uniform that factor in the various challenges faced by workers on the waste beat? Indore, Bengaluru and Pune have an answer",
+      "published_at": "Thu, 05 Mar 2026 12:00:55 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/657p6z/article70705998.ece/alternates/LANDSCAPE_1200/indore1.jpg",
+      "suggested_category": "States & Local",
       "priority_discovery": false,
       "source": {
-        "id": "the-hindu-international",
-        "name": "The Hindu - International",
+        "id": "the-hindu-states",
+        "name": "The Hindu - States",
         "type": "mainstream",
         "selection_group": "established",
         "ownership": "The Hindu Group"
@@ -138,27 +243,27 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Governance & Administration": 5,
-          "International & Geopolitics": 8
+          "States & Local": 8,
+          "Economy & Employment": 4
         },
         "candidate_categories": [
-          "Governance & Administration",
-          "International & Geopolitics"
+          "Economy & Employment",
+          "States & Local"
         ]
       }
     },
     {
-      "raw_id": "5f6566756e5d7670be",
-      "title": "It’s good: expelled JD(U) MLA Anant Singh on Lok Sabha clearing delimitation Bills",
-      "url": "https://www.thehindu.com/news/national/bihar/its-good-expelled-jdu-mla-anant-singh-on-lok-sabha-clearing-delimitation-bills/article71769127.ece",
-      "summary": "An increase in the number of lawmakers ‘would mean more work being done for the people’, the five-term Mokama MLA says",
-      "published_at": "Thu, 03 Dec 2026 02:37:03 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/451z1i/article71770831.ece/alternates/LANDSCAPE_1200/20261202058L.jpg",
-      "suggested_category": "",
+      "raw_id": "1e45ca909d0278c52d",
+      "title": "Education lifts people out of poverty, but doesn’t guarantee quality jobs: data",
+      "url": "https://www.thehindu.com/education/education-lifts-people-out-of-poverty-but-doesnt-guarantee-quality-jobs-data/article71682529.ece",
+      "summary": "New World Bank and PLFS data show that education remains the most important route out of poverty. Yet young graduates are ten times as likely to be unemployed as young people who cannot read.",
+      "published_at": "Thu, 26 Nov 2026 13:07:52 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/wwq86y/article71682610.ece/alternates/LANDSCAPE_1200/DSC4672.jpg",
+      "suggested_category": "Society, Rights & Justice",
       "priority_discovery": false,
       "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
+        "id": "the-hindu-education",
+        "name": "The Hindu - Education",
         "type": "mainstream",
         "selection_group": "established",
         "ownership": "The Hindu Group"
@@ -173,109 +278,12 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Governance & Administration": 4
+          "Economy & Employment": 4,
+          "Society, Rights & Justice": 12
         },
         "candidate_categories": [
-          "Governance & Administration"
-        ]
-      }
-    },
-    {
-      "raw_id": "42ce09193b551e0949",
-      "title": "Special Parliament session on delimitation: Heated debate in Rajya Sabha as it takes up delimitation Bills",
-      "url": "https://www.thehindu.com/news/national/delimitation-bills-special-session-parliament-rajya-sabha-proceedings-december-2-2026/article71768079.ece",
-      "summary": "The Opposition’s attack against the Bills was spearheaded by members of the Congress, the Samajwadi Party and Left parties",
-      "published_at": "Thu, 03 Dec 2026 02:15:53 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/7n2ih9/article71770800.ece/alternates/LANDSCAPE_1200/20261202538L.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Governance & Administration": 4
-        },
-        "candidate_categories": [
-          "Governance & Administration"
-        ]
-      }
-    },
-    {
-      "raw_id": "f6da7f43ae110620eb",
-      "title": "Karnataka to frame law to protect Kannada identity; fresh proposal on State flag to be sent to Centre",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-to-frame-law-to-protect-kannada-identity-fresh-proposal-on-state-flag-to-be-sent-to-centre/article71770653.ece",
-      "summary": "",
-      "published_at": "Thu, 03 Dec 2026 00:56:46 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/8c4htm/article71770713.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-02%20at%2010.46.29.JPEG",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Governance & Administration": 4
-        },
-        "candidate_categories": [
-          "Governance & Administration"
-        ]
-      }
-    },
-    {
-      "raw_id": "50b0ec96ca140e4d0a",
-      "title": "MPs Rashid, Hanifa’s vote for Delimitation Bill evoke surprise; Ruhullah says ‘smart way of deception’",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/mps-rashid-hanifas-vote-for-delimitation-bill-evoke-surprise-ruhullah-sayssmart-way-of-deception/article71770019.ece",
-      "summary": "Confirming that MP Rashid voted in favour of the Bill in the Parliament, former Member of Parliament Aga Syed Ruhullah, who rejected such reports on Tuesday (December 1, 2026), termed it “a smart way of deception”",
-      "published_at": "Wed, 02 Dec 2026 23:24:42 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/rfonr2/article71770659.ece/alternates/LANDSCAPE_1200/04-POLITICS-SGR-03-11-2026.JPG",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Governance & Administration": 4
-        },
-        "candidate_categories": [
-          "Governance & Administration"
+          "Economy & Employment",
+          "Society, Rights & Justice"
         ]
       }
     },
@@ -676,6 +684,175 @@
       }
     },
     {
+      "raw_id": "5b46bf1af7fefbad9f",
+      "title": "Shillong Peak ropeway: Govt to hold fresh talks on December 3",
+      "url": "https://eastmojo.com/meghalaya/2026/12/03/shillong-peak-ropeway-govt-to-hold-fresh-talks-on-december-3/",
+      "summary": "Shillong: The state government will hold another round of discussions with stakeholders on the proposed Shillong Peak Ropeway Project on December 3, with Tourism Minister Paul Lyngdoh hoping the meeting will be the final consultation. The meeting, convened by the Tourism Department in coordination with the Meghalaya Ropeway Development Authority (MRDA), will be held at […] The post Shillong Peak ropeway: Govt to hold fresh talks on December 3 appeared first on EastMojo .",
+      "published_at": "Thu, 03 Dec 2026 08:20:00 +0000",
+      "image_url": "",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "eastmojo",
+        "name": "EastMojo",
+        "type": "local",
+        "selection_group": "independent_social",
+        "ownership": "Independent regional digital publication"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "local"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "States & Local": 1
+        },
+        "candidate_categories": [
+          "States & Local"
+        ]
+      }
+    },
+    {
+      "raw_id": "1f3267a785c9de7633",
+      "title": "Holding panchayat polls in disputed Kotia villages a tough task for Andhra amid Odisha’s resistance",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/holding-panchayat-polls-in-disputed-kotia-villages-a-tough-task-for-andhra-amid-odishas-resistance/article71763695.ece",
+      "summary": "Heavy police protection will be given to polling staff and voters on Wednesday, says Parvathipuram Manyam SP S.V. Madhav Reddy",
+      "published_at": "Tue, 01 Dec 2026 11:50:40 +0530",
+      "image_url": "https://th-i.thgim.com/public/news/national/andhra-pradesh/9jwjxr/article71764109.ece/alternates/LANDSCAPE_1200/Kotiaa.jpg",
+      "suggested_category": "States & Local",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-states",
+        "name": "The Hindu - States",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Politics & Elections": 1,
+          "States & Local": 12
+        },
+        "candidate_categories": [
+          "Politics & Elections",
+          "States & Local"
+        ]
+      }
+    },
+    {
+      "raw_id": "cdf3a44208d11dc555",
+      "title": "Tamil Nadu goes to polls",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-goes-to-polls/article60648165.ece",
+      "summary": "Six months after the State Assembly elections, Tamil Nadu queues up once again to elect representatives to local bodies. Images from the first phase of polls that began on Monday.",
+      "published_at": "Fri, 15 Nov 2024 16:33:11 +0530",
+      "image_url": "",
+      "suggested_category": "States & Local",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-states",
+        "name": "The Hindu - States",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Politics & Elections": 1,
+          "States & Local": 9
+        },
+        "candidate_categories": [
+          "Politics & Elections",
+          "States & Local"
+        ]
+      }
+    },
+    {
+      "raw_id": "71545d806c21a6545a",
+      "title": "Stone Age pottery, tools found near Budili in Sri Sathya Sai district",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/stone-age-pottery-tools-found-near-budili-in-andhras-sri-sathya-sai-district/article71772888.ece",
+      "summary": "Grey ware pottery among the finds points to a Neolithic settlement in the area, according to the Archaeology Department",
+      "published_at": "Thu, 03 Dec 2026 18:54:02 +0530",
+      "image_url": "https://th-i.thgim.com/public/news/national/andhra-pradesh/kx0z04/article71773059.ece/alternates/LANDSCAPE_1200/Full.jpeg",
+      "suggested_category": "States & Local",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-states",
+        "name": "The Hindu - States",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "States & Local": 8
+        },
+        "candidate_categories": [
+          "States & Local"
+        ]
+      }
+    },
+    {
+      "raw_id": "2b96e3585f89fd04ac",
+      "title": "YSRCP backed delimitation on Amit Shah’s word, says Jagan",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-backed-delimitation-on-amit-shahs-word-says-jagan/article71772205.ece",
+      "summary": "Jagan Mohan Reddy says Home Minister Amit Shah assured him in two conversations that no injustice would be done to the southern States",
+      "published_at": "Thu, 03 Dec 2026 13:16:25 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/mruoq6/article71720953.ece/alternates/LANDSCAPE_1200/Fee-reimbursemeGBJGPV7C3.3.jpg.jpg",
+      "suggested_category": "States & Local",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-states",
+        "name": "The Hindu - States",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "States & Local": 8
+        },
+        "candidate_categories": [
+          "States & Local"
+        ]
+      }
+    },
+    {
       "raw_id": "d1c7cdd241962c828e",
       "title": "Even drumsticks are a luxury in Andhra Pradesh now",
       "url": "https://www.thehindu.com/news/national/andhra-pradesh/even-drumsticks-are-a-luxury-in-andhra-pradesh-now/article71750248.ece",
@@ -704,41 +881,6 @@
           "States & Local": 8
         },
         "candidate_categories": [
-          "States & Local"
-        ]
-      }
-    },
-    {
-      "raw_id": "bf3f4eadc12dd60298",
-      "title": "Naidu in Delhi for NDA meeting after Union Cabinet clears delimitation Bill with 50% rise in seats for all States",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-in-delhi-for-nda-meeting-after-union-cabinet-clears-delimitation-bill-with-50-rise-in-seats-for-all-states/article71750067.ece",
-      "summary": "Chandrababu Naidu joins NDA leaders in Delhi ahead of Parliament’s special sitting, as the Union Cabinet’s Bill keeps the present ratio of seats among States until 2051",
-      "published_at": "Fri, 27 Nov 2026 16:41:47 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/wjdzi9/article71745075.ece/alternates/LANDSCAPE_1200/Cyclone-Akvan-tGEIGQBD9L.3.jpg.jpg",
-      "suggested_category": "States & Local",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-states",
-        "name": "The Hindu - States",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Governance & Administration": 4,
-          "States & Local": 8
-        },
-        "candidate_categories": [
-          "Governance & Administration",
           "States & Local"
         ]
       }
@@ -946,140 +1088,6 @@
       }
     },
     {
-      "raw_id": "b2cfa34dbae64ed9e7",
-      "title": "Cyclone Murasu: All 70 gates of Prakasam Barrage opened; 71,000 cusecs released into Krishna",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/cyclone-murasu-all-70-gates-of-prakasam-barrage-opened-71000-cusecs-released-into-krishna/article71663867.ece",
-      "summary": "The inflows come largely from the Keesara, Munneru and Budameru streams after heavy rain in NTR district",
-      "published_at": "Wed, 04 Nov 2026 20:04:37 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/fh2od0/article69976171.ece/alternates/LANDSCAPE_1200/DSC_0270.JPG",
-      "suggested_category": "States & Local",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-states",
-        "name": "The Hindu - States",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "States & Local": 8
-        },
-        "candidate_categories": [
-          "States & Local"
-        ]
-      }
-    },
-    {
-      "raw_id": "570d0bfca532f34422",
-      "title": "How a network of volunteers from Tamil Nadu are enabling underserved communities to access healthcare services with ease and dignity",
-      "url": "https://www.thehindu.com/news/cities/chennai/how-a-network-of-volunteers-from-tamil-nadu-are-enabling-underserved-communities-to-access-healthcare-services-with-ease-and-dignity/article71650348.ece",
-      "summary": "Co-founded by Coimbatore-based Aravindan R. and Abirami D., DoctorNet India bridges the information and empathy gaps in healthcare",
-      "published_at": "Sat, 31 Oct 2026 21:43:03 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/rqtrdb/article71650387.ece/alternates/LANDSCAPE_1200/01dc_Doctornet.jpg",
-      "suggested_category": "States & Local",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-states",
-        "name": "The Hindu - States",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "States & Local": 8
-        },
-        "candidate_categories": [
-          "States & Local"
-        ]
-      }
-    },
-    {
-      "raw_id": "458ce3d13594308d47",
-      "title": "What stopped Andhra Pradesh’s 34% BC quota in local bodies? | Explained",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/what-stopped-andhra-pradeshs-34-bc-quota-in-local-bodies-explained/article71589073.ece",
-      "summary": "The courts have held that Andhra Pradesh’s 34% BC quota in local bodies breaches the 50% ceiling without the empirical data the law requires",
-      "published_at": "Sun, 18 Oct 2026 02:37:43 +0530",
-      "image_url": "https://th-i.thgim.com/public/news/national/andhra-pradesh/pex9pe/article71589108.ece/alternates/LANDSCAPE_1200/HC.jpeg",
-      "suggested_category": "States & Local",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-states",
-        "name": "The Hindu - States",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Governance & Administration": 1,
-          "States & Local": 8
-        },
-        "candidate_categories": [
-          "Governance & Administration",
-          "States & Local"
-        ]
-      }
-    },
-    {
-      "raw_id": "4bdbc67592fd4016b3",
-      "title": "Fishing for ghost nets: How TREE Foundation and HCLFoundation are cleaning the seas",
-      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/fishing-for-ghost-nets-how-tree-foundation-and-hclfoundation-are-cleaning-the-seas/article71513837.ece",
-      "summary": "Through its Sea Turtle Protection Force, TREE Foundation has built an army of fishers who retrieve ghost nets from the sea",
-      "published_at": "Mon, 28 Sep 2026 22:12:06 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/eu4z2o/article71513839.ece/alternates/LANDSCAPE_1200/27dc_tree1.jpg",
-      "suggested_category": "States & Local",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-states",
-        "name": "The Hindu - States",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "States & Local": 8
-        },
-        "candidate_categories": [
-          "States & Local"
-        ]
-      }
-    },
-    {
       "raw_id": "b95c1907c2424ea649",
       "title": "Dhoni Ke Saath Match Khela? 😳",
       "url": "https://www.youtube.com/shorts/wYi2A6aYCAI",
@@ -1119,39 +1127,6 @@
       "summary": "With India set to travel to South Africa, before returning for the WPL in January and then the Champions Trophy, workload management has already figured prominently in the team’s discussions",
       "published_at": "Wed, 02 Dec 2026 23:17:54 +0530",
       "image_url": "https://th-i.thgim.com/public/incoming/muah9x/article71770646.ece/alternates/LANDSCAPE_1200/52_RVM_2786.jpg",
-      "suggested_category": "Sports",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-sport",
-        "name": "The Hindu - Sport",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Sports": 16
-        },
-        "candidate_categories": [
-          "Sports"
-        ]
-      }
-    },
-    {
-      "raw_id": "fd5a6c104d4e076fb9",
-      "title": "Super League Kerala to introduce Football Video Support system",
-      "url": "https://www.thehindu.com/sport/football/super-league-kerala-to-introduce-football-video-support-system/article71761359.ece",
-      "summary": "",
-      "published_at": "Mon, 30 Nov 2026 21:25:22 +0530",
-      "image_url": "",
       "suggested_category": "Sports",
       "priority_discovery": false,
       "source": {
@@ -1247,6 +1222,72 @@
       }
     },
     {
+      "raw_id": "766642f07256001284",
+      "title": "India goes down to Great Britain and Croatia in ITTF Mixed Team World Cup",
+      "url": "https://www.thehindu.com/sport/india-goes-down-to-great-britain-and-croatia-in-ittf-mixed-team-world-cup/article71773833.ece",
+      "summary": "India will take on Brazil, needing a win to strengthen its chances of qualifying for Stage II",
+      "published_at": "Fri, 04 Dec 2026 02:28:05 +0530",
+      "image_url": "",
+      "suggested_category": "Sports",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-sport",
+        "name": "The Hindu - Sport",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Sports": 12
+        },
+        "candidate_categories": [
+          "Sports"
+        ]
+      }
+    },
+    {
+      "raw_id": "eada650d37ce7d41dd",
+      "title": "Another day, another draw in World chess championship",
+      "url": "https://www.thehindu.com/sport/another-day-another-draw-in-world-chess-championship/article71774496.ece",
+      "summary": "Time running out for reigning champion Gukesh with Sindarov playing solidly and giving him no quarter; the Uzbek leads 5-3",
+      "published_at": "Thu, 03 Dec 2026 23:44:41 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/yip0gn/article71774548.ece/alternates/LANDSCAPE_1200/IMG_55686058031_27eeb5da_2_1_OHGSN19P.jpg",
+      "suggested_category": "Sports",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-sport",
+        "name": "The Hindu - Sport",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Sports": 12
+        },
+        "candidate_categories": [
+          "Sports"
+        ]
+      }
+    },
+    {
       "raw_id": "23e6a3d672fd2d166f",
       "title": "World chess championship: Gukesh arrests slide with a draw against Sindarov in Game 7",
       "url": "https://www.thehindu.com/sport/gukesh-arrests-slide-with-a-draw-against-sindarov-in-game-7/article71770788.ece",
@@ -1286,39 +1327,6 @@
       "summary": "",
       "published_at": "Wed, 02 Dec 2026 20:47:09 +0530",
       "image_url": "",
-      "suggested_category": "Sports",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-sport",
-        "name": "The Hindu - Sport",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Sports": 12
-        },
-        "candidate_categories": [
-          "Sports"
-        ]
-      }
-    },
-    {
-      "raw_id": "4bd73edfbe549b9e13",
-      "title": "World chess championship: Sindarov plunders as Gukesh blunders",
-      "url": "https://www.thehindu.com/sport/world-chess-championship-sindarov-plunders-as-gukesh-blunders/article71765950.ece",
-      "summary": "Gukesh will have to summon all his willpower and resources to pose difficulties in the remaining games",
-      "published_at": "Wed, 02 Dec 2026 02:23:37 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/pjcdf1/article71766773.ece/alternates/LANDSCAPE_1200/Anand%20Game%206.png",
       "suggested_category": "Sports",
       "priority_discovery": false,
       "source": {

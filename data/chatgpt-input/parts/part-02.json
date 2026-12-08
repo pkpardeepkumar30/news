@@ -1,43 +1,80 @@
 {
   "task": "Review every supplied part, discover the most consequential events from the supplied evidence, cluster related reports, assign the best-fit broad news category dynamically and produce up to 150 processed stories using schema/processed-news.schema.json. The final portfolio must contain at least five well-supported stories in every category. Treat social attention as a discovery signal rather than verification. More than half of the final stories must originate with independent, local or social discovery, using the first source in each story as the discovery source; established outlets may account for no more than half.",
-  "prepared_at": "2026-12-07T08:26:53.046985+00:00",
-  "input_count": 472,
+  "prepared_at": "2026-12-08T02:08:16.629478+00:00",
+  "input_count": 1345,
   "supplied_count": 200,
   "source_mix": {
-    "independent_social": 143,
-    "established_or_other": 57,
+    "independent_social": 115,
+    "established_or_other": 85,
     "independent_social_majority_required": true
   },
   "part": 2,
   "part_count": 5,
   "items": [
     {
-      "raw_id": "fd473bbbafe101ca21",
-      "title": "Tata Steel–APL Apollo: When deal structuring meets minority shareholder protection",
-      "url": "https://www.barandbench.com/law-firms/view-point/tatasteelapl-apollo-when-deal-structuring-meets-minority-shareholder-protection",
-      "summary": "Large corporate deals rarely involve a single transaction. They often combine acquisitions, business transfers, investments and commercial contracts. Each may be legally permissible on its own, but together they can shift value and risk, making minority shareholder protection critical. The transaction between Tata Steel Limited ( TS ) and APL Apollo Tubes Limited ( APL ) illustrates this. Its commercial logic was clear, but its original structure raised questions about risk allocation, valuation and protection of APL’s public shareholders. On November 23, 2026, TS announced a set of interlinked transactions to acquire control of APL. Following investor and proxy adviser objections, it restructured the deal within eight days. The deal as announced TS agreed to buy 26.38% of APL’s capital from promoter S Gupta Holding Private Limited at ₹2,100 per share in three tranches, for ₹15,510 crore. This triggered a mandatory open offer for further 26% at ₹2,301.40 per share, valued at ₹16,756 crore. In parallel, APL agreed to buy two TS businesses for up to ₹28,000 crore: (a) the tubes business through a slump sale for up to ₹11,700 crore; and (b) TS Colors Private Limited for ₹16,300 crore.",
-      "published_at": "Mon, 07 Dec 2026 12:21:44 +0530",
-      "image_url": "https://cf-images.assettype.com/barandbench/2026-12-05/vf8ucnbs/1000711380.png",
-      "suggested_category": "",
+      "raw_id": "8685fd37abd33d83c2",
+      "title": "China’s Huawei convicted of stealing trade secrets and deceiving banks over Iran business",
+      "url": "https://indianexpress.com/article/world/us-jury-convicts-huawei-trade-secrets-iran-acquits-racketeering-10977363/",
+      "summary": "",
+      "published_at": "Wed, 25 Nov 2026 02:24:22 +0000",
+      "image_url": "https://images.indianexpress.com/2026/11/Photo-2026-11-25T075126.904.jpg",
+      "suggested_category": "International & Geopolitics",
       "priority_discovery": false,
       "source": {
-        "id": "bar-and-bench",
-        "name": "Bar & Bench",
-        "type": "independent",
-        "selection_group": "independent_social",
-        "ownership": "Legal news publication"
+        "id": "indian-express-world",
+        "name": "The Indian Express - World",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "Indian Express Group"
       },
       "selection_signals": {
-        "dynamic_rank_score": 20,
+        "dynamic_rank_score": 16,
         "observed_report_count": 1,
         "distinct_source_count": 1,
         "distinct_source_types": [
-          "independent"
+          "mainstream"
         ],
         "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
+        "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Economy & Employment": 1
+          "Economy & Employment": 8,
+          "International & Geopolitics": 8
+        },
+        "candidate_categories": [
+          "Economy & Employment",
+          "International & Geopolitics"
+        ]
+      }
+    },
+    {
+      "raw_id": "56d8404f2b750d5fec",
+      "title": "टेस्ला और स्पेसएक्स के बीच विलय की बातचीत खत्म, वैल्यूएशन पर नहीं बनी सहमति",
+      "url": "https://www.jansatta.com/business/merger-talks-between-tesla-and-spacex-end-no-agreement-reached-on-valuation/4812911/",
+      "summary": "",
+      "published_at": "2026-12-07T18:32:48+05:30",
+      "image_url": "https://images.jansatta.com/2026/11/Elon-Musk.jpg",
+      "suggested_category": "Economy & Employment",
+      "requires_verification": true,
+      "priority_discovery": false,
+      "source": {
+        "id": "jansatta-hindi",
+        "name": "Jansatta (Hindi)",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Indian Express Pvt. Limited",
+        "language": "Hindi"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Economy & Employment": 8
         },
         "candidate_categories": [
           "Economy & Employment"
@@ -45,107 +82,177 @@
       }
     },
     {
-      "raw_id": "1bca9603d1b0c97e2e",
-      "title": "NCDRC grants relief to Ola; allows it to continue extra pay for faster rides feature",
-      "url": "https://www.barandbench.com/news/litigation/ncdrc-grants-relief-to-ola-allows-it-to-continue-extra-pay-for-faster-rides-feature",
-      "summary": "The National Consumer Disputes Redressal Commission (NCDRC) has stayed a Central Consumer Protection Authority (CCPA) order directing ANI Technologies, which operates the Ola cab-hailing platform, to discontinue prompts encouraging passengers to pay drivers additional tips for a potentially faster ride. A bench of NCDRC President Justice AP Sahi and Member Bharat Kumar Pandya , however, directed Ola to deposit the ₹10 lakh penalty imposed by the CCPA within one month as a condition for the stay. In the order passed on December 1, the Commission also directed the company to submit consumer data demonstrating the impact of its pre-ride tipping feature before the next hearing. Justice AP Sahi The CCPA had on November 10 directed Ola to discontinue prompts which said \"tip now to boost the chance of getting a ride sooner\" and \"adding a tip might help increase the chance of getting the ride faster\". The authority held that the feature amounted to a dark pattern and constituted an unfair trade practice. The regulator directed the company to discontinue other interface elements that solicited or psychologically pressured consumers into paying amounts over and above the upfront fare before ",
-      "published_at": "Sat, 05 Dec 2026 14:48:30 +0530",
-      "image_url": "https://cf-images.assettype.com/barandbench/2026-10-23/u2o29bgv/ViewPoint-MIddle-Single-Image-copy.jpg",
-      "suggested_category": "",
+      "raw_id": "babb79d18ac10e5b1f",
+      "title": "जेट एयरवेज से गो एयर तक... 10 साल में बंद हुईं 11 एयरलाइन कंपनियां, देखें पूरी लिस्ट",
+      "url": "https://www.jansatta.com/business/from-jet-airways-to-goair-11-airlines-shut-down-in-10-years-see-full-list/4812883/",
+      "summary": "",
+      "published_at": "2026-12-07T18:12:53+05:30",
+      "image_url": "https://images.jansatta.com/2026/12/airlines.jpg",
+      "suggested_category": "Economy & Employment",
+      "requires_verification": true,
       "priority_discovery": false,
       "source": {
-        "id": "bar-and-bench",
-        "name": "Bar & Bench",
-        "type": "independent",
-        "selection_group": "independent_social",
-        "ownership": "Legal news publication"
+        "id": "jansatta-hindi",
+        "name": "Jansatta (Hindi)",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Indian Express Pvt. Limited",
+        "language": "Hindi"
       },
       "selection_signals": {
-        "dynamic_rank_score": 20,
+        "dynamic_rank_score": 16,
         "observed_report_count": 1,
         "distinct_source_count": 1,
         "distinct_source_types": [
-          "independent"
+          "mainstream"
         ],
         "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
+        "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Economy & Employment": 1,
-          "Society, Rights & Justice": 1
+          "Economy & Employment": 8
         },
         "candidate_categories": [
-          "Economy & Employment",
-          "Society, Rights & Justice"
+          "Economy & Employment"
         ]
       }
     },
     {
-      "raw_id": "8bfddf9309535f6835",
-      "title": "Calcutta High Court recommends action against judge for copying earlier decree in same case",
-      "url": "https://www.barandbench.com/news/litigation/calcutta-high-court-recommends-action-against-judge-for-copying-earlier-decree-in-same-case",
-      "summary": "The Calcutta High Court on Friday recommended action against a judicial officer for passing a decree that was found to be a verbatim reproduction of an earlier decree passed by the same court in the same case (M/S Andaman Timber Industries Ltd. v. The Collector, Land Acquisition and another). A division bench of Justices Ravi Kishan Kapur and Uday Kumar set aside the ₹28 crore award decree passed by the Additional District Judge, Andaman and Nicobar Islands, Port Blair and remanded the matter for a fresh hearing within eight weeks. The brazen manner and the audacity in which the earlier judgment has been reproduced can only be described as a subversion of the process of adjudication, the Court said. It added that the judge's actions raised serious concerns about judicial discipline and integrity. It thus recommended that the matter be placed before the High Court's Administrative Committee for appropriate action against the judicial officer. \"The manner in which the impugned judgment has been prepared and the extent to which it has been slavishly reproduced from the 2022 judgment makes it clear that there has been a complete abdication of the judicial function by the concerned Judi",
-      "published_at": "Sat, 05 Dec 2026 09:40:40 +0530",
-      "image_url": "https://cf-images.assettype.com/barandbench/2020-04/42e4211f-e487-4c80-aad9-37c965bb5cd9/Calcutta_High_Court.jpg",
-      "suggested_category": "",
+      "raw_id": "e29539c5611202147d",
+      "title": "SpiceJet की मुश्किलें बढ़ीं: ऑडिटर ने दिया इस्तीफा, एयरलाइन के भविष्य पर जताई चिंता",
+      "url": "https://www.jansatta.com/business/spicejets-troubles-mount-auditor-resigns-expresses-concern-over-the-airlines-future/4812816/",
+      "summary": "",
+      "published_at": "2026-12-07T17:07:09+05:30",
+      "image_url": "https://images.jansatta.com/2026/09/SpiceJet.jpg",
+      "suggested_category": "Economy & Employment",
+      "requires_verification": true,
       "priority_discovery": false,
       "source": {
-        "id": "bar-and-bench",
-        "name": "Bar & Bench",
-        "type": "independent",
-        "selection_group": "independent_social",
-        "ownership": "Legal news publication"
+        "id": "jansatta-hindi",
+        "name": "Jansatta (Hindi)",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Indian Express Pvt. Limited",
+        "language": "Hindi"
       },
       "selection_signals": {
-        "dynamic_rank_score": 20,
+        "dynamic_rank_score": 16,
         "observed_report_count": 1,
         "distinct_source_count": 1,
         "distinct_source_types": [
-          "independent"
+          "mainstream"
         ],
         "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
+        "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Governance & Administration": 1,
-          "Economy & Employment": 1
+          "Economy & Employment": 8
         },
         "candidate_categories": [
-          "Economy & Employment",
-          "Governance & Administration"
+          "Economy & Employment"
         ]
       }
     },
     {
-      "raw_id": "b2f50b85febcb0d457",
-      "title": "Noida: ‘How Can We Run a Household in Rs 10K?’",
-      "url": "https://www.newsclick.in/noida-how-can-we-run-household-rs-10k",
-      "summary": "In this ground report, Newsclick tries to find out why the workers in Noida in UP are protesting and what led to the violence.",
-      "published_at": "Tue, 14 Apr 2026 12:20:19 +0530",
-      "image_url": "",
-      "suggested_category": "",
+      "raw_id": "9e4fc22a7f9e14082d",
+      "title": "Tata Sons IPO: लिस्टिंग पर कैसे असर डाल सकता है 'होल्डिंग कंपनी डिस्काउंट'?",
+      "url": "https://www.jansatta.com/business/tata-sons-ipo-why-might-the-companys-listing-value-be-lower-than-expected-understand-the-holding-company-discount/4812438/",
+      "summary": "",
+      "published_at": "2026-12-07T13:17:25+05:30",
+      "image_url": "https://images.jansatta.com/2026/09/tata-sons.jpg",
+      "suggested_category": "Economy & Employment",
+      "requires_verification": true,
       "priority_discovery": false,
       "source": {
-        "id": "newsclick",
-        "name": "Newsclick",
-        "type": "independent",
-        "selection_group": "independent_social",
-        "ownership": "Independent digital news publication"
+        "id": "jansatta-hindi",
+        "name": "Jansatta (Hindi)",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Indian Express Pvt. Limited",
+        "language": "Hindi"
       },
       "selection_signals": {
-        "dynamic_rank_score": 20,
+        "dynamic_rank_score": 16,
         "observed_report_count": 1,
         "distinct_source_count": 1,
         "distinct_source_types": [
-          "independent"
+          "mainstream"
         ],
         "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
+        "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Protests": 1,
-          "Economy & Employment": 1
+          "Economy & Employment": 8
+        },
+        "candidate_categories": [
+          "Economy & Employment"
+        ]
+      }
+    },
+    {
+      "raw_id": "a41f4c318ec39da35f",
+      "title": "Gold Silver Price Today LIVE: शादी के सीजन में सस्ता हुआ सोना, चांदी के भाव में कोई बदलाव नहीं, जानें आपके शहर का ताजा भाव",
+      "url": "https://www.jansatta.com/business/gold-24k-22k-18-carat-10-gram-rate-today-7-8-december-2026-100-gram-silver-price-delhi-mumbai-chennai-live-updates/4812203/",
+      "summary": "",
+      "published_at": "2026-12-07T10:23:26+05:30",
+      "image_url": "https://images.jansatta.com/2026/11/gold-silver-rate-today-7.jpg",
+      "suggested_category": "Economy & Employment",
+      "requires_verification": true,
+      "priority_discovery": false,
+      "source": {
+        "id": "jansatta-hindi",
+        "name": "Jansatta (Hindi)",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Indian Express Pvt. Limited",
+        "language": "Hindi"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Economy & Employment": 8
+        },
+        "candidate_categories": [
+          "Economy & Employment"
+        ]
+      }
+    },
+    {
+      "raw_id": "085e9c472f3c243111",
+      "title": "Brazil proposes tax on big tech companies",
+      "url": "https://www.thehindu.com/news/international/brazil-proposes-tax-on-big-tech-companies/article71789045.ece",
+      "summary": "A government statement said the proposed tax was \"part of the government's effort to adapt the tax system to the digital economy and to secure Brazil's right to collect revenue from economic activities conducted within its market.\"",
+      "published_at": "Tue, 08 Dec 2026 03:24:56 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/dn52b7/article71789046.ece/alternates/LANDSCAPE_1200/2026-12-07T204130Z_1358928060_RC273PAF56YQ_RTRMADP_3_BRAZIL-ECONOMY.JPG",
+      "suggested_category": "International & Geopolitics",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-international",
+        "name": "The Hindu - International",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Economy & Employment": 7,
+          "International & Geopolitics": 8
         },
         "candidate_categories": [
           "Economy & Employment",
-          "Protests"
+          "International & Geopolitics"
         ]
       }
     },
@@ -180,1044 +287,6 @@
         },
         "candidate_categories": [
           "Economy & Employment",
-          "States & Local"
-        ]
-      }
-    },
-    {
-      "raw_id": "4f4489bb43189383cb",
-      "title": "Cockroach Janta Party to draft charter seeking action on youth unemployment",
-      "url": "https://www.thehindu.com/news/national/kerala/cockroach-janta-party-announces-plans-for-youth-unemployment-charter-at-kochi-event/article71784486.ece",
-      "summary": "Addressing concerns over unemployment and the large-scale migration of educated youth from Keralam, CJP co-convener Ashutosh Ranka announced plans to formulate the Unemployment Demand Charter",
-      "published_at": "Mon, 07 Dec 2026 11:15:53 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/j8f837/article71784639.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-06%20at%209.43.36%20PM.jpeg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Economy & Employment": 4
-        },
-        "candidate_categories": [
-          "Economy & Employment"
-        ]
-      }
-    },
-    {
-      "raw_id": "fe78ab8e545723a4e2",
-      "title": "Andhra Pradesh raises age limit for government jobs to 44 years till 2027: how APPSC compares with Telangana, Kerala and UPSC",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-raises-age-limit-for-government-jobs-to-44-years-till-2027-how-appsc-compares-with-telangana-kerala-and-upsc/article71471544.ece",
-      "summary": "Relaxation for non-uniform posts runs till September 30, 2027; a separate order extends the two-year concession for uniformed services by a year",
-      "published_at": "Wed, 16 Sep 2026 15:40:25 +0530",
-      "image_url": "",
-      "suggested_category": "States & Local",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-states",
-        "name": "The Hindu - States",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "States & Local": 8,
-          "Economy & Employment": 4
-        },
-        "candidate_categories": [
-          "Economy & Employment",
-          "States & Local"
-        ]
-      }
-    },
-    {
-      "raw_id": "66bf2f07638bb7a8d6",
-      "title": "Comfort fit for conservancy workers: how three Indian cities are getting the ‘measurements’ right",
-      "url": "https://www.thehindu.com/news/national/comfort-fit-for-conservancy-workers-how-three-indian-cities-are-getting-the-measurements-right/article70705975.ece",
-      "summary": "What does it take to design gloves, masks and uniform that factor in the various challenges faced by workers on the waste beat? Indore, Bengaluru and Pune have an answer",
-      "published_at": "Thu, 05 Mar 2026 12:00:55 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/657p6z/article70705998.ece/alternates/LANDSCAPE_1200/indore1.jpg",
-      "suggested_category": "States & Local",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-states",
-        "name": "The Hindu - States",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "States & Local": 8,
-          "Economy & Employment": 4
-        },
-        "candidate_categories": [
-          "Economy & Employment",
-          "States & Local"
-        ]
-      }
-    },
-    {
-      "raw_id": "ff995497a7a7816aeb",
-      "title": "Who pays for wrongful incarceration?",
-      "url": "https://www.newslaundry.com/2026/12/07/who-pays-for-wrongful-incarceration",
-      "summary": "In 2013, 29-year-old Ramkirat Goud was arrested on charges of rape and murder of a three-year-old girl in Thane. He was sentenced to death by a trial court in 2019, and the sentence was upheld by the Bombay High Court in 2021. After six years on death row, he was acquitted in 2025 by the Supreme Court, which termed the investigation “flawed and tainted”, and the convictions “based on conjectures and surmises”. Goud had not seen his three children during his incarceration—his youngest was a year old when he was sent to jail. Goud was the sole breadwinner, so in his absence, his family went from poor to poorer and is in “a complete state of ruin”, his petition in the Supreme Court seeking compensation notes. “ Jo hua so hua (whatever happened, happened),” Goud said, speaking from Rajasthan where he is working as a daily wage labourer. But he hopes compensation can help the family restart. “I will rebuild my life and try my best to provide for my family. But, my family racked up debt going in lakhs while I was in jail.” Indian criminal jurisprudence does not have a uniform policy or law that defines or addresses wrongful convictions and incarceration. Compensation given, if any, is ar",
-      "published_at": "Mon, 07 Dec 2026 05:29:11 +0000",
-      "image_url": "https://cf-images.assettype.com/newslaundry/2022-11/36ad5b83-08dd-47db-b756-9afed51b7c9d/jail.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "newslaundry",
-        "name": "Newslaundry",
-        "type": "independent",
-        "selection_group": "independent_social",
-        "ownership": "Reader-supported independent media company"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "independent"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "Governance & Administration": 4
-        },
-        "candidate_categories": [
-          "Governance & Administration"
-        ]
-      }
-    },
-    {
-      "raw_id": "a39bf461ba5f7e829c",
-      "title": "Justice BV Nagarathna to deliver 12th Justice VR Krishna Iyer Memorial Law Lecture at Kerala High Court",
-      "url": "https://www.barandbench.com/news/justice-bv-nagarathna-to-deliver-12th-justice-vr-krishna-iyer-memorial-law-lecture-at-kerala-high-court",
-      "summary": "The Sarada Krishna Satgamaya Foundation for Law and Justice will be hosting the 12 th Justice VR Krishna Iyer Memorial Law Lecture at Kochi on Monday, December 21, at the Kerala High Court. This year's memorial lecture will be delivered by Supreme Court Justice BV Nagarathna on the topic ’ The Legal & Constitutional Philosophy of Justice VR Krishna Iyer ’. The event will be presided over by Kerala High Court Chief Justice Soumen Sen with a commemmoration address by Kerala High Court Justice Raja Vijayaraghavan V . The event will commence at 4:45 pm in the High Court auditorium. Every year, the Sarada Krishna Satgamaya Foundation for Law & Justice, Kochi honours the timeless legacy of Justice VR Krishna Iyer, renowned for his monumental contributions to Indian Jurisprudence, through this highly anticipated Annual Law Lecture. This event would be particularly relevant for legal academics, researchers and most importantly for lawyers. Participation Certificates will be issued to law students who register before the commencement of the function. Registration commences at 4.15 pm on December 21 st , 2026, at the venue. The event will be covered and streamed live on YouTube by media part",
-      "published_at": "Sat, 05 Dec 2026 15:19:57 +0530",
-      "image_url": "https://cf-images.assettype.com/barandbench/2026-12-04/ot5si3v8/Karnataka-copy-2.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "bar-and-bench",
-        "name": "Bar & Bench",
-        "type": "independent",
-        "selection_group": "independent_social",
-        "ownership": "Legal news publication"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "independent"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "Governance & Administration": 4,
-          "Society, Rights & Justice": 5
-        },
-        "candidate_categories": [
-          "Governance & Administration",
-          "Society, Rights & Justice"
-        ]
-      }
-    },
-    {
-      "raw_id": "f3069acaeebc158666",
-      "title": "Arbitrators must disclose potential conflict of interest even if they believe they are impartial: Justice Tejas Karia",
-      "url": "https://www.barandbench.com/news/arbitrators-must-disclose-potential-conflict-of-interest-even-if-they-believe-they-are-impartial-justice-tejas-karia",
-      "summary": "Arbitrators must disclose potential conflicts of interest even when they believe that their independence and impartiality are not compromised, Delhi High Court Justice Tejas Karia said recently. Justice Karia emphasised that disclosure should be guided by the perspective of the parties and not the arbitrator’s personal assessment of whether a relationship could affect their decision-making. “ An arbitrator may think that I am not biased, why should I disclose? But that's something which is a misnomer, ” he said. The duty to disclose continues throughout the arbitration and is not limited to the time of appointment, he added. He was speaking as part of a fireside chat marking the launch of the book Playing It Straight: An Arbitrator’s Guide to Ethics and Disclosures in Arbitration , authored by Aanchal Basur. Fireside chat at the book launch Justice Rajiv Shakdher , former Chief Justice of the Himachal Pradesh High Court, suggested that disclosure requirements should include a more exhaustive checklist covering professional associations and briefing relationships. Justice Shakdher also said that professional and social connections between arbitrators and counsel, including interacti",
-      "published_at": "Mon, 07 Dec 2026 10:56:24 +0530",
-      "image_url": "https://cf-images.assettype.com/barandbench/2026-12-05/49eotlhu/ViewPoint-MIddle-Single-Image-copy.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "bar-and-bench",
-        "name": "Bar & Bench",
-        "type": "independent",
-        "selection_group": "independent_social",
-        "ownership": "Legal news publication"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "independent"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "Governance & Administration": 2,
-          "Society, Rights & Justice": 4
-        },
-        "candidate_categories": [
-          "Governance & Administration",
-          "Society, Rights & Justice"
-        ]
-      }
-    },
-    {
-      "raw_id": "a6ef6b518f661e29d9",
-      "title": "Win for Vapi Municipal Corporation as Gujarat High Court says no to arbitration in lake lease case against contractor",
-      "url": "https://www.barandbench.com/news/win-for-vapi-municipal-corporation-as-gujarat-high-court-says-no-to-arbitration-in-lake-lease-case-against-contractor",
-      "summary": "The Gujarat High Court on Friday set aside the appointment of a sole arbitrator in a dispute involving the Vapi Municipal Corporation (VMC) with regard to lake development lease agreements [Vapi Municipal Corporation v Shashijit Infra Projects Ltd. & Anr.]. Justice Nikhil S Kariel held that the contractor, Shashijit Infra Projects Ltd., could not unilaterally appoint a sole arbitrator after the civic body failed to agree to its proposal. The Court observed that the law did not permit either party to unilaterally appoint a sole arbitrator. \"The law does not envisage that either party could unilaterally appoint a sole arbitrator, nor does the law envisage that an unilaterally appointed sole arbitrator to be competent to arbitrate the disputes,\" said the judgment. The Court held that the dispute must instead be heard by the Gujarat Public Works Contracts Disputes Arbitration Tribunal under the State law. Justice Nikhil Kariel The dispute arose from a tender floated by the VMC in February 2019 for the operation, maintenance and management of three lakes for nine years. Shashijit Infra Projects was awarded the contract, and a lease agreement was signed on January 30, 2020. After dispute",
-      "published_at": "Sat, 05 Dec 2026 21:33:55 +0530",
-      "image_url": "https://cf-images.assettype.com/barandbench/2020-01/19d3184d-d0b2-472c-a6c2-5cb09933730d/Gujarat_High_Court__2_.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "bar-and-bench",
-        "name": "Bar & Bench",
-        "type": "independent",
-        "selection_group": "independent_social",
-        "ownership": "Legal news publication"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "independent"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "Governance & Administration": 2,
-          "States & Local": 6,
-          "Society, Rights & Justice": 1
-        },
-        "candidate_categories": [
-          "Governance & Administration",
-          "Society, Rights & Justice",
-          "States & Local"
-        ]
-      }
-    },
-    {
-      "raw_id": "d113f1a206501e0d4a",
-      "title": "God resides in hearts, not bricks: Delhi High Court orders removal of Laxmi Narayan deity, temple",
-      "url": "https://www.barandbench.com/news/god-resides-in-hearts-not-bricks-delhi-high-court-orders-removal-of-laxmi-narayan-deity-temple",
-      "summary": "The Delhi High Court has ordered the removal of the deity Shri Laxmi Narayan from Laxmi Nagar in two weeks and directed the Delhi Development Authority (DDA) to clear the encroachment from the land [Deity Shri Laxmi Narayan & Anr v. Delhi Development Authority & Ors] . Justice Jasmeet Singh dismissed a petition filed in the name of the deity by a devotee seeking allotment of a 926-square-metre plot in Priyadarshini Vihar, Laxmi Nagar, for the temple and a Satsang Bhawan. The Court observed that “God resides in the heart and soul of people and not in structures made of bricks and mortar”, adding that illegal occupation of public land cannot be regularised on long-standing occupation. It acknowledged that a Hindu deity is recognised as a juristic person under religious law, capable of holding property and suing or being sued through a human representative. However, the Court held that this legal recognition cannot override statutory laws governing public land. It added that treating every deity installed on encroached public land as requiring separate notice before removal could effectively bring public-purpose development to a standstill. “After a religious structure is built and a ",
-      "published_at": "Sat, 05 Dec 2026 11:11:29 +0530",
-      "image_url": "https://cf-images.assettype.com/barandbench/2026-03-27/fr64f0y0/KERALA-HC-WEB-PAGE-1600x900-copy.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "bar-and-bench",
-        "name": "Bar & Bench",
-        "type": "independent",
-        "selection_group": "independent_social",
-        "ownership": "Legal news publication"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "independent"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "Governance & Administration": 2,
-          "Society, Rights & Justice": 2
-        },
-        "candidate_categories": [
-          "Governance & Administration",
-          "Society, Rights & Justice"
-        ]
-      }
-    },
-    {
-      "raw_id": "192e2696b2e84cc339",
-      "title": "Meghalaya High Court grants interim bail to Sanbor Shullai",
-      "url": "https://eastmojo.com/meghalaya/2026/12/05/meghalaya-high-court-grants-interim-bail-to-sanbor-shullai/",
-      "summary": "BJP leader Sanbor Shullai \" data-large-file=\"https://i0.wp.com/eastmojo.com/wp-content/uploads/2021/07/IMG-20210727-WA0085__01-1.jpg?fit=780%2C491&ssl=1\" /> Shillong: The Meghalaya High Court on Friday granted interim bail to Cabinet Minister and South Shillong MLA Sanbor Shullai in a case involving allegations of rape and wrongful confinement. Justice Wanlura Diengdoh directed Shullai not to abscond and to cooperate with the police investigation when required. The state government was asked to submit the case […] The post Meghalaya High Court grants interim bail to Sanbor Shullai appeared first on EastMojo .",
-      "published_at": "Sat, 05 Dec 2026 08:10:00 +0000",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "eastmojo",
-        "name": "EastMojo",
-        "type": "local",
-        "selection_group": "independent_social",
-        "ownership": "Independent regional digital publication"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "local"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "Governance & Administration": 1,
-          "States & Local": 1,
-          "Society, Rights & Justice": 1
-        },
-        "candidate_categories": [
-          "Governance & Administration",
-          "Society, Rights & Justice",
-          "States & Local"
-        ]
-      }
-    },
-    {
-      "raw_id": "f117f815021bfee9e2",
-      "title": "Manipur: NIA charges ten in killing of six Naga men",
-      "url": "https://eastmojo.com/manipur/2026/12/05/manipur-nia-charges-ten-in-killing-of-six-naga-men/",
-      "summary": "Imphal: The National Investigation Agency (NIA) has filed a chargesheet against 10 people over the alleged abduction of 18 Naga civilians and killing of six of them in Manipur’s Kangpokpi district on May 13, 2026. The chargesheet was filed before the NIA special court in Thoubal against four arrested accused and six others who are […] The post Manipur: NIA charges ten in killing of six Naga men appeared first on EastMojo .",
-      "published_at": "Sat, 05 Dec 2026 07:46:32 +0000",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "eastmojo",
-        "name": "EastMojo",
-        "type": "local",
-        "selection_group": "independent_social",
-        "ownership": "Independent regional digital publication"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "local"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "Governance & Administration": 1
-        },
-        "candidate_categories": [
-          "Governance & Administration"
-        ]
-      }
-    },
-    {
-      "raw_id": "422c9ebe4d9e9cb0a3",
-      "title": "18th SILF Turf Cricket League: LKS, S&A, Jaitley & Bakhshi and Saikrishna Associates enter Cup Division Semi-Finals",
-      "url": "https://www.barandbench.com/news/18th-silf-turf-cricket-league-lks-sa-jaitley-bakhshi-and-saikrishna-associates-enter-cup-division-semi-finals",
-      "summary": "Raghavan Ramabadran delivered a sensational all-round performance, claiming five wickets and scoring 81 runs to guide Lakshmikumaran & Sridharan (LKS) to a commanding 87-run victory over Emerald Law Offices and into the Semi-Finals of the Cup Division of the 18th SILF Turf Cricket League 2026. The quarter-finals, played on December 5 and 6 at Modern School, Barakhamba Road, New Delhi, witnessed eight fiercely contested knockout matches across the Cup and Plate Divisions. Alongside LKS, S&A Law Offices, Jaitley & Bakhshi and Saikrishna Associates secured their places in the Cup Division Semi-Finals. The Plate Division Semi-Finalists are AZB & Partners, Trilegal, HSA and Kochhar & Co. Cup Division Quarter-Final results Emerald Law Offices vs Lakshmikumaran & Sridharan Result: LKS won by 87 runs. Team Emerald Law Offices 2026 Team LKS 2026 Man of the Match: Raghavan Ramabadran (LKS) Fighter of the Match: Tarun (Emerald Law Offices) Game Changer: Abhishek Verma (LKS) Man of the Match - Raghavan Ramabadran Shardul Amarchand Mangaldas vs S&A Law Offices Result: S&A Law Offices won by 28 runs. Team Shardul Amarchand Mangaldas & Co 2026 Team S&A Law Offices 2026 Man of the Match: Arnav Bis",
-      "published_at": "Mon, 07 Dec 2026 13:11:06 +0530",
-      "image_url": "https://cf-images.assettype.com/barandbench/2026-10-13/kd0bd3mc/248338.png",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "bar-and-bench",
-        "name": "Bar & Bench",
-        "type": "independent",
-        "selection_group": "independent_social",
-        "ownership": "Legal news publication"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "independent"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "Governance & Administration": 1,
-          "Society, Rights & Justice": 1,
-          "Sports": 10
-        },
-        "candidate_categories": [
-          "Governance & Administration",
-          "Society, Rights & Justice",
-          "Sports"
-        ]
-      }
-    },
-    {
-      "raw_id": "14d0ede1ddf007ecef",
-      "title": "Kerala High Court seeks State's report on explosion near Guruvayur temple",
-      "url": "https://www.barandbench.com/news/kerala-high-court-seeks-states-report-on-explosion-near-guruvayur-temple",
-      "summary": "The Kerala High Court on Monday called for a report from State authorities on the recent explosion at an apartment complex near Guruvayur temple which killed three persons and injured several others. A division bench of Justices Devan Ramachandran and PM Manoj made it clear that the Court was not questioning if the explosion was an accident, but was merely trying to ascertain the impact on the safety of the temple which is less than 200 metres away from the apartment. \" We direct the State of Kerala, through its competent authority, to file a report about the incident of explosion that is stated to have happened in a residential complex near the temple, with all details as are necessary, to enable us to understand the impact of the problem, \" the Court said. The Court also noted that the Guruvayur Fire Department seemed to be working under severe constraints with Justice Ramachandran at one point orally remarking, \" I have got very reliable information from a retired judge who visits Guruvayur temple regularly. He told me that the facilities for the fire department is miserable. The equipment is lying inside a tin shed .\" The Court, therefore, called for a report from the concerned",
-      "published_at": "Mon, 07 Dec 2026 13:07:17 +0530",
-      "image_url": "https://cf-images.assettype.com/barandbench/2024-06/e1ffbd76-ff73-4a4d-aa9e-e1a16faa48ab/WhatsApp%20Image%202024-06-10%20at%201.06.55%20PM.jpeg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "bar-and-bench",
-        "name": "Bar & Bench",
-        "type": "independent",
-        "selection_group": "independent_social",
-        "ownership": "Legal news publication"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "independent"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "Governance & Administration": 1,
-          "States & Local": 1,
-          "Society, Rights & Justice": 1
-        },
-        "candidate_categories": [
-          "Governance & Administration",
-          "Society, Rights & Justice",
-          "States & Local"
-        ]
-      }
-    },
-    {
-      "raw_id": "ea6579cbf0937eb4ae",
-      "title": "Scheduled Caste Commission can't threaten prosecution under SC/ST Act to enforce its orders: Delhi High Court",
-      "url": "https://www.barandbench.com/news/scheduled-caste-commission-cant-threaten-prosecution-under-scst-act-to-enforce-its-orders-delhi-high-court",
-      "summary": "The Delhi High Court has held that the National Commission for Scheduled Castes (NCSC) cannot threaten government officials with prosecution under the Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act, 1989, to secure compliance with its directions [Union of India & Anr v. National Commission for Scheduled Caste NCSC and Anr] . Justice Amit Mahajan said that the Scheduled Castes and the Scheduled Tribes (Prevention of Atrocities) Act, 1989 (SC/ST Act) deals with offences of atrocities and is not a tool for enforcement. “The repeated threat of action under the SC/ST Act is more troubling. If the Commission cannot even direct registration of an FIR, as held in The Principal, Daulat Ram College (supra), it follows, a fortiori, that it cannot hold out the threat of prosecution to secure compliance with its directions,” the Court said. It further held that the Commission cannot assume the role of a service tribunal or adjudicate service-related disputes. The Court underscored that the Commission’s powers under Article 338 of the Constitution are recommendatory and advisory, not adjudicatory. Justice Amit Mahajan, Delhi High Court The Court made the observations while ",
-      "published_at": "Mon, 07 Dec 2026 13:00:57 +0530",
-      "image_url": "https://cf-images.assettype.com/barandbench/2025-10-22/yk13h4ms/DELHI-WEB-PAGE-1600x900-copy.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "bar-and-bench",
-        "name": "Bar & Bench",
-        "type": "independent",
-        "selection_group": "independent_social",
-        "ownership": "Legal news publication"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "independent"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "Governance & Administration": 1,
-          "Society, Rights & Justice": 7,
-          "Environment, Health & Science": 2
-        },
-        "candidate_categories": [
-          "Environment, Health & Science",
-          "Governance & Administration",
-          "Society, Rights & Justice"
-        ]
-      }
-    },
-    {
-      "raw_id": "516dc7957377c6a054",
-      "title": "Plea before Supreme Court seeks enhancement of compensation for victims of Morbi bridge collapse",
-      "url": "https://www.barandbench.com/news/litigation/plea-before-supreme-court-seeks-enhancement-of-compensation-for-victims-of-morbi-bridge-collapse",
-      "summary": "The Supreme Court on Monday issued notice on a plea by victims of the October 2022 Morbi suspension bridge collapse seeking enhanced compensation of up to ₹2 crore per deceased victim. The victims and/ or their families have challenged the Gujarat High Court’s decision to relegate them to civil courts for claiming such exemplary damages. A bench of Justices MM Sundresh and N Kotiswar Singh today sought responses in the matter from the Gujarat government and the Morbi Nagarpalika (municipal authority). A response has also been sought from Ajanta Manufacturing Pvt. Ltd. (Oreva Group), which had been contracted to renovate and operate the colonial-era bridge that collapsed on October 30, 2022, leading to the death of 135 people. Justice MM Sundresh and Justice N Kotiswar Singh On June 12 this year, the High Court had rejected a demand for exemplary compensation of ₹2 crore per death and ₹50 lakh for those suffering over 40 per cent permanent disability. The High Court reasoned that determining such damages required a factual inquiry outside writ jurisdiction. Therefore, it suggested that the victims and/ or their families approach civil courts if they sought further compensation. On A",
-      "published_at": "Mon, 07 Dec 2026 12:55:48 +0530",
-      "image_url": "https://cf-images.assettype.com/barandbench/2023-05/7ff6c99a-dc5c-408b-9191-c9312649d5e6/BOMBAY__WEB_PAGE_1600x900_3.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "bar-and-bench",
-        "name": "Bar & Bench",
-        "type": "independent",
-        "selection_group": "independent_social",
-        "ownership": "Legal news publication"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "independent"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "Governance & Administration": 1,
-          "States & Local": 1,
-          "Society, Rights & Justice": 2
-        },
-        "candidate_categories": [
-          "Governance & Administration",
-          "Society, Rights & Justice",
-          "States & Local"
-        ]
-      }
-    },
-    {
-      "raw_id": "6a2e25eba9adfeff0f",
-      "title": "Supreme Court calls for Centre's response to PIL seeking minimum qualifications for journalists",
-      "url": "https://www.barandbench.com/news/litigation/supreme-court-calls-for-centres-response-to-pil-seeking-minimum-qualifications-for-journalists",
-      "summary": "The Supreme Court on Monday sought the Central government's response to a public interest litigation (PIL) seeking a uniform accreditation framework and consideration of minimum educational and professional qualifications for journalists, particularly those working in digital and electronic media. A Bench of Chief Justice of India (CJI) Surya Kant and Justices Joymalya Bagchi and V Mohana issued notice on the plea filed by human resource consultant Rakshita Sharma. CJI Surya Kant, Justice Joymalya Bagchi, Justice V Mohana The petitioner raised concerns over the absence of a uniform mechanism to verify the credentials of individuals claiming to be journalists. “ The mere assertion of being a journalist or media representative cannot, by itself, confer an automatic entitlement to enter restricted or sensitive locations, or disregard lawful security protocols ,” the petition stated. The petitioner contended that the proliferation of digital news portals, social media-based news channels and individual online accounts has made it increasingly difficult for citizens and public authorities to distinguish between professional journalists and individuals making unsupported claims of media ",
-      "published_at": "Mon, 07 Dec 2026 12:51:21 +0530",
-      "image_url": "https://cf-images.assettype.com/barandbench/2020-09/66813d84-c097-439d-bff2-4af141712fb1/SC_2.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "bar-and-bench",
-        "name": "Bar & Bench",
-        "type": "independent",
-        "selection_group": "independent_social",
-        "ownership": "Legal news publication"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "independent"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "Governance & Administration": 1,
-          "Society, Rights & Justice": 1
-        },
-        "candidate_categories": [
-          "Governance & Administration",
-          "Society, Rights & Justice"
-        ]
-      }
-    },
-    {
-      "raw_id": "b95c1907c2424ea649",
-      "title": "Dhoni Ke Saath Match Khela? 😳",
-      "url": "https://www.youtube.com/shorts/wYi2A6aYCAI",
-      "summary": "",
-      "published_at": "2026-11-19T16:00:00+00:00",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": true,
-      "source": {
-        "id": "sarthak-goswami-youtube",
-        "name": "Sarthak Goswami",
-        "type": "independent",
-        "selection_group": "independent_social",
-        "ownership": "Independent journalist and digital video publisher"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 28,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "independent"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting; comes from a configured priority discovery profile",
-        "category_candidate_scores": {
-          "Sports": 4
-        },
-        "candidate_categories": [
-          "Sports"
-        ]
-      }
-    },
-    {
-      "raw_id": "87b75cbb1fa745d8a6",
-      "title": "Tennis Premier League makes its foray into Hyderabad",
-      "url": "https://www.thehindu.com/sport/tennis/tennis-premier-league-makes-its-foray-into-hyderabad/article71781610.ece",
-      "summary": "The eighth edition gets underway on Tuesday",
-      "published_at": "Sat, 05 Dec 2026 22:23:28 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/edsmbg/article71781821.ece/alternates/LANDSCAPE_1200/TH06-TPL-New.jpg",
-      "suggested_category": "Sports",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-sport",
-        "name": "The Hindu - Sport",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Sports": 16
-        },
-        "candidate_categories": [
-          "Sports"
-        ]
-      }
-    },
-    {
-      "raw_id": "9214ebd867dc487500",
-      "title": "Key Man City leadership figures implicated in scandal as Premier League releases 958-page ruling",
-      "url": "https://www.thehindu.com/sport/football/key-man-city-leadership-figures-implicated-in-scandal-as-premier-league-releases-958-page-ruling/article71785976.ece",
-      "summary": "The long-running case has plunged English football into chaos and left City’s future shrouded in doubt, with the potential punishment from an upcoming sanctions hearing ranging from a fine to a huge points deduction or even expulsion from the Premier League",
-      "published_at": "Mon, 07 Dec 2026 12:30:25 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/yim7xh/article71786032.ece/alternates/LANDSCAPE_1200/Man_City_Charges_26926.jpg",
-      "suggested_category": "Sports",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-sport",
-        "name": "The Hindu - Sport",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Sports": 13,
-          "International & Geopolitics": 1
-        },
-        "candidate_categories": [
-          "International & Geopolitics",
-          "Sports"
-        ]
-      }
-    },
-    {
-      "raw_id": "531fccdd299be51ea6",
-      "title": "World chess championship: Gukesh lets Sindarov off the hook, still trails by two points",
-      "url": "https://www.thehindu.com/sport/gukesh-lets-sindarov-off-the-hook-still-trails-by-two-points/article71784851.ece",
-      "summary": "The champion misses opportunity to press home the advantage in a 43-move draw; the Uzbek leads the match 6-4",
-      "published_at": "Mon, 07 Dec 2026 01:23:03 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/fy7loc/article71784871.ece/alternates/LANDSCAPE_1200/IMG_TH06GUKESH_2_1_PDGT2U9V.jpg",
-      "suggested_category": "Sports",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-sport",
-        "name": "The Hindu - Sport",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Sports": 13
-        },
-        "candidate_categories": [
-          "Sports"
-        ]
-      }
-    },
-    {
-      "raw_id": "bdb23e9e1a7ab3c313",
-      "title": "CONCACAF women championship: Canada wins third title with 3-1 defeat of Jamaica",
-      "url": "https://www.thehindu.com/sport/football/concacaf-women-championship-canada-wins-third-title-with-3-1-defeat-of-jamaica/article71783009.ece",
-      "summary": "Canada — who won the tournament in 1998 and 2010, but lost each of its previous two CONCACAF W Championship finals to the United States — held firm for the win",
-      "published_at": "Sun, 06 Dec 2026 07:51:14 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/4b6x4p/article71783013.ece/alternates/LANDSCAPE_1200/Jamaica_Canada_Soccer_1_295.jpg",
-      "suggested_category": "Sports",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-sport",
-        "name": "The Hindu - Sport",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Sports": 13
-        },
-        "candidate_categories": [
-          "Sports"
-        ]
-      }
-    },
-    {
-      "raw_id": "8b0222be52d1ca34eb",
-      "title": "World chess championship: Gukesh lives to fight another day after a topsy-turvy duel",
-      "url": "https://www.thehindu.com/sport/gukesh-lives-to-fight-another-day-after-a-topsy-turvy-duel/article71778767.ece",
-      "summary": "Sindarov is still very much in command: in a 14-game match, a lead of two points is really huge. He is 5.5-3.5 ahead. The man who scores 7.5 points will win the match. If it is a 7-7 tie, the tiebreakers of shorter durations will be played.",
-      "published_at": "Sat, 05 Dec 2026 00:45:44 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/wi4tun/article71778791.ece/alternates/LANDSCAPE_1200/55687910333_06b5f7747f_k.jpg",
-      "suggested_category": "Sports",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-sport",
-        "name": "The Hindu - Sport",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Sports": 13
-        },
-        "candidate_categories": [
-          "Sports"
-        ]
-      }
-    },
-    {
-      "raw_id": "f8ff0f677c48a36f98",
-      "title": "New coach Sarah Gayler sets the bar high for the Indian basketball team",
-      "url": "https://www.thehindu.com/sport/new-coach-sarah-gayler-sets-the-bar-high-for-the-indian-womens-basketball-team/article71784189.ece",
-      "summary": "",
-      "published_at": "Sun, 06 Dec 2026 21:36:38 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/bccqnc/article71784530.ece/alternates/LANDSCAPE_1200/4871_6_12_2026_18_56_9_1_DSC_6242.JPG",
-      "suggested_category": "Sports",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-sport",
-        "name": "The Hindu - Sport",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Sports": 12
-        },
-        "candidate_categories": [
-          "Sports"
-        ]
-      }
-    },
-    {
-      "raw_id": "517d036fdf00ca94b7",
-      "title": "Sri Lanka passes law to revamp crisis-hit cricket board",
-      "url": "https://www.thehindu.com/sport/cricket/sri-lanka-passes-law-to-revamp-crisis-hit-cricket-board/article71783102.ece",
-      "summary": "The new law establishes a 14-member governing board with professionals from outside the game and at least two women, after corruption and mismanagement allegations at Sri Lanka Cricket",
-      "published_at": "Sun, 06 Dec 2026 12:12:05 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/as27gg/article71783136.ece/alternates/LANDSCAPE_1200/Logo_of_Sri_Lanka_Cricket-300x300-1.jpg",
-      "suggested_category": "Sports",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-sport",
-        "name": "The Hindu - Sport",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Governance & Administration": 4,
-          "Sports": 12
-        },
-        "candidate_categories": [
-          "Governance & Administration",
-          "Sports"
-        ]
-      }
-    },
-    {
-      "raw_id": "7460a59f369d44a8bc",
-      "title": "New IOA chief Narang vows athletes-first approach",
-      "url": "https://www.thehindu.com/sport/new-ioa-chief-narang-vows-athletes-first-approach/article71781913.ece",
-      "summary": "",
-      "published_at": "Sat, 05 Dec 2026 23:28:04 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/jprdw6/article71781918.ece/alternates/LANDSCAPE_1200/PTI12_05_2026_000197B.jpg",
-      "suggested_category": "Sports",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-sport",
-        "name": "The Hindu - Sport",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Sports": 12
-        },
-        "candidate_categories": [
-          "Sports"
-        ]
-      }
-    },
-    {
-      "raw_id": "598b5b36739d2227f3",
-      "title": "Ram Prakash beats Sindwani for Hockey India’s top post",
-      "url": "https://www.thehindu.com/sport/hockey/ram-prakash-beats-sindwani-for-hockey-indias-top-post/article71781666.ece",
-      "summary": "",
-      "published_at": "Sat, 05 Dec 2026 21:25:45 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/j67f2s/article71781668.ece/alternates/LANDSCAPE_1200/PTI12_05_2026_000214B.jpg",
-      "suggested_category": "Sports",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-sport",
-        "name": "The Hindu - Sport",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Sports": 12
-        },
-        "candidate_categories": [
-          "Sports"
-        ]
-      }
-    },
-    {
-      "raw_id": "b2bccd2e7e4549a31b",
-      "title": "World chess championship: ‘It was a crazy game,’ says Sindarov after 41-move draw with Gukesh",
-      "url": "https://www.thehindu.com/sport/world-chess-championship-it-was-a-crazy-game-says-sindarov-after-41-move-draw-with-gukesh/article71780315.ece",
-      "summary": "‘We both made so many mistakes. I am not proud of this game, but the position was super hard,’ said Javokhir Sindarov",
-      "published_at": "Sat, 05 Dec 2026 13:46:53 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/e7g7p/article71780314.ece/alternates/LANDSCAPE_1200/AP12_02_2026_000491B.jpg",
-      "suggested_category": "Sports",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-sport",
-        "name": "The Hindu - Sport",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Sports": 12
-        },
-        "candidate_categories": [
-          "Sports"
-        ]
-      }
-    },
-    {
-      "raw_id": "1fcd5847d04ba8d4d4",
-      "title": "World chess championship: Islombek, the younger Sindarov, whose sacrifice paved the way for Javokhir to succeed",
-      "url": "https://www.thehindu.com/sport/world-chess-championsips-islombek-the-younger-sindarov-whose-sacrifice-paved-the-way-for-javokhir-to-succeed/article71778395.ece",
-      "summary": "The players are rewarded handsomely these days by the Uzbek government. “In 2022 (in Chennai), when Uzbekistan won the Chess Olympiad for the first time, the government started to take chess seriously,” says Islombek.",
-      "published_at": "Sat, 05 Dec 2026 00:46:38 +0530",
-      "image_url": "https://th-i.thgim.com/public/sport/9aaty7/article71778473.ece/alternates/LANDSCAPE_1200/sindarov.brother3.jpg",
-      "suggested_category": "Sports",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-sport",
-        "name": "The Hindu - Sport",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Sports": 12
-        },
-        "candidate_categories": [
-          "Sports"
-        ]
-      }
-    },
-    {
-      "raw_id": "bc450456cd025e8caf",
-      "title": "Manipur: Chief Secretary reviews development priorities in Noney",
-      "url": "https://eastmojo.com/manipur/2026/12/05/manipur-chief-secretary-reviews-development-priorities-in-noney/",
-      "summary": "Noney: Manipur Chief Secretary Rajeev Singh Thakur on Friday reviewed the implementation of central and state government schemes in Noney district and heard local development concerns. At a meeting with district-level officers, departments presented updates on projects and programmes. Deputy Commissioner Vidyamri Shridhar and Superintendent of Police Divya Rajput also attended. Representatives of village authorities, […] The post Manipur: Chief Secretary reviews development priorities in Noney appeared first on EastMojo .",
-      "published_at": "Sat, 05 Dec 2026 09:10:00 +0000",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "eastmojo",
-        "name": "EastMojo",
-        "type": "local",
-        "selection_group": "independent_social",
-        "ownership": "Independent regional digital publication"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "local"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "States & Local": 1
-        },
-        "candidate_categories": [
-          "States & Local"
-        ]
-      }
-    },
-    {
-      "raw_id": "d70c853a93bd486057",
-      "title": "Bengaluru court declines interim protection from arrest to BJP MLA Prabhu Chavan in RTI activist murder case",
-      "url": "https://www.barandbench.com/news/litigation/bengaluru-court-declines-interim-protection-from-arrest-to-bjp-mla-prabhu-chavan-in-rti-activist-murder-case",
-      "summary": "A Bengaluru court on Saturday refused immediate relief to BJP MLA Prabhu Chavan in connection with the murder of RTI activist and former Gram Panchayat president Deepak Patil, who was shot dead at a wedding reception in Bidar district. Special Judge KB Shivaprasad held that the case was not fit for grant of interim anticipatory bail at this stage. “Having considered the nature of allegations and nascent stage of the case, this Court is of the considered view that this case is not a fit case to consider the interim anticipatory bail of the petitioner at this stage,” the Court observed. However, the Court did not immediately reject Chavan's interim application. It directed the investigating agency and the complainant to file their objections to the interim application as well as Chavan's main anticipatory bail petition by December 8. Judge Shivaprasad KB The Court noted that the MLA’s son and two other accused arrested in connection with the murder have made allegations against Chavan in their police statements. It also took note of the alleged strained relationship between the MLA's family and the deceased, who had filed petitions against Chavan in the past. Deepak Patil was shot de",
-      "published_at": "Sat, 05 Dec 2026 19:18:35 +0530",
-      "image_url": "https://cf-images.assettype.com/barandbench/2026-12-05/o4ux13by/WhatsApp-Image-2026-12-05-at-4.58.09-PM.jpeg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "bar-and-bench",
-        "name": "Bar & Bench",
-        "type": "independent",
-        "selection_group": "independent_social",
-        "ownership": "Legal news publication"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "independent"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "Governance & Administration": 1,
-          "States & Local": 1
-        },
-        "candidate_categories": [
-          "Governance & Administration",
-          "States & Local"
-        ]
-      }
-    },
-    {
-      "raw_id": "d7d5c31bb6c7e01a28",
-      "title": "Revanth Reddy announces six-month infrastructure expansion drive in Telangana",
-      "url": "https://www.thenewsminute.com/telangana/revanth-reddy-announces-six-month-infrastructure-expansion-drive-in-telangana",
-      "summary": "Follow TNM ’ s WhatsApp channel for news updates and story links. Telangana Chief Minister Revanth Reddy on Sunday, December 6, announced a six-month statewide development drive from January 15, with the state government allocating Rs 10,000 crore for infrastructure expansion and civic improvement. The programme will focus on restoring lakes, ponds and drainage channels, along with building roads to connect agricultural lands and residential areas. Speaking at a Congress Legislature Party meeting, CM Revanth said the government would release nearly Rs 2000 crore every month for the works. He instructed ministers, MLAs and other public representatives to stay connected with citizens and ensure that government schemes benefit all sections of society. District-level public meetings would also be held under the banner of ‘Praja Balam’ to communicate the administration’s achievements, he added. The Chief Minister urged party leaders to participate actively in the upcoming Global Summit and Khelo India events. He said the Global Summit would offer Telangana an opportunity to attract international investors and showcase its development prospects, while Khelo India would help engage young ",
-      "published_at": "Mon, 07 Dec 2026 06:07:22 +0000",
-      "image_url": "https://cf-images.assettype.com/thenewsminute/2026-02-24/azlkk8dx/reddy.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-news-minute",
-        "name": "The News Minute",
-        "type": "local",
-        "selection_group": "independent_social",
-        "ownership": "Independent regional digital newsroom"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "local"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "Governance & Administration": 1,
-          "States & Local": 1,
-          "Society, Rights & Justice": 1,
-          "International & Geopolitics": 1
-        },
-        "candidate_categories": [
-          "Governance & Administration",
-          "International & Geopolitics",
-          "Society, Rights & Justice",
           "States & Local"
         ]
       }
@@ -1288,6 +357,41 @@
         },
         "candidate_categories": [
           "Politics & Elections",
+          "States & Local"
+        ]
+      }
+    },
+    {
+      "raw_id": "0b2da1a2a1d0e734e6",
+      "title": "Andhra Deputy CM Pawan Kalyan asks Telangana to put Telugu interests above party on delimitation Bill",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-deputy-cm-pawan-kalyan-asks-telangana-to-put-telugu-interests-above-party-on-delimitation-bill/article71786087.ece",
+      "summary": "The Deputy Chief Minister says the Andhra Pradesh Reorganisation Act provided for more Assembly seats in both States, but the provision remains on paper",
+      "published_at": "Mon, 07 Dec 2026 15:13:13 +0530",
+      "image_url": "https://th-i.thgim.com/public/news/national/andhra-pradesh/hvhsqj/article71786439.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-07%20at%202.45.20%20PM.jpeg",
+      "suggested_category": "States & Local",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-states",
+        "name": "The Hindu - States",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Governance & Administration": 4,
+          "States & Local": 8
+        },
+        "candidate_categories": [
+          "Governance & Administration",
           "States & Local"
         ]
       }
@@ -1388,6 +492,892 @@
         },
         "candidate_categories": [
           "States & Local"
+        ]
+      }
+    },
+    {
+      "raw_id": "d02b219217f700c28b",
+      "title": "Andhra plans ‘Nari Shakti’ reception for Modi in Tirupati to thank him for women’s reservation Bill",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-plans-nari-shakti-reception-for-modi-in-tirupati-to-thank-him-for-womens-reservation-bill/article71763603.ece",
+      "summary": "‘Nari Shakti–Harathi’ programme to be organised to thank Prime Minister for women’s reservation legislation",
+      "published_at": "Tue, 01 Dec 2026 11:37:07 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/jg43vj/article71758287.ece/alternates/LANDSCAPE_1200/20261129464L.jpg",
+      "suggested_category": "States & Local",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-states",
+        "name": "The Hindu - States",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Governance & Administration": 5,
+          "States & Local": 8
+        },
+        "candidate_categories": [
+          "Governance & Administration",
+          "States & Local"
+        ]
+      }
+    },
+    {
+      "raw_id": "d1c7cdd241962c828e",
+      "title": "Even drumsticks are a luxury in Andhra Pradesh now",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/even-drumsticks-are-a-luxury-in-andhra-pradesh-now/article71750248.ece",
+      "summary": "A family of four may need four to five pieces to prepare a dish, taking the daily expense to roughly ₹120 to ₹150",
+      "published_at": "Fri, 27 Nov 2026 20:11:06 +0530",
+      "image_url": "https://th-i.thgim.com/public/news/national/andhra-pradesh/9qaygl/article71750488.ece/alternates/LANDSCAPE_1200/Vendor.jpeg",
+      "suggested_category": "States & Local",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-states",
+        "name": "The Hindu - States",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "States & Local": 8
+        },
+        "candidate_categories": [
+          "States & Local"
+        ]
+      }
+    },
+    {
+      "raw_id": "bf3f4eadc12dd60298",
+      "title": "Naidu in Delhi for NDA meeting after Union Cabinet clears delimitation Bill with 50% rise in seats for all States",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-in-delhi-for-nda-meeting-after-union-cabinet-clears-delimitation-bill-with-50-rise-in-seats-for-all-states/article71750067.ece",
+      "summary": "Chandrababu Naidu joins NDA leaders in Delhi ahead of Parliament’s special sitting, as the Union Cabinet’s Bill keeps the present ratio of seats among States until 2051",
+      "published_at": "Fri, 27 Nov 2026 16:41:47 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/wjdzi9/article71745075.ece/alternates/LANDSCAPE_1200/Cyclone-Akvan-tGEIGQBD9L.3.jpg.jpg",
+      "suggested_category": "States & Local",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-states",
+        "name": "The Hindu - States",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Governance & Administration": 4,
+          "States & Local": 8
+        },
+        "candidate_categories": [
+          "Governance & Administration",
+          "States & Local"
+        ]
+      }
+    },
+    {
+      "raw_id": "05fad221f32b133a0c",
+      "title": "Chennai entrepreneur Vardhman Jain donates 121 kg gold ornaments worth ₹207.6 crore to Tirumala temple",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/chennai-entrepreneur-vardhman-jain-donates-121-kg-gold-ornaments-worth-2076-crore-to-tirumala-temple/article71746271.ece",
+      "summary": "Vardhman Jain says he funded the 121 kg gold donation to Tirumala from the proceeds of selling his company to a New York-based private equity firm",
+      "published_at": "Fri, 27 Nov 2026 10:47:52 +0530",
+      "image_url": "https://th-i.thgim.com/public/news/national/andhra-pradesh/fgblty/article71746380.ece/alternates/LANDSCAPE_1200/Temple.jpeg",
+      "suggested_category": "States & Local",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-states",
+        "name": "The Hindu - States",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "States & Local": 8
+        },
+        "candidate_categories": [
+          "States & Local"
+        ]
+      }
+    },
+    {
+      "raw_id": "ff9848056e0208d4bb",
+      "title": "In 12 states, NGO Pratham’s Second Chance Programme is helping women school dropouts appear for their Class X Board exams",
+      "url": "https://www.thehindu.com/news/national/in-12-states-ngo-prathams-second-chance-programme-is-helping-women-school-dropouts-appear-for-their-class-x-board-exams/article71733510.ece",
+      "summary": "As a significant percentage of older girls and women in India have not completed secondary education, this 14-year-old initiative focuses on helping them restart their educational journey and direct it towards earning a livelihood",
+      "published_at": "Mon, 23 Nov 2026 12:43:17 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/743asa/article71733561.ece/alternates/LANDSCAPE_1200/ranpurodisha.jpg",
+      "suggested_category": "States & Local",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-states",
+        "name": "The Hindu - States",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "States & Local": 8,
+          "Society, Rights & Justice": 5
+        },
+        "candidate_categories": [
+          "Society, Rights & Justice",
+          "States & Local"
+        ]
+      }
+    },
+    {
+      "raw_id": "8c00dbc4280f88b5fc",
+      "title": "Cyclone Akvan to make landfall between Nellore and Tuni in Andhra as very severe storm on November 20",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/cyclone-akvan-to-cross-andhra-coast-between-nellore-and-tuni-by-november-20-noon-says-imd/article71706785.ece",
+      "summary": "Andhra fishermen, still awaiting compensation for Cyclone Arnab’s losses, are told to stay ashore till November 20",
+      "published_at": "Tue, 17 Nov 2026 18:04:28 +0530",
+      "image_url": "https://th-i.thgim.com/public/news/national/andhra-pradesh/4dag1z/article71707041.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-11-16%20at%2012.15.06%20PM.jpeg",
+      "suggested_category": "States & Local",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-states",
+        "name": "The Hindu - States",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "States & Local": 8
+        },
+        "candidate_categories": [
+          "States & Local"
+        ]
+      }
+    },
+    {
+      "raw_id": "e43a4bfe6c62742039",
+      "title": "Bill to regulate use of government premises, proposal on reversing anti-conversion Act in Karnataka likely to be brought before Congress Legislature Party",
+      "url": "https://www.thehindu.com/news/national/karnataka/bill-to-regulate-use-of-government-premises-proposal-on-reversing-anti-conversion-act-likely-to-be-brought-before-congress-legislature-party/article71788762.ece",
+      "summary": "There was discussion on the proposed Karnataka Regulation of Use of Government Premises and Public Property Bill and the proposal to reverse the Karnataka Protection of Right to Freedom of Religion Act, 2022",
+      "published_at": "Tue, 08 Dec 2026 06:26:19 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/86p7dc/article71788806.ece/alternates/LANDSCAPE_1200/DSC_9630.JPG",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Governance & Administration": 5
+        },
+        "candidate_categories": [
+          "Governance & Administration"
+        ]
+      }
+    },
+    {
+      "raw_id": "2a3f515cff63ab4e51",
+      "title": "Delimitation Bill stand may adversely impact AIMIM, ASP prospects in U.P. polls: observers",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/delimitation-bill-stand-may-adversely-impact-aimim-asp-prospects-in-up-polls-observers/article71786725.ece",
+      "summary": "Samajik Parivartan Morcha is aiming to consolidate Scheduled Caste and minority voters in the State",
+      "published_at": "Tue, 08 Dec 2026 05:38:07 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/s8tkb0/article71786990.ece/alternates/LANDSCAPE_1200/20261126123L.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Politics & Elections": 1,
+          "Governance & Administration": 4,
+          "Society, Rights & Justice": 1
+        },
+        "candidate_categories": [
+          "Governance & Administration",
+          "Politics & Elections",
+          "Society, Rights & Justice"
+        ]
+      }
+    },
+    {
+      "raw_id": "b9e5ec35864d72b57f",
+      "title": "Bihar Assembly ratifies 132nd Constitution Amendment Bill on delimitation and women’s quota",
+      "url": "https://www.thehindu.com/news/national/bihar/bihar-assembly-set-to-ratify-132nd-constitution-amendment-bill-on-delimitation-and-womens-quota-on-december-7/article71785742.ece",
+      "summary": "The ruling National Democratic Alliance (NDA) has 202 members in the 243-member Assembly",
+      "published_at": "Tue, 08 Dec 2026 04:20:14 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/2teqd5/article71785760.ece/alternates/LANDSCAPE_1200/20261202065L.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Governance & Administration": 4
+        },
+        "candidate_categories": [
+          "Governance & Administration"
+        ]
+      }
+    },
+    {
+      "raw_id": "8d3d357ee00a36f672",
+      "title": "Madhya Pradesh Assembly ratifies Constitution (132nd Amendment) Bill, 2026",
+      "url": "https://www.thehindu.com/news/national/madhya-pradesh/madhya-pradesh-assembly-ratifies-constitution-132nd-amendment-bill-2026/article71786334.ece",
+      "summary": "Leader of Opposition Umang Singhar said, “The Women’s Reservation Bill was passed unanimously in 2023 but the BJP government stalled its implementation for three years. The BJP’s intention is not reservation, but to manipulate seats and elections through delimitation.”",
+      "published_at": "Tue, 08 Dec 2026 02:39:17 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/3ihq4d/article71786337.ece/alternates/LANDSCAPE_1200/20261206465L.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Politics & Elections": 1,
+          "Governance & Administration": 4
+        },
+        "candidate_categories": [
+          "Governance & Administration",
+          "Politics & Elections"
+        ]
+      }
+    },
+    {
+      "raw_id": "d3e4fe0afb47a5af27",
+      "title": "Assam, Manipur Assemblies ratify Constitution (132nd Amendment) Bill",
+      "url": "https://www.thehindu.com/news/national/manipur/manipur-assembly-passes-resolution-to-ratify-132nd-constitutional-amendment/article71786645.ece",
+      "summary": "“Our indigenous and Scheduled Caste communities will not be penalised for controlling their population. Call it gerrymander or whatever you like, we will protect our civilisation,” Himanta Biswa Sarma said, adding he would not mind if the delimitation exercise is called ‘Himantamandering’",
+      "published_at": "Tue, 08 Dec 2026 02:27:01 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/273lhy/article71786660.ece/alternates/LANDSCAPE_1200/PTI12_07_2026_000051B.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Governance & Administration": 4,
+          "Society, Rights & Justice": 1
+        },
+        "candidate_categories": [
+          "Governance & Administration",
+          "Society, Rights & Justice"
+        ]
+      }
+    },
+    {
+      "raw_id": "ccdf38427d91e8baaf",
+      "title": "Tejashwi should have apologised in Assembly: Rohini Acharya on RJD MPs supporting delimitation bill",
+      "url": "https://www.thehindu.com/news/national/bihar/tejashwi-should-have-apologised-in-assembly-rohini-acharya-on-rjd-mps-supporting-delimitation-bill/article71788869.ece",
+      "summary": "\"In fact, he should have apologised on behalf of all those who had erred inside the Lok Sabha. There was no point in such theatrics inside the Vidhan Sabha,\" she said on Tejashwi Yadav",
+      "published_at": "Tue, 08 Dec 2026 01:46:56 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/k379k2/article71788875.ece/alternates/LANDSCAPE_1200/PTI12_07_2026_000295B.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Governance & Administration": 4
+        },
+        "candidate_categories": [
+          "Governance & Administration"
+        ]
+      }
+    },
+    {
+      "raw_id": "38ff3490ee6db98ae5",
+      "title": "Safety audit initiated in Fort Kochi ahead of Christmas-New Year festivities",
+      "url": "https://www.thehindu.com/news/national/kerala/safety-audit-initiated-in-fort-kochi-ahead-of-christmas-new-year-festivities/article71788130.ece",
+      "summary": "Fire incidents, including the September 29 blaze that gutted 218-year-old heritage property Koder House and recent restaurant fire at Kunnumpuram, have heightened safety concerns in the busy tourist destination",
+      "published_at": "Tue, 08 Dec 2026 01:20:50 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/qppyrv/article71788613.ece/alternates/LANDSCAPE_1200/Fire02.JPG",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Governance & Administration": 4
+        },
+        "candidate_categories": [
+          "Governance & Administration"
+        ]
+      }
+    },
+    {
+      "raw_id": "4e3e0483a856fd44b6",
+      "title": "Why bureaucrats are not included in corruption cases against former Ministers? asks Madras High Court judge",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/why-bureaucrats-are-not-included-in-corruption-cases-against-former-ministers-asks-madras-high-court-judge/article71787041.ece",
+      "summary": "Justice V. Lakshminarayanan poses the question during the hearing of petitions filed by former Ministers E.V. Velu and Anbil Mahesh Poyyamozhi",
+      "published_at": "Tue, 08 Dec 2026 00:45:08 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/293qqt/article71788842.ece/alternates/LANDSCAPE_1200/IMG_IMG_High_Court_Build_2_1_P0EMN40M.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Governance & Administration": 4,
+          "Society, Rights & Justice": 1
+        },
+        "candidate_categories": [
+          "Governance & Administration",
+          "Society, Rights & Justice"
+        ]
+      }
+    },
+    {
+      "raw_id": "814367a325e4ae4a7a",
+      "title": "Five NDA-ruled States ratify delimitation Bill",
+      "url": "https://www.thehindu.com/news/national/five-nda-ruled-states-ratify-delimitation-bill/article71788250.ece",
+      "summary": "RJD, whose three MPs allegedly backed the amendment in the Lok Sabha, opposes the Bill in the Bihar Assembly; West Bengal, Delhi, Chhattisgarh, and Tripura call special Assembly sessions",
+      "published_at": "Mon, 07 Dec 2026 23:21:35 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/vohhc/article71788714.ece/alternates/LANDSCAPE_1200/20261207201L.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Governance & Administration": 4
+        },
+        "candidate_categories": [
+          "Governance & Administration"
+        ]
+      }
+    },
+    {
+      "raw_id": "0f29dfc9f5713aa557",
+      "title": "Women Reservation Bill: In 20 States & UTs less than 10% MLAs are female | Data",
+      "url": "https://www.thehindu.com/data/women-reservation-bill-in-20-states-uts-less-than-10-mlas-are-female-data/article67338512.ece",
+      "summary": "Share of women parliamentarians has never exceeded 15% in the past general elections",
+      "published_at": "Thu, 16 Apr 2026 14:19:09 +0530",
+      "image_url": "https://th-i.thgim.com/public/news/national/15d1co/article67338517.ece/alternates/LANDSCAPE_1200/women%20reservation%20bill.jpeg",
+      "suggested_category": "States & Local",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-states",
+        "name": "The Hindu - States",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Politics & Elections": 1,
+          "Governance & Administration": 4,
+          "States & Local": 8
+        },
+        "candidate_categories": [
+          "Governance & Administration",
+          "Politics & Elections",
+          "States & Local"
+        ]
+      }
+    },
+    {
+      "raw_id": "f1ce8e6375681a9831",
+      "title": "Issues surrounding UGC regulations | Explained",
+      "url": "https://www.thehindu.com/education/issues-surrounding-ugc-regulations-explained/article70591507.ece",
+      "summary": "What prompted the Supreme Court to halt the UGC’s revised equity framework? Why has the definition of caste-based discrimination triggered opposition from unreserved categories? Why does the court believe certain provisions may be open to misuse?",
+      "published_at": "Mon, 07 Dec 2026 16:46:18 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/cgy0k5/article70592903.ece/alternates/LANDSCAPE_1200/20260128282L.jpg",
+      "suggested_category": "Society, Rights & Justice",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-education",
+        "name": "The Hindu - Education",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Governance & Administration": 4,
+          "Society, Rights & Justice": 10
+        },
+        "candidate_categories": [
+          "Governance & Administration",
+          "Society, Rights & Justice"
+        ]
+      }
+    },
+    {
+      "raw_id": "420765b7408a5448f1",
+      "title": "Are UGC regulations becoming a barrier for foreign university campuses in India?",
+      "url": "https://www.thehindu.com/education/are-ugc-regulations-becoming-a-barrier-for-foreign-university-campuses-in-india/article71742739.ece",
+      "summary": "The UGC may cancel approval if activities are “against the interest of India” and may impose “any other conditions” from time to time. Interpretation of the Regulations rests with the Commission itself.",
+      "published_at": "Mon, 07 Dec 2026 16:14:49 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/bpmpuc/article71742873.ece/alternates/LANDSCAPE_1200/iStock-83454998.jpg",
+      "suggested_category": "Society, Rights & Justice",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-education",
+        "name": "The Hindu - Education",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Governance & Administration": 4,
+          "Society, Rights & Justice": 12
+        },
+        "candidate_categories": [
+          "Governance & Administration",
+          "Society, Rights & Justice"
+        ]
+      }
+    },
+    {
+      "raw_id": "e484d4e66720f64dfa",
+      "title": "International Leo Day Celebration Kalinga University: कलिंगा विश्वविद्यालय में अंतरराष्ट्रीय लियो दिवस और मूवी नाइट की धूम, नए सदस्यों का इंस्टॉलेशन और विशेष घोषणाएं",
+      "url": "https://theruralpress.in/uncategorized/kalinga-university-international-leo-day-celebration-movie-night-raipur/",
+      "summary": "International Leo Day Celebration Kalinga University: लायंस क्लब इंटरनेशनल डिस्ट्रिक्ट 3233-C द्वारा युवा नेतृत्व, आपसी सहयोग और समाज सेवा को बढ़ावा देने के उद्देश्य से कलिंगा विश्वविद्यालय के सभागार में एक विशेष समारोह एवं मूवी नाइट के साथ अंतरराष्ट्रीय लियो दिवस मनाया गया। कार्यक्रम में मुख्य अतिथि के रूप में डिस्ट्रिक्ट गवर्नर PMJF लायन रिपुदमन […]",
+      "published_at": "Mon, 07 Dec 2026 13:15:25 +0000",
+      "image_url": "",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-rural-press",
+        "name": "The Rural Press",
+        "type": "local",
+        "selection_group": "independent_social",
+        "ownership": "SSB Media House"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "local"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "Society, Rights & Justice": 4,
+          "International & Geopolitics": 4
+        },
+        "candidate_categories": [
+          "International & Geopolitics",
+          "Society, Rights & Justice"
+        ]
+      }
+    },
+    {
+      "raw_id": "2bab6870c3bc3b5c46",
+      "title": "Israel Hell-Bent on Stalling US-Iran Ceasefire Bid",
+      "url": "https://www.newsclick.in/israel-hell-bent-stalling-us-iran-ceasefire-bid",
+      "summary": "Israel's attacks on Iran and Lebanon continue unabated, voices against it grow louder worldwide.",
+      "published_at": "Fri, 10 Apr 2026 12:22:51 +0530",
+      "image_url": "",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "newsclick",
+        "name": "Newsclick",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Independent digital news publication"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "independent"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "International & Geopolitics": 4
+        },
+        "candidate_categories": [
+          "International & Geopolitics"
+        ]
+      }
+    },
+    {
+      "raw_id": "e633d0ec8ee953cdc3",
+      "title": "Cuba is Not a Piece of Cake, Says Ambassador on US Threat",
+      "url": "https://www.newsclick.in/cuba-not-piece-cake-says-ambassador-us-threat",
+      "summary": "The Cuban Ambassador lashes out on the US–Israel War, the Iran crisis and the politics of Western blockades that generates untold human suffering.",
+      "published_at": "Wed, 01 Apr 2026 12:20:54 +0530",
+      "image_url": "",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "newsclick",
+        "name": "Newsclick",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Independent digital news publication"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "independent"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "International & Geopolitics": 4
+        },
+        "candidate_categories": [
+          "International & Geopolitics"
+        ]
+      }
+    },
+    {
+      "raw_id": "fe0aadabc567787c2b",
+      "title": "Trump picks former UN ambassador Mike Waltz for White House Press Secretary post",
+      "url": "https://indianexpress.com/article/world/donald-trump-names-michael-waltz-as-new-white-house-press-secretary-10992572/",
+      "summary": "",
+      "published_at": "Sat, 05 Dec 2026 04:34:08 +0000",
+      "image_url": "https://images.indianexpress.com/2026/12/Photo-2026-12-05T101641.669.jpg",
+      "suggested_category": "International & Geopolitics",
+      "priority_discovery": false,
+      "source": {
+        "id": "indian-express-world",
+        "name": "The Indian Express - World",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "Indian Express Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "International & Geopolitics": 12
+        },
+        "candidate_categories": [
+          "International & Geopolitics"
+        ]
+      }
+    },
+    {
+      "raw_id": "45d5f3ea2deea13a3f",
+      "title": "Xi, Putin slam Western protectionism and sanctions as Trump arrives in China for high-stakes talks",
+      "url": "https://indianexpress.com/article/world/apec-summit-shenzhen-xi-jinping-putin-trump-trilateral-meeting-trade-sanctions-10968448/",
+      "summary": "",
+      "published_at": "Wed, 18 Nov 2026 12:13:23 +0000",
+      "image_url": "https://images.indianexpress.com/2026/11/putin-xi-1.jpg",
+      "suggested_category": "International & Geopolitics",
+      "priority_discovery": false,
+      "source": {
+        "id": "indian-express-world",
+        "name": "The Indian Express - World",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "Indian Express Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "International & Geopolitics": 12
+        },
+        "candidate_categories": [
+          "International & Geopolitics"
+        ]
+      }
+    },
+    {
+      "raw_id": "6cafc05b93a82bbd7a",
+      "title": "UNHRC adopts call for Myanmar to comply with ICJ genocide ruling",
+      "url": "https://www.thehindu.com/news/international/unhrc-adopts-call-for-myanmar-to-comply-with-icj-genocide-ruling/article71789829.ece",
+      "summary": "Myanmar, which is facing ongoing credentials issues at the UNGA in New York, was not represented. Its government has dismissed as “unfair” the International Court of Justice finding of genocide against the Rohingya in a brutal 2017 military operation",
+      "published_at": "Tue, 08 Dec 2026 07:20:52 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/4wnu9j/article71789844.ece/alternates/LANDSCAPE_1200/2026-11-19T101513Z_1144479296_RC2WQOADW602_RTRMADP_3_MYANMAR-ROHINGYA-WORLD-COURT.jpg",
+      "suggested_category": "International & Geopolitics",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-international",
+        "name": "The Hindu - International",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Society, Rights & Justice": 1,
+          "International & Geopolitics": 9
+        },
+        "candidate_categories": [
+          "International & Geopolitics",
+          "Society, Rights & Justice"
+        ]
+      }
+    },
+    {
+      "raw_id": "97c8566516137b791e",
+      "title": "‘Who is boss?’ Zelenskyy questions Trump's resolve on Putin",
+      "url": "https://www.thehindu.com/news/international/who-is-boss-zelenskyy-questions-trumps-resolve-on-putin/article71785630.ece",
+      "summary": "The Kremlin had announced that Russian Foreign Minister Sergey Lavrov, not President Putin, would lead Moscow's delegation to the G20 leaders' summit, scheduled for December 14-15 in Miami",
+      "published_at": "Mon, 07 Dec 2026 10:24:49 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/agq8cf/article71785631.ece/alternates/LANDSCAPE_1200/2026-12-06T170323Z_932716961_RC2E2PAZ8KIQ_RTRMADP_3_UKRAINE-CRISIS-BRITAIN.JPG",
+      "suggested_category": "International & Geopolitics",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-international",
+        "name": "The Hindu - International",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "International & Geopolitics": 9
+        },
+        "candidate_categories": [
+          "International & Geopolitics"
+        ]
+      }
+    },
+    {
+      "raw_id": "66f0ce916f959187e7",
+      "title": "Pakistan gold mine was attacked using massive car bomb, official says",
+      "url": "https://www.thehindu.com/news/international/pakistan-gold-mine-was-attacked-using-massive-car-bomb-official-says/article71784068.ece",
+      "summary": "The separatist Baloch Liberation Front has ​claimed responsibility for the attack, which comes as a setback to Islamabad's efforts to seek international ⁠investment in the volatile region's mining and mineral sectors",
+      "published_at": "Sun, 06 Dec 2026 19:52:54 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/hic02p/article71784115.ece/alternates/LANDSCAPE_1200/AP12_06_2026_000126B.jpg",
+      "suggested_category": "International & Geopolitics",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-international",
+        "name": "The Hindu - International",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "International & Geopolitics": 9
+        },
+        "candidate_categories": [
+          "International & Geopolitics"
         ]
       }
     }

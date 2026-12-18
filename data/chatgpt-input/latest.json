@@ -1,11 +1,11 @@
 {
   "task": "Review every supplied part, discover the most consequential events from the supplied evidence, cluster related reports, assign the best-fit broad news category dynamically and produce up to 150 processed stories using schema/processed-news.schema.json. The final portfolio must contain at least five well-supported stories in every category. Treat social attention as a discovery signal rather than verification. More than half of the final stories must originate with independent, local or social discovery, using the first source in each story as the discovery source; established outlets may account for no more than half.",
-  "prepared_at": "2026-12-17T20:41:01.343827+00:00",
-  "input_count": 426,
+  "prepared_at": "2026-12-18T05:34:35.801175+00:00",
+  "input_count": 437,
   "supplied_count": 200,
   "source_mix": {
-    "independent_social": 114,
-    "established_or_other": 86,
+    "independent_social": 122,
+    "established_or_other": 78,
     "independent_social_majority_required": true
   },
   "part_count": 5,
@@ -17,41 +17,6 @@
     "data/chatgpt-input/parts/part-05.json"
   ],
   "items": [
-    {
-      "raw_id": "10c5eef4b5c7b8a3a5",
-      "title": "Rajasthan Zila Parishad Election Result: राजस्थान के 3 जिला परिषदों में कांग्रेस की जीत, बारां में BSP का कब्जा, कौन जीता-कौन हारा? देखें पूरी लिस्ट",
-      "url": "https://theruralpress.in/politics/rajasthan-zila-parishad-election-result-bjp-congress-bsp/",
-      "summary": "जयपुर। राजस्थान के जिला परिषद और पंचायत समिति चुनावों के नतीजों ने भारतीय जनता पार्टी (BJP) को बड़ा झटका लगा है। प्रदेश की चार जिला परिषदों में से किसी में भी बीजेपी स्पष्ट बहुमत हासिल नहीं कर सकी। वहीं, कांग्रेस ने कोटा, श्रीगंगानगर और करौली में शानदार प्रदर्शन करते हुए अपनी स्थिति मजबूत की। दूसरी […]",
-      "published_at": "Thu, 17 Dec 2026 15:02:54 +0000",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-rural-press",
-        "name": "The Rural Press",
-        "type": "local",
-        "selection_group": "independent_social",
-        "ownership": "SSB Media House"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "local"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "Politics & Elections": 4,
-          "Protests": 1
-        },
-        "candidate_categories": [
-          "Politics & Elections",
-          "Protests"
-        ]
-      }
-    },
     {
       "raw_id": "3163560e4b9e88361d",
       "title": "The Kavita Show/UP Election 2027: चुनावी हार के बावजूद मायावती के साथ क्यों खड़े हैं उनके समर्थक?",
@@ -152,6 +117,41 @@
       }
     },
     {
+      "raw_id": "31a36adba9f99188fc",
+      "title": "Senior Advocate KP Satheesan elected president of Kerala High Court Advocates' Association",
+      "url": "https://www.barandbench.com/news/litigation/senior-advocate-kp-satheesan-elected-president-of-kerala-high-court-advocates-association",
+      "summary": "Senior counsel KP Satheesan has been elected as the president of the Kerala High Court Advocates' Association (KHCAA) for the year 2027. Advocates TR Ranjith and Bindu OV were elected Vice President while advocate Santosh Peter won the race for secretary. Advocate Premchand R Nair was elected treasurer. The following were elected as members of the executive committee: Tony Augustine; Abhijith ER; Paul P Abraham; Jackson Johny; Aswathy Vijayakumar; and Hridya S (woman's reservation). The elections were held on December 17 at the High Court auditorium. Senior counsel Satheesan has over five decades of experience in the legal profession. He was enrolled as an advocate in December 1973 and began practising before the Kerala High Court in 1980. He was designated as a Senior Advocate by the Court on November 1, 2012. He has represented several government bodies and institutions, including the Central Bureau of Investigation (CBI), CUSAT, Southern Railway and the National Highways Authority of India (NHAI). #Breaking KHCAA Election Results Senior counsel KP Satheesan has been elected as President of the Kerala High Court Advocates’ Association (KHCAA) for 2027. pic.twitter.com/rdOYsIaiwy ",
+      "published_at": "Fri, 18 Dec 2026 10:00:41 +0530",
+      "image_url": "https://cf-images.assettype.com/barandbench/2026-12-18/juayttn0/B-dealstreet-WEB-SITE-C-copy.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "bar-and-bench",
+        "name": "Bar & Bench",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Legal news publication"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "independent"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "Politics & Elections": 2,
+          "Governance & Administration": 1
+        },
+        "candidate_categories": [
+          "Governance & Administration",
+          "Politics & Elections"
+        ]
+      }
+    },
+    {
       "raw_id": "e409896708ec8a2ed1",
       "title": "Data | How election fund was spent during 2021 State polls",
       "url": "https://www.thehindu.com/data/data-how-election-fund-was-spent-during-2021-state-polls/article65033242.ece",
@@ -187,77 +187,11 @@
       }
     },
     {
-      "raw_id": "b665f34317c6a9ab10",
-      "title": "Not possible to complete GBA polls by February 15, Karnataka SEC tells Supreme Court",
-      "url": "https://www.thehindu.com/news/national/not-possible-to-complete-gba-polls-by-february-15-karnataka-sec-tells-supreme-court/article71827627.ece",
-      "summary": "SEC says it has to segregate rural and urban voters, which will require fieldwork and take considerable time; it provides two schedules to complete the electoral roll-related work and conduct the elections",
-      "published_at": "Thu, 17 Dec 2026 22:58:58 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/cdorwf/article71828477.ece/alternates/LANDSCAPE_1200/Supreme-Court-tGCSGUB9F7.3.jpg.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Politics & Elections": 3
-        },
-        "candidate_categories": [
-          "Politics & Elections"
-        ]
-      }
-    },
-    {
-      "raw_id": "9e473471685affe0d7",
-      "title": "Congress to hold Jan Sabhas in over 10,500 blocks on Foundation Day",
-      "url": "https://www.thehindu.com/news/national/congress-to-hold-jan-sabhas-in-over-10500-blocks-on-foundation-day/article71827899.ece",
-      "summary": "Party leader Venugopal accuses Centre of using delimitation and women’s reservation as a cover to redraw constituencies for electoral advantage",
-      "published_at": "Fri, 18 Dec 2026 00:17:42 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/on68hc/article71828585.ece/alternates/LANDSCAPE_1200/20261210349L.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Politics & Elections": 1
-        },
-        "candidate_categories": [
-          "Politics & Elections"
-        ]
-      }
-    },
-    {
       "raw_id": "b5a84939ff74ead7c1",
       "title": "Dhaka-Delhi in talks for Tarique Rahman’s India visit says Acting Foreign Minister Kobir",
       "url": "https://www.thehindu.com/news/international/dhaka-delhi-in-talks-for-tarique-rahmans-india-visit-says-acting-foreign-minister-kobir/article71828445.ece",
       "summary": "Humayun Kobir’s remarks came on a day when New Delhi hosted Bangladesh’s Health and Family Welfare Minister Sardar Md. Sakhawat Husain who chaired the Candidates’ Forum organised as part of the election of the World Health Organisation (WHO) Regional Director for South-East Asia",
-      "published_at": "Thu, 17 Dec 2026 22:54:01 +0530",
+      "published_at": "Fri, 18 Dec 2026 10:05:40 +0530",
       "image_url": "https://th-i.thgim.com/public/incoming/afuegs/article71828463.ece/alternates/LANDSCAPE_1200/HXjPgs2bcAATfOF.jpg",
       "suggested_category": "International & Geopolitics",
       "priority_discovery": false,
@@ -288,6 +222,39 @@
           "International & Geopolitics",
           "Politics & Elections",
           "Society, Rights & Justice"
+        ]
+      }
+    },
+    {
+      "raw_id": "0f9b11f5556fd9dc31",
+      "title": "Kirti Azad defends vote on delimitation-linked women’s Act, questions Mahua Moitra’s conduct",
+      "url": "https://www.thehindu.com/news/national/west-bengal/kirti-azad-defends-vote-on-delimitation-linked-womens-act-questions-mahua-moitras-conduct/article71829658.ece",
+      "summary": "Mr. Azad also claimed that after the TMC was routed in the West Bengal elections, Ms. Moitra had questioned whether Mamata Banerjee has lost her mental balance when she appointed Kalyan Banerjee as chief whip",
+      "published_at": "Fri, 18 Dec 2026 07:40:13 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/cjdchs/article71829663.ece/alternates/LANDSCAPE_1200/20261217312L.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Politics & Elections": 1
+        },
+        "candidate_categories": [
+          "Politics & Elections"
         ]
       }
     },
@@ -395,6 +362,43 @@
         "candidate_categories": [
           "Politics & Elections",
           "States & Local"
+        ]
+      }
+    },
+    {
+      "raw_id": "bd39782aa5cfa10083",
+      "title": "New York City moves to regulate Amazon deliveries as company threatens new fees",
+      "url": "https://www.thehindu.com/news/international/new-york-city-moves-to-regulate-amazon-deliveries-as-company-threatens-new-fees/article71828797.ece",
+      "summary": "Amazon has warned that it may shift delivery operations outside of the city and has been running an extraordinary public pressure campaign against the bill",
+      "published_at": "Fri, 18 Dec 2026 03:17:07 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/u73zln/article71828798.ece/alternates/LANDSCAPE_1200/2026-12-11T020704Z_140477350_RC2C5PAG2IT1_RTRMADP_3_NEW-YORK-HANUKKAH-MAMDANI.JPG",
+      "suggested_category": "International & Geopolitics",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-international",
+        "name": "The Hindu - International",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Politics & Elections": 1,
+          "Governance & Administration": 1,
+          "International & Geopolitics": 8
+        },
+        "candidate_categories": [
+          "Governance & Administration",
+          "International & Geopolitics",
+          "Politics & Elections"
         ]
       }
     },
@@ -774,12 +778,12 @@
       }
     },
     {
-      "raw_id": "76cdc641b873d77c10",
-      "title": "Jharkhand Police detain hundreds of students heading to Ranchi for protests",
-      "url": "https://www.thehindu.com/news/national/jharkhand/jharkhand-police-detain-hundreds-of-students-heading-to-ranchi-for-protests/article71827207.ece",
-      "summary": "Opposition BJP raises the issue on the first day of the winter session of Jharkhand Legislative Assembly; shouting anti-government slogans, BJP MLAs accused Hemant Soren government of harassing students",
-      "published_at": "Thu, 17 Dec 2026 22:13:05 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/3p12ij/article71828386.ece/alternates/LANDSCAPE_1200/20261217425L.jpg",
+      "raw_id": "1574868c0ef7f256e3",
+      "title": "NISHAD party ends protest after assurance from U.P. government",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/nishad-party-ends-protest-after-assurance-from-up-government/article71828107.ece",
+      "summary": "",
+      "published_at": "Fri, 18 Dec 2026 00:53:15 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/49nn8q/article71828620.ece/alternates/LANDSCAPE_1200/20261217318L.jpg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -799,12 +803,10 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Protests": 4,
-          "Society, Rights & Justice": 4
+          "Protests": 4
         },
         "candidate_categories": [
-          "Protests",
-          "Society, Rights & Justice"
+          "Protests"
         ]
       }
     },
@@ -838,6 +840,43 @@
         },
         "candidate_categories": [
           "Governance & Administration"
+        ]
+      }
+    },
+    {
+      "raw_id": "525e6d968721fcd7dc",
+      "title": "Madras HC warns of President’s Rule in Tamil Nadu over failure to implement court order",
+      "url": "https://www.thenewsminute.com/tamil-nadu/madras-hc-warns-of-presidents-rule-in-tamil-nadu-over-failure-to-implement-court-order",
+      "summary": "The Madras High Court warned that it would impose President’s rule in Tamil Nadu, due to what the court termed a breakdown of law and order. The court orally remarked on Thursday, December 17, that it would invoke Article 356 of the Constitution, which provides for President’s Rule, while questioning the state government’s alleged failure to enforce a 22-year-old court order in a land dispute in Chennai’s Kolathur. Justice V Lakshminarayanan made the remarks while hearing a petition over the execution of a civil court decree concerning more than six acres of land. The judge said the police had failed to comply with judicial directions and described the situation as a “complete breakdown of law and order”. “You owe a duty under Article 261. I will invoke Article 356 next. 256 also. There is a complete breakdown of law and order. Police are refusing to abide by court orders,” the judge said, according to Bar and Bench. Article 261 requires \"full faith and credit\" across the entire country for the public acts, records, and judicial proceedings of the Union and every State, Article 356 allows the President to impose President’s Rule, and Article 256 requires every state to use its exec",
+      "published_at": "Fri, 18 Dec 2026 04:54:51 +0000",
+      "image_url": "https://cf-images.assettype.com/tnm/import/sites/default/files/Madras_High_Court_7.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-news-minute",
+        "name": "The News Minute",
+        "type": "local",
+        "selection_group": "independent_social",
+        "ownership": "Independent regional digital newsroom"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "local"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "Governance & Administration": 2,
+          "States & Local": 1,
+          "Society, Rights & Justice": 1
+        },
+        "candidate_categories": [
+          "Governance & Administration",
+          "Society, Rights & Justice",
+          "States & Local"
         ]
       }
     },
@@ -912,11 +951,155 @@
       }
     },
     {
+      "raw_id": "4b024621764f9af41a",
+      "title": "North East Supreme Court Women Lawyers Consortium formed; Justices Ujjal Bhuyan and N Kotiswar Singh hail move",
+      "url": "https://www.barandbench.com/news/litigation/north-east-supreme-court-women-lawyers-consortium-formed-justices-ujjal-bhuyan-and-n-kotiswar-singh-hail-move",
+      "summary": "Supreme Court Justices Ujjal Bhuyan and N Kotiswar Singh welcomed the formation of the North East Supreme Court Women Lawyers Consortium (NE-SCWL). He said that it is a significant initiative towards promoting the participation and representation of women lawyers from the north-eastern States before the Supreme Court. In a message dated December 16, Justice Bhuyan said, \"Diversity in the legal profession is not merely a matter of representation; it enriches legal discourse, brings diverse perspectives to the forefront and strengthens the justice delivery system.\" He expressed hope that the Consortium would emerge as a strong platform for professional solidarity, mentorship and the advancement of access to justice, particularly in the north-eastern region. The Consortium was launched at the residence of Supreme Court Justice Kotiswar Singh. Justice Singh said the region possesses a distinctive constitutional, cultural and legal landscape. \"Stronger representation of its women lawyers in the Supreme Court can bring valuable regional perspectives to legal discourse and enrich our collective understanding of the constitutional questions that concern these communities,\" he opined. He sa",
+      "published_at": "Fri, 18 Dec 2026 10:25:52 +0530",
+      "image_url": "https://cf-images.assettype.com/barandbench/2026-12-16/cg3yx4z3/225029.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "bar-and-bench",
+        "name": "Bar & Bench",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Legal news publication"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "independent"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "Governance & Administration": 1,
+          "Society, Rights & Justice": 6,
+          "Environment, Health & Science": 1
+        },
+        "candidate_categories": [
+          "Environment, Health & Science",
+          "Governance & Administration",
+          "Society, Rights & Justice"
+        ]
+      }
+    },
+    {
+      "raw_id": "c4a184b515732109bf",
+      "title": "Absolutely anti-student: Karnataka High Court on NLSIU not condoning student's 6-day attendance shortage",
+      "url": "https://www.barandbench.com/news/litigation/absolutely-anti-student-karnataka-high-court-on-nlsiu-not-condoning-students-6-day-attendance-shortage",
+      "summary": "The Karnataka High Court on Thursday questioned the National Law School of India University (NLSIU) on why it refused to condone a student's attendance shortage of 6 days. The division bench comprising of Chief Justice Vibhu Bakhru and Justice KS Hemalekha was hearing an appeal by a second-year student. He had missed the first 6 days of his second year's third trimester, which had started on March 2, and sought condonation of the consequent attendance shortage. He explained that his grandmother had passed away on February 11 during his internship period. After he demise, the student had attended her funeral rites before resuming his internship. Following the internship, he returned home on February 28 and stayed back till March 8. He resumed attending classes on March 9 and submitted a request to NLSIU to excuse his absence. He explained that he had stayed back a few additional days with his family to cope with the death of his grandmother. The NLSIU's academic review committee, however, rejected the student's attendance shortfall condonation request. The university also directed him to take readmission to the second year from the commencement of the second trimester of the 2026-27",
+      "published_at": "Fri, 18 Dec 2026 10:24:00 +0530",
+      "image_url": "https://cf-images.assettype.com/barandbench/2020-10/5d28d9a1-bb0b-451b-8fee-e83b371720a5/NLSIU_Blr.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "bar-and-bench",
+        "name": "Bar & Bench",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Legal news publication"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "independent"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "Governance & Administration": 1,
+          "Society, Rights & Justice": 3
+        },
+        "candidate_categories": [
+          "Governance & Administration",
+          "Society, Rights & Justice"
+        ]
+      }
+    },
+    {
+      "raw_id": "1808db75b28a1f8737",
+      "title": "Resolüt Partners, AZB act on ixigo's ~$150 million majority acquisition and open offer of Yatra India",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india",
+      "summary": "Le Travenues Technology Limited (ixigo) is set to acquire a controlling stake of up to 62.66% in Yatra Online Limited from subsidiaries of its Nasdaq-listed parent, Yatra Online, Inc., for a consideration of up to ~$110 million. In addition, ixigo will undertake a mandatory open offer for 26% of Yatra’s total issued share capital, for an additional consideration of upto ~$40 million. Resolüt Partners is serving as the lead counsel for ixigo on this transaction. The transaction team consists of Shreyas Bhushan (Partner), Prashant Khurana (Counsel), Shivam Yadav (Senior Associate), Associates Hiya Gandhi, Agrim Mor, Sharia Shoaib and Samaahith Addoor. Shreyas Bhushan AZB & Partners is advising Yatra India on this transaction. The transaction team consisted of Anil Kasturi (Senior Partner), Niladri Maulik (Senior Partner), Siddharth Khanna (Partner), Kanika Jaggi (Senior Associate), Associates Mayank Sharma, Gunjan Hariramani and Adrija Shukla. Hemangini Dadwal (Senior Partner) and Palak Jagetia (Associate) advised on competition law aspects. The deal would bring together ixigo’s consumer travel platforms and Yatra’s corporate travel business and hotel network, spanning 1,300 large an",
+      "published_at": "Thu, 17 Dec 2026 13:33:22 +0530",
+      "image_url": "https://cf-images.assettype.com/barandbench/2026-12-16/sd7vxymg/1000717847.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "bar-and-bench",
+        "name": "Bar & Bench",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Legal news publication"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "independent"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "Governance & Administration": 1,
+          "Economy & Employment": 1,
+          "Sports": 1
+        },
+        "candidate_categories": [
+          "Economy & Employment",
+          "Governance & Administration",
+          "Sports"
+        ]
+      }
+    },
+    {
+      "raw_id": "ada135bad8fd7e361e",
+      "title": "Winter session of Parliament: Government lists six new Bills, including stricter anti-doping law",
+      "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-government-lists-six-new-bills-including-stricter-anti-doping-law/article71829870.ece",
+      "summary": "The Banking Corporate Governance Reforms Bill, 2026, to amend the Banking Companies Acts and the State Bank of India Act to align public sector bank governance with modern global standards has also been listed in the business",
+      "published_at": "Fri, 18 Dec 2026 10:32:44 +0530",
+      "image_url": "https://th-i.thgim.com/public/news/national/hwf3bx/article67730690.ece/alternates/LANDSCAPE_1200/NKV-NewParliament.JPG",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Governance & Administration": 9,
+          "Economy & Employment": 2
+        },
+        "candidate_categories": [
+          "Economy & Employment",
+          "Governance & Administration"
+        ]
+      }
+    },
+    {
       "raw_id": "6b9310d0a775243c78",
       "title": "Epstein records Bill becomes law as united U.S. Congress swiftly overrides Trump's veto",
       "url": "https://www.thehindu.com/news/international/epstein-records-bill-becomes-law-as-united-us-congress-swiftly-overrides-trumps-veto/article71828616.ece",
       "summary": "The Bill that Trump vetoed had passed the Senate without opposition this month and the House nearly unanimously.",
-      "published_at": "Fri, 18 Dec 2026 01:04:58 +0530",
+      "published_at": "Fri, 18 Dec 2026 09:52:59 +0530",
       "image_url": "https://th-i.thgim.com/public/incoming/p814lr/article71828627.ece/alternates/LANDSCAPE_1200/2026-11-19T200647Z_677358732_RC2LKOAOVK5M_RTRMADP_3_USA-TRUMP-NEW-YORK-TIMES.JPG",
       "suggested_category": "International & Geopolitics",
       "priority_discovery": false,
@@ -982,12 +1165,12 @@
       }
     },
     {
-      "raw_id": "bd36c1f2ca6b2ce523",
-      "title": "Union government to conduct safety audit of all coal mines says Coal Minister G. Kishan Reddy",
-      "url": "https://www.thehindu.com/news/national/west-bengal/union-government-to-conduct-safety-audit-of-all-coal-mines-says-coal-minister-g-kishan-reddy/article71828212.ece",
-      "summary": "‘We do not want any recurrence of the incident and will work 100 % for the safety and security of the mines,’ the Minister said",
-      "published_at": "Fri, 18 Dec 2026 00:42:38 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/9jfcqk/article71828611.ece/alternates/LANDSCAPE_1200/PTI12_17_2026_000324B.jpg",
+      "raw_id": "433a08e767f9a56bae",
+      "title": "ED raids Punjab AAP leaders' premises",
+      "url": "https://www.thehindu.com/news/national/punjab/ed-raids-punjab-aap-leaders-premises/article71829860.ece",
+      "summary": "The raids come ahead of Punjab assembly polls due next year",
+      "published_at": "Fri, 18 Dec 2026 10:37:49 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/vwketb/article71829901.ece/alternates/LANDSCAPE_1200/Screenshot%206.png",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -1015,12 +1198,12 @@
       }
     },
     {
-      "raw_id": "2ad27c268f636f8146",
-      "title": "Supreme Court asks Bar Council of India to consider menstrual leave policy for law students",
-      "url": "https://www.thehindu.com/news/national/supreme-court-asks-bar-council-of-india-to-consider-menstrual-leave-policy-for-law-students/article71828079.ece",
-      "summary": "The court made the observations while hearing an appeal by an LL.M. student who had been barred from her end-semester examination at Maharashtra National Law University for falling short of the minimum attendance requirement",
-      "published_at": "Thu, 17 Dec 2026 22:51:13 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/qf6l6n/article71828467.ece/alternates/LANDSCAPE_1200/Intermediaries-GVDGTPN0A.4.jpg.jpg",
+      "raw_id": "bd36c1f2ca6b2ce523",
+      "title": "Union government to conduct safety audit of all coal mines says Coal Minister G. Kishan Reddy",
+      "url": "https://www.thehindu.com/news/national/west-bengal/union-government-to-conduct-safety-audit-of-all-coal-mines-says-coal-minister-g-kishan-reddy/article71828212.ece",
+      "summary": "‘We do not want any recurrence of the incident and will work 100 % for the safety and security of the mines,’ the Minister said",
+      "published_at": "Fri, 18 Dec 2026 10:02:53 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/9jfcqk/article71828611.ece/alternates/LANDSCAPE_1200/PTI12_17_2026_000324B.jpg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -1040,187 +1223,10 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Governance & Administration": 4,
-          "Society, Rights & Justice": 5
+          "Governance & Administration": 4
         },
         "candidate_categories": [
-          "Governance & Administration",
-          "Society, Rights & Justice"
-        ]
-      }
-    },
-    {
-      "raw_id": "c057617b795e54225e",
-      "title": "SRM School of Law announces 400 scholarships worth ₹3 crore",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/srm-school-of-law-announces-400-scholarships-worth-3-crore/article71827828.ece",
-      "summary": "The institute’s diversity scholarships will have 140 students from outside Tamil Nadu and Puducherry",
-      "published_at": "Thu, 17 Dec 2026 22:10:32 +0530",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Governance & Administration": 4,
-          "Society, Rights & Justice": 5
-        },
-        "candidate_categories": [
-          "Governance & Administration",
-          "Society, Rights & Justice"
-        ]
-      }
-    },
-    {
-      "raw_id": "0b2da1a2a1d0e734e6",
-      "title": "Andhra Deputy CM Pawan Kalyan asks Telangana to put Telugu interests above party on delimitation Bill",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-deputy-cm-pawan-kalyan-asks-telangana-to-put-telugu-interests-above-party-on-delimitation-bill/article71786087.ece",
-      "summary": "The Deputy Chief Minister says the Andhra Pradesh Reorganisation Act provided for more Assembly seats in both States, but the provision remains on paper",
-      "published_at": "Mon, 07 Dec 2026 15:13:13 +0530",
-      "image_url": "https://th-i.thgim.com/public/news/national/andhra-pradesh/hvhsqj/article71786439.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-07%20at%202.45.20%20PM.jpeg",
-      "suggested_category": "States & Local",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-states",
-        "name": "The Hindu - States",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Governance & Administration": 4,
-          "States & Local": 8
-        },
-        "candidate_categories": [
-          "Governance & Administration",
-          "States & Local"
-        ]
-      }
-    },
-    {
-      "raw_id": "bf3f4eadc12dd60298",
-      "title": "Naidu in Delhi for NDA meeting after Union Cabinet clears delimitation Bill with 50% rise in seats for all States",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-in-delhi-for-nda-meeting-after-union-cabinet-clears-delimitation-bill-with-50-rise-in-seats-for-all-states/article71750067.ece",
-      "summary": "Chandrababu Naidu joins NDA leaders in Delhi ahead of Parliament’s special sitting, as the Union Cabinet’s Bill keeps the present ratio of seats among States until 2051",
-      "published_at": "Fri, 27 Nov 2026 16:41:47 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/wjdzi9/article71745075.ece/alternates/LANDSCAPE_1200/Cyclone-Akvan-tGEIGQBD9L.3.jpg.jpg",
-      "suggested_category": "States & Local",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-states",
-        "name": "The Hindu - States",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Governance & Administration": 4,
-          "States & Local": 8
-        },
-        "candidate_categories": [
-          "Governance & Administration",
-          "States & Local"
-        ]
-      }
-    },
-    {
-      "raw_id": "f1ce8e6375681a9831",
-      "title": "Issues surrounding UGC regulations | Explained",
-      "url": "https://www.thehindu.com/education/issues-surrounding-ugc-regulations-explained/article70591507.ece",
-      "summary": "What prompted the Supreme Court to halt the UGC’s revised equity framework? Why has the definition of caste-based discrimination triggered opposition from unreserved categories? Why does the court believe certain provisions may be open to misuse?",
-      "published_at": "Mon, 07 Dec 2026 16:46:18 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/cgy0k5/article70592903.ece/alternates/LANDSCAPE_1200/20260128282L.jpg",
-      "suggested_category": "Society, Rights & Justice",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-education",
-        "name": "The Hindu - Education",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Governance & Administration": 4,
-          "Society, Rights & Justice": 10
-        },
-        "candidate_categories": [
-          "Governance & Administration",
-          "Society, Rights & Justice"
-        ]
-      }
-    },
-    {
-      "raw_id": "420765b7408a5448f1",
-      "title": "Are UGC regulations becoming a barrier for foreign university campuses in India?",
-      "url": "https://www.thehindu.com/education/are-ugc-regulations-becoming-a-barrier-for-foreign-university-campuses-in-india/article71742739.ece",
-      "summary": "The UGC may cancel approval if activities are “against the interest of India” and may impose “any other conditions” from time to time. Interpretation of the Regulations rests with the Commission itself.",
-      "published_at": "Mon, 07 Dec 2026 16:14:49 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/bpmpuc/article71742873.ece/alternates/LANDSCAPE_1200/iStock-83454998.jpg",
-      "suggested_category": "Society, Rights & Justice",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-education",
-        "name": "The Hindu - Education",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Governance & Administration": 4,
-          "Society, Rights & Justice": 12
-        },
-        "candidate_categories": [
-          "Governance & Administration",
-          "Society, Rights & Justice"
+          "Governance & Administration"
         ]
       }
     },
@@ -1695,6 +1701,113 @@
       }
     },
     {
+      "raw_id": "ad7338d0b69eed3cfb",
+      "title": "Bank of Baroda seeks dismissal of $15 billion suit by NMC founder in Bombay High Court",
+      "url": "https://www.barandbench.com/news/bank-of-baroda-seeks-dismissal-of-15-billion-suit-by-nmc-founder-in-bombay-high-court",
+      "summary": "Bank of Baroda (BoB) has filed an application before the Bombay High Court seeking dismissal of a $15 billion suit filed by NMC Group founder Dr BR Shetty. [BR Shetty v. Bank of Baroda & Ors] The application contends that Shetty has pressed the same case for over six years across courts in India, the United Arab Emirates - before the Dubai International Financial Centre (DIFC) and Abu Dhabi Global Market (ADGM) - and the United Kingdom. “The suit is the twelfth proceeding in which the Plaintiff (Shetty) has put forward the case against Defendant (BoB). Six remain pending and he continues to press the same case in them. The remaining were dismissed without any finding on the case that he keeps setting up...No court has accepted Plaintiff’s (Shetty) case,” the plea states. The suit was listed today before Justice Arif Doctor who adjourned the hearing to February 8 to grant time to Shetty to respond to the application. Justice Arif Doctor BoB asserts that the ADGM Court of First Instance found after a full trial that Shetty participated in the fraud throughout the relevant period [2012 to 2020] and held him liable on the joint administrators' insolvency and civil claims. “A suit in wh",
+      "published_at": "Thu, 17 Dec 2026 13:15:43 +0530",
+      "image_url": "https://cf-images.assettype.com/barandbench/2026-07-02/850wi8pg/ViewPoint-MIddle-Single-Image-copy.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "bar-and-bench",
+        "name": "Bar & Bench",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Legal news publication"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "independent"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "Economy & Employment": 1,
+          "Society, Rights & Justice": 1,
+          "International & Geopolitics": 1
+        },
+        "candidate_categories": [
+          "Economy & Employment",
+          "International & Geopolitics",
+          "Society, Rights & Justice"
+        ]
+      }
+    },
+    {
+      "raw_id": "d8b6fe86652a0b26dd",
+      "title": "Former Andhra Pradesh minister Basavaraju Saraiah’s brother murdered at Warangal home",
+      "url": "https://www.thenewsminute.com/telangana/former-andhra-pradesh-minister-basavaraju-saraiahs-brother-murdered-at-warangal-home",
+      "summary": "Basavaraju Kumara Swamy, 67, the brother of former Andhra Pradesh minister Basavaraju Saraiah, was murdered at his home in Kothawada, Warangal, in the early hours of Friday, December 18. Unidentified assailants allegedly entered the house through the back door and attacked Kumara Swamy with knives in his bedroom before fleeing. Family members found him seriously injured in a pool of blood and alerted the police. He died at the scene, reports said. Mattewada police and a CLUES team reached the house, inspected the scene and collected evidence. Police are questioning family members and investigating who was at home when the attack took place. They are also working to establish the motive and identify those responsible. The murder caused panic in the neighbourhood. Meanwhile, Congress workers began arriving at the house after news of the incident spread, and police are on alert to prevent any untoward incidents. Congress leader Basavaraju Saraiah formerly served as the minister for Backward Classes Welfare in the state Legislative Assembly.",
+      "published_at": "Fri, 18 Dec 2026 04:33:44 +0000",
+      "image_url": "https://cf-images.assettype.com/thenewsminute/2026-12-18/2g4ndkp7/Basavaraju-Saraiah.jpeg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-news-minute",
+        "name": "The News Minute",
+        "type": "local",
+        "selection_group": "independent_social",
+        "ownership": "Independent regional digital newsroom"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "local"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "Economy & Employment": 1,
+          "Society, Rights & Justice": 1,
+          "Sports": 1
+        },
+        "candidate_categories": [
+          "Economy & Employment",
+          "Society, Rights & Justice",
+          "Sports"
+        ]
+      }
+    },
+    {
+      "raw_id": "8e17de8c73d7ddb689",
+      "title": "Three trade deals will propel economy to new heights, says PM Modi",
+      "url": "https://www.thehindu.com/news/national/three-trade-deals-will-propel-economy-to-new-heights-says-pm-modi/article71829675.ece",
+      "summary": "The three landmark trade agreements were signed between December 12 and 16, connecting India with the 27-member European Union, Canada, and the U.S.",
+      "published_at": "Fri, 18 Dec 2026 10:32:17 +0530",
+      "image_url": "https://th-i.thgim.com/public/news/national/f0dui7/article71829684.ece/alternates/LANDSCAPE_1200/PMModi.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Economy & Employment": 8
+        },
+        "candidate_categories": [
+          "Economy & Employment"
+        ]
+      }
+    },
+    {
       "raw_id": "546c40401f6160bbef",
       "title": "Special squads formed to expose single digit lottery trade in Kozhikode",
       "url": "https://www.thehindu.com/news/national/kerala/special-squads-formed-to-expose-single-digit-lottery-trade-in-kozhikode/article70127605.ece",
@@ -1767,17 +1880,17 @@
       }
     },
     {
-      "raw_id": "f011e44120a5a7924d",
-      "title": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
-      "url": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
-      "summary": "‘The FTA represents more than 20% of the world’s GDP, two billion people, the biggest FTA we have ever had, either India or Europe’ said the Ambassador of the European Union to India Jean-Eric Paquet",
-      "published_at": "Wed, 16 Dec 2026 13:42:45 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/syjy6h/article71819079.ece/alternates/LANDSCAPE_1200/Jean-Eric%20Paquet%20European%20Union%20Ambassador%20to%20India%20%208.JPG",
-      "suggested_category": "International & Geopolitics",
+      "raw_id": "f0839817307d3fdc40",
+      "title": "Inflation reaching ‘monstrous levels’, ‘event-jeevi’ PM serving U.S. interests: Congress",
+      "url": "https://www.thehindu.com/news/national/inflation-reaching-monstrous-levels-event-jeevi-pm-serving-us-interests-congress/article71829807.ece",
+      "summary": "The Congress leader said the inflation created by the Modi government will ensure the New Year will be anything but happy",
+      "published_at": "Fri, 18 Dec 2026 10:05:09 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/esdl8o/article71829829.ece/alternates/LANDSCAPE_1200/Nearby_Shape-wiGEGGUDF8Q.3.jpg.jpg",
+      "suggested_category": "",
       "priority_discovery": false,
       "source": {
-        "id": "the-hindu-international",
-        "name": "The Hindu - International",
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
         "type": "mainstream",
         "selection_group": "established",
         "ownership": "The Hindu Group"
@@ -1792,12 +1905,10 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Economy & Employment": 5,
-          "International & Geopolitics": 12
+          "Economy & Employment": 4
         },
         "candidate_categories": [
-          "Economy & Employment",
-          "International & Geopolitics"
+          "Economy & Employment"
         ]
       }
     },
@@ -1864,41 +1975,6 @@
         },
         "candidate_categories": [
           "Economy & Employment"
-        ]
-      }
-    },
-    {
-      "raw_id": "27a9ec76680bbed350",
-      "title": "KTR may not be directly involved, but past business links are fact: Health Minister",
-      "url": "https://www.thehindu.com/news/national/telangana/ktr-may-not-be-directly-involved-but-past-business-links-are-fact-health-minister/article71828472.ece",
-      "summary": "",
-      "published_at": "Fri, 18 Dec 2026 00:18:39 +0530",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Economy & Employment": 4,
-          "Environment, Health & Science": 4
-        },
-        "candidate_categories": [
-          "Economy & Employment",
-          "Environment, Health & Science"
         ]
       }
     },
@@ -1973,82 +2049,12 @@
       }
     },
     {
-      "raw_id": "31d12aea36b4e4e2c0",
-      "title": "The new geography of higher education: can university townships transform India’s knowledge economy?",
-      "url": "https://www.thehindu.com/education/the-new-geography-of-higher-education-can-university-townships-transform-indias-knowledge-economy/article71817665.ece",
-      "summary": "Townships can make it easier to build universities. The harder task is making universities part of the economy around them. That means planning them inside new industrial clusters, not as education enclaves of their own.",
-      "published_at": "Tue, 15 Dec 2026 20:35:42 +0530",
-      "image_url": "https://th-i.thgim.com/public/education/6l8gum/article71817687.ece/alternates/LANDSCAPE_1200/iStock-2190044931.jpg",
-      "suggested_category": "Society, Rights & Justice",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-education",
-        "name": "The Hindu - Education",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Economy & Employment": 4,
-          "Society, Rights & Justice": 16
-        },
-        "candidate_categories": [
-          "Economy & Employment",
-          "Society, Rights & Justice"
-        ]
-      }
-    },
-    {
-      "raw_id": "68c51d412d534c8539",
-      "title": "Invisible labour: how scholars outsource fieldwork but give no credit to local researchers",
-      "url": "https://www.thehindu.com/education/invisible-labour-how-scholars-outsource-fieldwork-but-give-no-credit-to-local-researchers/article71786505.ece",
-      "summary": "Local researchers are expected to coordinate visits, identify and contact respondents, explain local practices and the geographical contexts, translate conversations or accompany the researcher.",
-      "published_at": "Mon, 07 Dec 2026 18:34:52 +0530",
-      "image_url": "https://th-i.thgim.com/public/education/jdoa2y/article71786751.ece/alternates/LANDSCAPE_1200/5e2c4490-bfae-4d6e-9288-72c0148e0ac3.jpg",
-      "suggested_category": "Society, Rights & Justice",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-education",
-        "name": "The Hindu - Education",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Economy & Employment": 4,
-          "Society, Rights & Justice": 8
-        },
-        "candidate_categories": [
-          "Economy & Employment",
-          "Society, Rights & Justice"
-        ]
-      }
-    },
-    {
-      "raw_id": "f4478a8cb5b8eeaddc",
-      "title": "Confident that hockey will be retained for 2032 Olympics: FIH",
-      "url": "https://www.thehindu.com/sport/hockey/confident-that-hockey-will-be-retained-for-2032-olympics-fih/article71821364.ece",
-      "summary": "The nine incumbent sports whose inclusion is being reviewed are field hockey, BMX racing, all three equestrian disciplines, golf, modern pentathlon, open-water swimming and water polo",
-      "published_at": "Wed, 16 Dec 2026 12:40:14 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/f8eevx/article71532434.ece/alternates/LANDSCAPE_1200/PTI10_01_2026_000205B.jpg",
+      "raw_id": "7f4aedc3265378c514",
+      "title": "Premier League football: Arsenal looks to pile misery on Manchester United on December 20",
+      "url": "https://www.thehindu.com/sport/football/premier-league-football-arsenal-looks-to-pile-misery-on-manchester-united-on-december-20/article71829654.ece",
+      "summary": "Three talking points ahead of the Premier League football action this weekend",
+      "published_at": "Fri, 18 Dec 2026 07:34:27 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/irl21p/article71829655.ece/alternates/LANDSCAPE_1200/Britain_Premier_League_Soccer_34_73.jpg",
       "suggested_category": "Sports",
       "priority_discovery": false,
       "source": {
@@ -2068,7 +2074,7 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Sports": 13
+          "Sports": 16
         },
         "candidate_categories": [
           "Sports"
@@ -2175,6 +2181,39 @@
       }
     },
     {
+      "raw_id": "23e89df89739ccaa8b",
+      "title": "IPL vs. PSL: the cash-fuelled off-field battle",
+      "url": "https://www.thehindu.com/sport/cricket/ipl-vs-psl-the-cash-fuelled-off-field-battle/article71828486.ece",
+      "summary": "Numerous overseas players moving to the Pakistan league after having committed to the former has raised the hackles of the BCCI and triggered a domino effect; those individuals will no longer be part of the richest league in the world or Indian cricket in any capacity",
+      "published_at": "Fri, 18 Dec 2026 08:25:17 +0530",
+      "image_url": "https://th-i.thgim.com/public/sport/6u2qty/article71828490.ece/alternates/LANDSCAPE_1200/IPL-epaper.jpg",
+      "suggested_category": "Sports",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-sport",
+        "name": "The Hindu - Sport",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Sports": 10
+        },
+        "candidate_categories": [
+          "Sports"
+        ]
+      }
+    },
+    {
       "raw_id": "3859abfcb9d60ed5f6",
       "title": "Ireland to host India women for first time in 21 years in landmark 2027 series",
       "url": "https://www.thehindu.com/sport/cricket/ireland-to-host-india-women-for-first-time-in-21-years-in-landmark-2027-series/article71826478.ece",
@@ -2245,7 +2284,7 @@
       "title": "IPL mini auction: record bids... but domestic performers don’t find takers",
       "url": "https://www.thehindu.com/sport/cricket/ipl-mini-auction-record-bids-but-domestic-performers-dont-find-takers/article71827140.ece",
       "summary": "Joon’s staggering ₹19.75-crore deal with Lucknow Super Giants, despite not having featured in senior domestic cricket, was perhaps the most striking illustration of the changing dynamics",
-      "published_at": "Thu, 17 Dec 2026 19:31:05 +0530",
+      "published_at": "Fri, 18 Dec 2026 10:40:14 +0530",
       "image_url": "https://th-i.thgim.com/public/incoming/ielq4z/article71827568.ece/alternates/LANDSCAPE_1200/11908_6_12_2026_18_9_12_2_DSC_9672.JPG",
       "suggested_category": "Sports",
       "priority_discovery": false,
@@ -2373,12 +2412,12 @@
       }
     },
     {
-      "raw_id": "9034dc8b97461c8e67",
-      "title": "IPL 2027 auction live streaming: Where to watch mini-auction on TV, OTT",
-      "url": "https://www.thehindu.com/sport/cricket/ipl-2027-auction-schedule-venue-team-wise-purse-where-to-watch/article71813520.ece",
-      "summary": "The IPL 2027 mini auction will begin at 11 a.m. on December 16, 2026. The auction will be telecast on the Star Sports Network, while fans can also live stream the one-day event on JioHotstar",
-      "published_at": "Wed, 16 Dec 2026 12:10:17 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/grbfto/article71813516.ece/alternates/LANDSCAPE_1200/NKV-TataIPL.JPG",
+      "raw_id": "19d9cfdacdf7a0760b",
+      "title": "Mumbai Indians squad, IPL auction 2027: Full list of players bought, retained and more",
+      "url": "https://www.thehindu.com/sport/cricket/mumbai-indians-squad-ipl-auction-2027-full-list-of-players-bought-retained-team-purse/article71825625.ece",
+      "summary": "Here is the full list of the Mumbai Indians squad, including players bought at the IPL 2027 mini-auction held in Goa",
+      "published_at": "Thu, 17 Dec 2026 12:43:24 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/jchqdf/article71825623.ece/alternates/LANDSCAPE_1200/PTI12_16_2026_000146B.jpg",
       "suggested_category": "Sports",
       "priority_discovery": false,
       "source": {
@@ -2389,8 +2428,8 @@
         "ownership": "The Hindu Group"
       },
       "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
+        "dynamic_rank_score": 28,
+        "observed_report_count": 10,
         "distinct_source_count": 1,
         "distinct_source_types": [
           "mainstream"
@@ -2398,45 +2437,122 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Sports": 9
+          "Sports": 8
         },
         "candidate_categories": [
           "Sports"
         ]
-      }
-    },
-    {
-      "raw_id": "35f6d2969ee2573a8f",
-      "title": "IPL mulls lifetime ban, post-retirement freeze for players pulling out at last minute",
-      "url": "https://www.thehindu.com/sport/cricket/ipl-mulls-lifetime-ban-post-retirement-freeze-for-players-pulling-out-at-last-minute/article71820862.ece",
-      "summary": "The meeting, held on the eve of the 20th player auction, was dominated by the growing number of overseas players withdrawing from the IPL to take up lucrative contracts in the Pakistan Super League",
-      "published_at": "Wed, 16 Dec 2026 11:13:39 +0530",
-      "image_url": "https://th-i.thgim.com/public/sport/cricket/q4gxsc/article71820869.ece/alternates/LANDSCAPE_1200/IPL1.jpg",
-      "suggested_category": "Sports",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-sport",
-        "name": "The Hindu - Sport",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
       },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Sports": 9
+      "related_reports": [
+        {
+          "title": "DC squad, IPL auction 2027: Full list of players bought, retained and more",
+          "url": "https://www.thehindu.com/sport/cricket/delhi-capitals-squad-ipl-auction-2027-full-list-of-players-bought-retained-team-remaining-purse/article71825775.ece",
+          "source": {
+            "id": "the-hindu-sport",
+            "name": "The Hindu - Sport",
+            "type": "mainstream",
+            "selection_group": "established",
+            "ownership": "The Hindu Group"
+          },
+          "social_attention": null
         },
-        "candidate_categories": [
-          "Sports"
-        ]
-      }
+        {
+          "title": "RCB squad, IPL auction 2027: Full list of players bought, retained and more",
+          "url": "https://www.thehindu.com/sport/cricket/rcb-squad-ipl-auction-2027-full-list-of-players-bought-retained-and-more/article71822221.ece",
+          "source": {
+            "id": "the-hindu-sport",
+            "name": "The Hindu - Sport",
+            "type": "mainstream",
+            "selection_group": "established",
+            "ownership": "The Hindu Group"
+          },
+          "social_attention": null
+        },
+        {
+          "title": "KKR squad, IPL 2027 Auction: List of players bought, retained,  and more",
+          "url": "https://www.thehindu.com/sport/cricket/kkr-squad-ipl-2027-auction-list-of-players-bought-retained/article71822561.ece",
+          "source": {
+            "id": "the-hindu-sport",
+            "name": "The Hindu - Sport",
+            "type": "mainstream",
+            "selection_group": "established",
+            "ownership": "The Hindu Group"
+          },
+          "social_attention": null
+        },
+        {
+          "title": "Punjab Kings squad, IPL auction 2027: Full list of players bought, retained and more",
+          "url": "https://www.thehindu.com/sport/cricket/punjab-kings-squad-ipl-auction-2027-full-list-of-players-bought-retained-and-more/article71822721.ece",
+          "source": {
+            "id": "the-hindu-sport",
+            "name": "The Hindu - Sport",
+            "type": "mainstream",
+            "selection_group": "established",
+            "ownership": "The Hindu Group"
+          },
+          "social_attention": null
+        },
+        {
+          "title": "Gujarat Titans squad, IPL auction 2027: Full list of players bought, retained and more",
+          "url": "https://www.thehindu.com/sport/cricket/gujarat-titans-squad-ipl-auction-2027-full-list-of-players-bought-retained-and-more/article71822351.ece",
+          "source": {
+            "id": "the-hindu-sport",
+            "name": "The Hindu - Sport",
+            "type": "mainstream",
+            "selection_group": "established",
+            "ownership": "The Hindu Group"
+          },
+          "social_attention": null
+        },
+        {
+          "title": "Rajasthan Royals squad, IPL 2027 Auction: List of players bought, retained, and more",
+          "url": "https://www.thehindu.com/sport/cricket/rajasthan-royals-squad-ipl-2027-auction-list-of-players-bought-retained-and-more/article71823004.ece",
+          "source": {
+            "id": "the-hindu-sport",
+            "name": "The Hindu - Sport",
+            "type": "mainstream",
+            "selection_group": "established",
+            "ownership": "The Hindu Group"
+          },
+          "social_attention": null
+        },
+        {
+          "title": "Lucknow Super Giants squad, IPL 2027 Auction: List of players bought, retained, and more",
+          "url": "https://www.thehindu.com/sport/cricket/lucknow-super-giants-squad-ipl-2027-auction-list-of-players-bought-retained-and-more/article71822918.ece",
+          "source": {
+            "id": "the-hindu-sport",
+            "name": "The Hindu - Sport",
+            "type": "mainstream",
+            "selection_group": "established",
+            "ownership": "The Hindu Group"
+          },
+          "social_attention": null
+        },
+        {
+          "title": "Chennai Super Kings squad, IPL auction 2027: Full list of players bought, retained and more",
+          "url": "https://www.thehindu.com/sport/cricket/chennai-super-kings-squad-ipl-auction-2027-full-players-list-with-prices/article71822049.ece",
+          "source": {
+            "id": "the-hindu-sport",
+            "name": "The Hindu - Sport",
+            "type": "mainstream",
+            "selection_group": "established",
+            "ownership": "The Hindu Group"
+          },
+          "social_attention": null
+        },
+        {
+          "title": "SRH squad, IPL 2027 Auction: List of players bought, retained, and more",
+          "url": "https://www.thehindu.com/sport/cricket/srh-squad-ipl-2027-auction-list-of-players-bought-retained-released-team-wise-purse/article71822281.ece",
+          "source": {
+            "id": "the-hindu-sport",
+            "name": "The Hindu - Sport",
+            "type": "mainstream",
+            "selection_group": "established",
+            "ownership": "The Hindu Group"
+          },
+          "social_attention": null
+        }
+      ]
     },
     {
       "raw_id": "2bab6870c3bc3b5c46",
@@ -2703,39 +2819,6 @@
       }
     },
     {
-      "raw_id": "2a692423f94a37afe7",
-      "title": "Revisiting the Bangladesh war of 1971",
-      "url": "https://www.thehindu.com/news/international/revisiting-the-bangladesh-war-of-1971/article71819503.ece",
-      "summary": "On the 55th anniversary of Bangladesh’s liberation, it is crucial to recall that India’s support for a people’s struggle for freedom coincided with its assessment that continued repression and displacement in East Pakistan threatened its own security; India’s enduring diplomatic obligation is to respect the sovereignty it helped establish and defend",
-      "published_at": "Wed, 16 Dec 2026 14:14:10 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/hzl9lc/article71819514.ece/alternates/LANDSCAPE_1200/HP17429.jpg",
-      "suggested_category": "International & Geopolitics",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-international",
-        "name": "The Hindu - International",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "International & Geopolitics": 9
-        },
-        "candidate_categories": [
-          "International & Geopolitics"
-        ]
-      }
-    },
-    {
       "raw_id": "7300c59027f9c81c8d",
       "title": "‘A historic turning point’ in India-EU relations, says Modi as FTA is signed",
       "url": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
@@ -2785,12 +2868,12 @@
       ]
     },
     {
-      "raw_id": "2342f9f1d1145ff882",
-      "title": "India-EU Investment Protection Agreement Negotiations in ‘Final Stages’: Goyal",
-      "url": "https://www.thehindu.com/news/national/india-eu-investment-protection-agreement-negotiations-in-final-stages-goyal/article71827694.ece",
-      "summary": "On the movement of people to deliver services, under the liberalised service trade between India and the E.U., Mr. Goyal said business visas would be facilitated for professionals to temporarily move across borders",
-      "published_at": "Thu, 17 Dec 2026 23:22:05 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/9tmfuk/article71827771.ece/alternates/LANDSCAPE_1200/20261215114L.jpg",
+      "raw_id": "6e1acd9907b86b9744",
+      "title": "Trump says would be 'great' if Rubio and Vance run together for White House",
+      "url": "https://www.thehindu.com/news/international/trump-says-would-be-great-if-rubio-and-vance-run-together-for-white-house/article71829909.ece",
+      "summary": "Marco Rubio has publicly said he will not run if J.D. Vance does",
+      "published_at": "Fri, 18 Dec 2026 10:49:40 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/84so29/article71829932.ece/alternates/LANDSCAPE_1200/Trump_66814.jpg",
       "suggested_category": "International & Geopolitics",
       "priority_discovery": false,
       "source": {
@@ -2810,22 +2893,57 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Economy & Employment": 2,
           "International & Geopolitics": 8
         },
         "candidate_categories": [
-          "Economy & Employment",
           "International & Geopolitics"
         ]
       }
     },
     {
-      "raw_id": "b1d32f3cb6c77f85c4",
-      "title": "More than half of the jailed journalists face anti-state charges globally: CPJ",
-      "url": "https://www.thehindu.com/news/international/more-than-half-of-the-jailed-journalists-face-anti-state-chargesglobally-cpj/article71827632.ece",
-      "summary": "The annual prison census, published by the Committee to Protect Journalists (CPJ) on Wednesday, shows that this is the sixth consecutive year in which more than 300 journalists have been imprisoned globally",
-      "published_at": "Thu, 17 Dec 2026 22:38:09 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/j5vi78/article71828421.ece/alternates/LANDSCAPE_1200/iStock-1024018340.jpg",
+      "raw_id": "99d017fd8fcd20f045",
+      "title": "What is Doral Declaration announced at G-20 Miami summit? | Explained",
+      "url": "https://www.thehindu.com/news/international/doral-declaration-g20-leaders-summit-in-miami/article71826113.ece",
+      "summary": "G20 summit in Miami announces Doral Declaration minus consensus as Brazil refuses to endorse. The document prioritises energy and market forces, but skips critical areas like peace, conflict resolution and climate change and AI",
+      "published_at": "Fri, 18 Dec 2026 10:47:51 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/3lozyl/article71826136.ece/alternates/LANDSCAPE_1200/2026-12-15T221235Z_1089751634_RC2K8PA2SYYC_RTRMADP_3_G20-SUMMIT.JPG",
+      "suggested_category": "International & Geopolitics",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-international",
+        "name": "The Hindu - International",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Economy & Employment": 1,
+          "Environment, Health & Science": 1,
+          "International & Geopolitics": 8
+        },
+        "candidate_categories": [
+          "Economy & Employment",
+          "Environment, Health & Science",
+          "International & Geopolitics"
+        ]
+      }
+    },
+    {
+      "raw_id": "a7ce590f9e71a33076",
+      "title": "Australian inquiry into Bondi Beach mass shooting submits final report",
+      "url": "https://www.thehindu.com/news/international/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report/article71828811.ece",
+      "summary": "Sixteen people were killed in the nation’s deadliest mass shooting in three decades on December ‌14 last year",
+      "published_at": "Fri, 18 Dec 2026 10:30:30 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/h5i2jr/article71828812.ece/alternates/LANDSCAPE_1200/2026-12-14T092200Z_496768718_RC2K7PAYPL07_RTRMADP_3_AUSTRALIA-CRIME-BONDI.JPG",
       "suggested_category": "International & Geopolitics",
       "priority_discovery": false,
       "source": {
@@ -3185,12 +3303,12 @@
       }
     },
     {
-      "raw_id": "70c30870f66830afa9",
-      "title": "Naidu recalls 1995 women’s quota resolution in Assembly debate, calls timing ‘coincidence or divine will’",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-recalls-1995-womens-quota-resolution-in-assembly-debate-calls-timing-coincidence-or-divine-will/article71785800.ece",
-      "summary": "Andhra Pradesh Chief Minister N. Chandrababu Naidu tells the Assembly a three-decade-old aspiration is being fulfilled, 31 years to the day after he moved a resolution seeking 33% reservation for women in legislatures",
-      "published_at": "Mon, 07 Dec 2026 12:31:04 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/ajybru/article70806692.ece/alternates/LANDSCAPE_1200/A.P.-Assembly-pGACFPCGDO.3.jpg.jpg",
+      "raw_id": "0b2da1a2a1d0e734e6",
+      "title": "Andhra Deputy CM Pawan Kalyan asks Telangana to put Telugu interests above party on delimitation Bill",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-deputy-cm-pawan-kalyan-asks-telangana-to-put-telugu-interests-above-party-on-delimitation-bill/article71786087.ece",
+      "summary": "The Deputy Chief Minister says the Andhra Pradesh Reorganisation Act provided for more Assembly seats in both States, but the provision remains on paper",
+      "published_at": "Mon, 07 Dec 2026 15:13:13 +0530",
+      "image_url": "https://th-i.thgim.com/public/news/national/andhra-pradesh/hvhsqj/article71786439.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-07%20at%202.45.20%20PM.jpeg",
       "suggested_category": "States & Local",
       "priority_discovery": false,
       "source": {
@@ -3210,20 +3328,22 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
+          "Governance & Administration": 4,
           "States & Local": 8
         },
         "candidate_categories": [
+          "Governance & Administration",
           "States & Local"
         ]
       }
     },
     {
-      "raw_id": "71545d806c21a6545a",
-      "title": "Stone Age pottery, tools found near Budili in Sri Sathya Sai district",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/stone-age-pottery-tools-found-near-budili-in-andhras-sri-sathya-sai-district/article71772888.ece",
-      "summary": "Grey ware pottery among the finds points to a Neolithic settlement in the area, according to the Archaeology Department",
-      "published_at": "Thu, 03 Dec 2026 18:54:02 +0530",
-      "image_url": "https://th-i.thgim.com/public/news/national/andhra-pradesh/kx0z04/article71773059.ece/alternates/LANDSCAPE_1200/Full.jpeg",
+      "raw_id": "70c30870f66830afa9",
+      "title": "Naidu recalls 1995 women’s quota resolution in Assembly debate, calls timing ‘coincidence or divine will’",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-recalls-1995-womens-quota-resolution-in-assembly-debate-calls-timing-coincidence-or-divine-will/article71785800.ece",
+      "summary": "Andhra Pradesh Chief Minister N. Chandrababu Naidu tells the Assembly a three-decade-old aspiration is being fulfilled, 31 years to the day after he moved a resolution seeking 33% reservation for women in legislatures",
+      "published_at": "Mon, 07 Dec 2026 12:31:04 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/ajybru/article70806692.ece/alternates/LANDSCAPE_1200/A.P.-Assembly-pGACFPCGDO.3.jpg.jpg",
       "suggested_category": "States & Local",
       "priority_discovery": false,
       "source": {
@@ -3312,6 +3432,74 @@
           "Society, Rights & Justice": 4
         },
         "candidate_categories": [
+          "Society, Rights & Justice"
+        ]
+      }
+    },
+    {
+      "raw_id": "581c31870ae437a363",
+      "title": "SUVs for MLAs: CM Vijay hands over keys to 75 of 123 Mahindra Scorpios",
+      "url": "https://www.thenewsminute.com/tamil-nadu/suvs-for-mlas-cm-vijay-hands-over-keys-to-75-of-123-mahindra-scorpios",
+      "summary": "Tamil Nadu Chief Minister C Joseph Vijay on Thursday, December 17, handed over Mahindra Scorpio SUVs to 75 MLAs in the first phase of a scheme aimed at helping legislators travel across their constituencies, address public grievances, and oversee the implementation of government welfare schemes. The distribution ceremony was held at the Secretariat in Chennai in the presence of Assembly Speaker JCD Prabhakar, ministers, legislators, and senior government officials. The government has sanctioned vehicles for a total of 123 MLAs who expressed their willingness to avail the scheme. Before handing over the keys, Vijay inspected the SUVs lined up at the Secretariat and took a test drive in one of them. Congress MLA Tharahai Cuthbert, who represents Colachel, accompanied him during the drive. Viduthalai Chiruthaigal Katchi (VCK) MLA LE Jothimani, who had first raised the demand for vehicles for legislators, was also present. The initiative was announced by Vijay under Rule 110 in the Tamil Nadu Legislative Assembly on August 19, following a request from Jothimani during the Assembly's budget session. He had pointed out that he did not own a vehicle and faced difficulties travelling acros",
+      "published_at": "Fri, 18 Dec 2026 03:42:50 +0000",
+      "image_url": "https://cf-images.assettype.com/thenewsminute/2026-12-18/xxefa499/WhatsApp-Image-2026-12-18-at-8.46.38-AM.jpeg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-news-minute",
+        "name": "The News Minute",
+        "type": "local",
+        "selection_group": "independent_social",
+        "ownership": "Independent regional digital newsroom"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "local"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "Society, Rights & Justice": 1
+        },
+        "candidate_categories": [
+          "Society, Rights & Justice"
+        ]
+      }
+    },
+    {
+      "raw_id": "31d12aea36b4e4e2c0",
+      "title": "The new geography of higher education: can university townships transform India’s knowledge economy?",
+      "url": "https://www.thehindu.com/education/the-new-geography-of-higher-education-can-university-townships-transform-indias-knowledge-economy/article71817665.ece",
+      "summary": "Townships can make it easier to build universities. The harder task is making universities part of the economy around them. That means planning them inside new industrial clusters, not as education enclaves of their own.",
+      "published_at": "Tue, 15 Dec 2026 20:35:42 +0530",
+      "image_url": "https://th-i.thgim.com/public/education/6l8gum/article71817687.ece/alternates/LANDSCAPE_1200/iStock-2190044931.jpg",
+      "suggested_category": "Society, Rights & Justice",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-education",
+        "name": "The Hindu - Education",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Economy & Employment": 4,
+          "Society, Rights & Justice": 16
+        },
+        "candidate_categories": [
+          "Economy & Employment",
           "Society, Rights & Justice"
         ]
       }
@@ -3582,98 +3770,6 @@
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
           "Society, Rights & Justice": 13
-        },
-        "candidate_categories": [
-          "Society, Rights & Justice"
-        ]
-      }
-    },
-    {
-      "raw_id": "713e73552caf6d0935",
-      "title": "News from the world of Education: December 16, 2026",
-      "url": "https://www.thehindu.com/education/news-from-the-world-of-education-december-16-2026/article71824450.ece",
-      "summary": "Information on colleges, admissions, scholarships, events, MoUs, and more",
-      "published_at": "Thu, 17 Dec 2026 00:20:56 +0530",
-      "image_url": "https://th-i.thgim.com/public/education/opj15b/article71824447.ece/alternates/LANDSCAPE_1200/EPBS_Fillers.jpg",
-      "suggested_category": "Society, Rights & Justice",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-education",
-        "name": "The Hindu - Education",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 22,
-        "observed_report_count": 3,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Society, Rights & Justice": 12
-        },
-        "candidate_categories": [
-          "Society, Rights & Justice"
-        ]
-      },
-      "related_reports": [
-        {
-          "title": "News from the world of Education: December 12, 2026",
-          "url": "https://www.thehindu.com/education/news-from-the-world-of-education-december-12-2026/article71800234.ece",
-          "source": {
-            "id": "the-hindu-education",
-            "name": "The Hindu - Education",
-            "type": "mainstream",
-            "selection_group": "established",
-            "ownership": "The Hindu Group"
-          },
-          "social_attention": null
-        },
-        {
-          "title": "News from the world of Education: December 10, 2026",
-          "url": "https://www.thehindu.com/education/news-from-the-world-of-education-december-10-2026/article71799722.ece",
-          "source": {
-            "id": "the-hindu-education",
-            "name": "The Hindu - Education",
-            "type": "mainstream",
-            "selection_group": "established",
-            "ownership": "The Hindu Group"
-          },
-          "social_attention": null
-        }
-      ]
-    },
-    {
-      "raw_id": "449c5aea8d346114bd",
-      "title": "Telangana leads southern States in government school enrolment, takes third place nationally",
-      "url": "https://www.thehindu.com/news/national/telangana/telangana-leads-southern-states-in-government-school-enrolment-takes-third-place-nationally/article71827066.ece",
-      "summary": "West Bengal leads in overall growth, while Odisha stood second",
-      "published_at": "Thu, 17 Dec 2026 19:10:53 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/hj8wll/article71827098.ece/alternates/LANDSCAPE_1200/Government%20Girls%20High%20School%20Mahbubia%2001.jpg",
-      "suggested_category": "Society, Rights & Justice",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-education",
-        "name": "The Hindu - Education",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Society, Rights & Justice": 12
         },
         "candidate_categories": [
           "Society, Rights & Justice"
@@ -4130,6 +4226,93 @@
       }
     },
     {
+      "raw_id": "1f87f3801234356b33",
+      "title": "विधानसभा में तोड़फोड़ की घटना पर नंदकुमार साय ने कहा-प्रशासनिक लापरवाही की हो निष्पक्ष जांच, अल्टीमेटम के बावजूद संवाद नहीं करने पर उठाया सवाल",
+      "url": "https://theruralpress.in/chhattisgarh/nandkumar-sai-vidhan-sabha-vandalism-administrative-negligence-investigation-raipur/",
+      "summary": "रायपुर। वरिष्ठ भाजपा नेता नंदकुमार साय ने विधानसभा में तोड़फोड़ की हुई घटना पर फेसबुक में अपना बयान जारी किया है। उन्होंने सोशल मीडिया पर पोस्ट कर कहा है कि विधानसभा की घटना अत्यंत चिंताजनक है। इस मामले में प्रशासनिक लापरवाही की निष्पक्ष जांच होनी चाहिए। भाजपा और सरकार के विभिन्न पदों पर रहे वरिष्ठ […]",
+      "published_at": "Fri, 18 Dec 2026 03:28:27 +0000",
+      "image_url": "",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-rural-press",
+        "name": "The Rural Press",
+        "type": "local",
+        "selection_group": "independent_social",
+        "ownership": "SSB Media House"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "local"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "fb447e20e289031f8e",
+      "title": "December Farming Tips: दिसंबर की ठंड में फसल बचाने के लिए क्या करें किसान? गेहूं से लेकर आम के बगीचे तक जानें जरूरी उपाय",
+      "url": "https://theruralpress.in/agriculture/december-crop-protection-winter-farming-tips-frost-wheat-mustard-potato-mango-litchi-orchard-care/",
+      "summary": "December Farming Tips: दिसंबर में बढ़ती ठंड, घना कोहरा और पाले का खतरा खेतों और बगीचों में लगी फसलों को नुकसान पहुंचा सकता है। गेहूं, सरसों, चना और आलू जैसी रबी फसलों पर इसका असर पड़ सकता है। वहीं, आम और लीची के पेड़ों में कीट लगने और मंजर यानी बौर प्रभावित होने की आशंका […]",
+      "published_at": "Fri, 18 Dec 2026 03:04:00 +0000",
+      "image_url": "",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-rural-press",
+        "name": "The Rural Press",
+        "type": "local",
+        "selection_group": "independent_social",
+        "ownership": "SSB Media House"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "local"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "55ee8e76c227feefa0",
+      "title": "Aaj Ka Rashifal: शुक्रवार को किसी को मिलेगा रुका हुआ पैसा तो किसी के बिगड़ सकते हैं रिश्ते! पढ़ें अपना राशिफल",
+      "url": "https://theruralpress.in/religion-spirituality/aaj-ka-rashifal-18-december-daily-horoscope-know-mesh-to-meen-zodiac-signs-career-money-love-health-predictions/",
+      "summary": "Aaj Ka Rashifal 18 December 2026: शुक्रवार का दिन माता लक्ष्मी की पूजा के लिए विशेष माना जाता है। धार्मिक मान्यताओं के अनुसार, शुक्रवार को मां लक्ष्मी की आराधना करने से सुख-समृद्धि और धन-धान्य की प्राप्ति होती है। ज्योतिषीय गणनाओं के अनुसार, ग्रहों और नक्षत्रों की बदलती चाल का प्रभाव सभी 12 राशियों पर पड़ […]",
+      "published_at": "Fri, 18 Dec 2026 00:30:00 +0000",
+      "image_url": "",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-rural-press",
+        "name": "The Rural Press",
+        "type": "local",
+        "selection_group": "independent_social",
+        "ownership": "SSB Media House"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "local"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
       "raw_id": "8cd69cc0c746eab05a",
       "title": "Chhattisgarh Rice Millers Notice: छत्तीसगढ़ के 20 जिलों के 66 राइस मिलरों को नोटिस, चावल जमा नहीं किया तो होंगे ब्लैकलिस्ट",
       "url": "https://theruralpress.in/chhattisgarh/raipur/chhattisgarh-66-rice-millers-notice-custom-milling-paddy-2025-26/",
@@ -4280,64 +4463,6 @@
       "url": "https://theruralpress.in/chhattisgarh/asansol-coal-mine-accident-chhattisgarh-five-workers-dna-test/",
       "summary": "रायपुर। पश्चिम बंगाल के पश्चिम वर्धमान जिले में कोयला खदान में हुए भीषण विस्फोट के बाद छत्तीसगढ़ के पांच मजदूरों को लेकर दुखद खबर सामने आई है। खदान के एंट्री रजिस्टर में इन पांचों मजदूरों के नाम दर्ज मिले हैं। हादसे के बाद खदान में मिले शवों की हालत खराब होने के कारण उनकी पहचान […]",
       "published_at": "Thu, 17 Dec 2026 15:32:12 +0000",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-rural-press",
-        "name": "The Rural Press",
-        "type": "local",
-        "selection_group": "independent_social",
-        "ownership": "SSB Media House"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "local"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "2aac80e7c86a6ae42f",
-      "title": "Chhattisgarh Assembly Gherao: विधानसभा घेराव में हंगामे और तोड़फोड़ मामले में कांग्रेस ने बनाई जांच समिति, मोहन मरकाम सहित ये सदस्य",
-      "url": "https://theruralpress.in/chhattisgarh/raipur/chhattisgarh-congress-inquiry-committee-assembly-gherao-protest/",
-      "summary": "रायपुर। छत्तीसगढ़ विधानसभा घेराव के दौरान हुए हंगामे और तोड़फोड़ की घटना को लेकर अब कांग्रेस ने भी जांच की तैयारी शुरू कर दी है। पार्टी ने पूरे मामले की पड़ताल के लिए पांच सदस्यीय जांच समिति का गठन किया है। समिति की जिम्मेदारी कांग्रेस के पूर्व प्रदेश अध्यक्ष मोहन मरकाम को सौंपी गई है। […]",
-      "published_at": "Thu, 17 Dec 2026 15:17:26 +0000",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-rural-press",
-        "name": "The Rural Press",
-        "type": "local",
-        "selection_group": "independent_social",
-        "ownership": "SSB Media House"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "local"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "f85651fdf7640ed891",
-      "title": "DMF Scam: कमीशन के लाखों रुपये ऑनलाइन वसूले, डीएमएफ शाखा पर कलेक्टर का कड़ा एक्शन",
-      "url": "https://theruralpress.in/scam/jashpur-dmf-fund-commission-complaint-collector-action/",
-      "summary": "Jashpur Nagar: भूविस्थापितों के कल्याण के लिए दी जाने वाली डीएमएफ की राशि में कमीशनखोरी की शिकायत सामने आते ही कलेक्टर रोहित व्यास ने कड़ा एक्शन लिया है। जिला कार्यालय से संलग्न खनिज न्यास शाखा में निर्माण कार्य की स्वीकृति के बदले कमीशन मांगने के मामले में कलेक्टर ने तीन अलग-अलग आदेश जारी किए हैं। […]",
-      "published_at": "Thu, 17 Dec 2026 14:55:47 +0000",
       "image_url": "",
       "suggested_category": "",
       "priority_discovery": false,
@@ -5145,6 +5270,112 @@
       }
     },
     {
+      "raw_id": "713e73552caf6d0935",
+      "title": "News from the world of Education: December 16, 2026",
+      "url": "https://www.thehindu.com/education/news-from-the-world-of-education-december-16-2026/article71824450.ece",
+      "summary": "Information on colleges, admissions, scholarships, events, MoUs, and more",
+      "published_at": "Thu, 17 Dec 2026 00:20:56 +0530",
+      "image_url": "https://th-i.thgim.com/public/education/opj15b/article71824447.ece/alternates/LANDSCAPE_1200/EPBS_Fillers.jpg",
+      "suggested_category": "Society, Rights & Justice",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-education",
+        "name": "The Hindu - Education",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 22,
+        "observed_report_count": 3,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Society, Rights & Justice": 12
+        },
+        "candidate_categories": [
+          "Society, Rights & Justice"
+        ]
+      },
+      "related_reports": [
+        {
+          "title": "News from the world of Education: December 12, 2026",
+          "url": "https://www.thehindu.com/education/news-from-the-world-of-education-december-12-2026/article71800234.ece",
+          "source": {
+            "id": "the-hindu-education",
+            "name": "The Hindu - Education",
+            "type": "mainstream",
+            "selection_group": "established",
+            "ownership": "The Hindu Group"
+          },
+          "social_attention": null
+        },
+        {
+          "title": "News from the world of Education: December 10, 2026",
+          "url": "https://www.thehindu.com/education/news-from-the-world-of-education-december-10-2026/article71799722.ece",
+          "source": {
+            "id": "the-hindu-education",
+            "name": "The Hindu - Education",
+            "type": "mainstream",
+            "selection_group": "established",
+            "ownership": "The Hindu Group"
+          },
+          "social_attention": null
+        }
+      ]
+    },
+    {
+      "raw_id": "6990faa657aec114b5",
+      "title": "Scholarships: December 12, 2026",
+      "url": "https://www.thehindu.com/education/scholarships-december-12-2026/article71760292.ece",
+      "summary": "Information on financial aid for students",
+      "published_at": "Sat, 12 Dec 2026 12:21:03 +0530",
+      "image_url": "https://th-i.thgim.com/public/education/se3d/article71760253.ece/alternates/LANDSCAPE_1200/30EPBS_Scholarships.jpg",
+      "suggested_category": "Society, Rights & Justice",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-education",
+        "name": "The Hindu - Education",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 2,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Society, Rights & Justice": 9
+        },
+        "candidate_categories": [
+          "Society, Rights & Justice"
+        ]
+      },
+      "related_reports": [
+        {
+          "title": "Scholarships: December 5, 2026",
+          "url": "https://www.thehindu.com/education/scholarships-december-5-2026/article71704664.ece",
+          "source": {
+            "id": "the-hindu-education",
+            "name": "The Hindu - Education",
+            "type": "mainstream",
+            "selection_group": "established",
+            "ownership": "The Hindu Group"
+          },
+          "social_attention": null
+        }
+      ]
+    },
+    {
       "raw_id": "510d9019c882bdd3f1",
       "title": "Chitrakoot Ground Report: 20 साल पुराना अस्पताल जिसकी टूटी बाउंड्री, अंदर ठहरती हैं बारातें, छह साल से जर्जर है बिल्डिंग",
       "url": "https://khabarlahariya.org/chitrakoot-ground-report-a-20-year-old-hospital-with-a-broken-boundary-wall-its-premises-are-used-to-host-wedding-parties-and-the-building-has-been-in-a-dilapidated-state-for-six-years/",
@@ -5375,196 +5606,6 @@
         "category_candidate_scores": {},
         "candidate_categories": []
       }
-    },
-    {
-      "raw_id": "19d9cfdacdf7a0760b",
-      "title": "Mumbai Indians squad, IPL auction 2027: Full list of players bought, retained and more",
-      "url": "https://www.thehindu.com/sport/cricket/mumbai-indians-squad-ipl-auction-2027-full-list-of-players-bought-retained-team-purse/article71825625.ece",
-      "summary": "Here is the full list of the Mumbai Indians squad, including players bought at the IPL 2027 mini-auction held in Goa",
-      "published_at": "Thu, 17 Dec 2026 12:43:24 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/jchqdf/article71825623.ece/alternates/LANDSCAPE_1200/PTI12_16_2026_000146B.jpg",
-      "suggested_category": "Sports",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-sport",
-        "name": "The Hindu - Sport",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 28,
-        "observed_report_count": 10,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Sports": 8
-        },
-        "candidate_categories": [
-          "Sports"
-        ]
-      },
-      "related_reports": [
-        {
-          "title": "DC squad, IPL auction 2027: Full list of players bought, retained and more",
-          "url": "https://www.thehindu.com/sport/cricket/delhi-capitals-squad-ipl-auction-2027-full-list-of-players-bought-retained-team-remaining-purse/article71825775.ece",
-          "source": {
-            "id": "the-hindu-sport",
-            "name": "The Hindu - Sport",
-            "type": "mainstream",
-            "selection_group": "established",
-            "ownership": "The Hindu Group"
-          },
-          "social_attention": null
-        },
-        {
-          "title": "RCB squad, IPL auction 2027: Full list of players bought, retained and more",
-          "url": "https://www.thehindu.com/sport/cricket/rcb-squad-ipl-auction-2027-full-list-of-players-bought-retained-and-more/article71822221.ece",
-          "source": {
-            "id": "the-hindu-sport",
-            "name": "The Hindu - Sport",
-            "type": "mainstream",
-            "selection_group": "established",
-            "ownership": "The Hindu Group"
-          },
-          "social_attention": null
-        },
-        {
-          "title": "KKR squad, IPL 2027 Auction: List of players bought, retained,  and more",
-          "url": "https://www.thehindu.com/sport/cricket/kkr-squad-ipl-2027-auction-list-of-players-bought-retained/article71822561.ece",
-          "source": {
-            "id": "the-hindu-sport",
-            "name": "The Hindu - Sport",
-            "type": "mainstream",
-            "selection_group": "established",
-            "ownership": "The Hindu Group"
-          },
-          "social_attention": null
-        },
-        {
-          "title": "Punjab Kings squad, IPL auction 2027: Full list of players bought, retained and more",
-          "url": "https://www.thehindu.com/sport/cricket/punjab-kings-squad-ipl-auction-2027-full-list-of-players-bought-retained-and-more/article71822721.ece",
-          "source": {
-            "id": "the-hindu-sport",
-            "name": "The Hindu - Sport",
-            "type": "mainstream",
-            "selection_group": "established",
-            "ownership": "The Hindu Group"
-          },
-          "social_attention": null
-        },
-        {
-          "title": "Gujarat Titans squad, IPL auction 2027: Full list of players bought, retained and more",
-          "url": "https://www.thehindu.com/sport/cricket/gujarat-titans-squad-ipl-auction-2027-full-list-of-players-bought-retained-and-more/article71822351.ece",
-          "source": {
-            "id": "the-hindu-sport",
-            "name": "The Hindu - Sport",
-            "type": "mainstream",
-            "selection_group": "established",
-            "ownership": "The Hindu Group"
-          },
-          "social_attention": null
-        },
-        {
-          "title": "Rajasthan Royals squad, IPL 2027 Auction: List of players bought, retained, and more",
-          "url": "https://www.thehindu.com/sport/cricket/rajasthan-royals-squad-ipl-2027-auction-list-of-players-bought-retained-and-more/article71823004.ece",
-          "source": {
-            "id": "the-hindu-sport",
-            "name": "The Hindu - Sport",
-            "type": "mainstream",
-            "selection_group": "established",
-            "ownership": "The Hindu Group"
-          },
-          "social_attention": null
-        },
-        {
-          "title": "Lucknow Super Giants squad, IPL 2027 Auction: List of players bought, retained, and more",
-          "url": "https://www.thehindu.com/sport/cricket/lucknow-super-giants-squad-ipl-2027-auction-list-of-players-bought-retained-and-more/article71822918.ece",
-          "source": {
-            "id": "the-hindu-sport",
-            "name": "The Hindu - Sport",
-            "type": "mainstream",
-            "selection_group": "established",
-            "ownership": "The Hindu Group"
-          },
-          "social_attention": null
-        },
-        {
-          "title": "Chennai Super Kings squad, IPL auction 2027: Full list of players bought, retained and more",
-          "url": "https://www.thehindu.com/sport/cricket/chennai-super-kings-squad-ipl-auction-2027-full-players-list-with-prices/article71822049.ece",
-          "source": {
-            "id": "the-hindu-sport",
-            "name": "The Hindu - Sport",
-            "type": "mainstream",
-            "selection_group": "established",
-            "ownership": "The Hindu Group"
-          },
-          "social_attention": null
-        },
-        {
-          "title": "SRH squad, IPL 2027 Auction: List of players bought, retained, and more",
-          "url": "https://www.thehindu.com/sport/cricket/srh-squad-ipl-2027-auction-list-of-players-bought-retained-released-team-wise-purse/article71822281.ece",
-          "source": {
-            "id": "the-hindu-sport",
-            "name": "The Hindu - Sport",
-            "type": "mainstream",
-            "selection_group": "established",
-            "ownership": "The Hindu Group"
-          },
-          "social_attention": null
-        }
-      ]
-    },
-    {
-      "raw_id": "6990faa657aec114b5",
-      "title": "Scholarships: December 12, 2026",
-      "url": "https://www.thehindu.com/education/scholarships-december-12-2026/article71760292.ece",
-      "summary": "Information on financial aid for students",
-      "published_at": "Sat, 12 Dec 2026 12:21:03 +0530",
-      "image_url": "https://th-i.thgim.com/public/education/se3d/article71760253.ece/alternates/LANDSCAPE_1200/30EPBS_Scholarships.jpg",
-      "suggested_category": "Society, Rights & Justice",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-education",
-        "name": "The Hindu - Education",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 2,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Society, Rights & Justice": 9
-        },
-        "candidate_categories": [
-          "Society, Rights & Justice"
-        ]
-      },
-      "related_reports": [
-        {
-          "title": "Scholarships: December 5, 2026",
-          "url": "https://www.thehindu.com/education/scholarships-december-5-2026/article71704664.ece",
-          "source": {
-            "id": "the-hindu-education",
-            "name": "The Hindu - Education",
-            "type": "mainstream",
-            "selection_group": "established",
-            "ownership": "The Hindu Group"
-          },
-          "social_attention": null
-        }
-      ]
     },
     {
       "raw_id": "eb4e2356ab20d45883",
@@ -5944,11 +5985,73 @@
       }
     },
     {
-      "raw_id": "ee948c11e01aae8a6b",
-      "title": "Bengal mine explosion LIVE: Officials say 18 more bodies recovered, death toll rises to 36",
-      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
-      "summary": "“Police issued lookout notices against two absconding directors of a private company, which had been operating the Chinakuri coal mine,” an officer said",
-      "published_at": "Fri, 18 Dec 2026 01:09:15 +0530",
+      "raw_id": "8a03b2cfa0c2d553ec",
+      "title": "Avakai Festival in Vijayawada: Cinema, literature and culture take centre stage",
+      "url": "https://www.thehindu.com/society/history-and-culture/avakai-festival-in-vijayawada-cinema-literature-and-culture-take-centre-stage/article71821379.ece",
+      "summary": "Avakai, the three-day Amaravati Festival of cinema, culture and literature, brings filmmakers, authors, musicians and performers together in Vijayawada",
+      "published_at": "Fri, 18 Dec 2026 10:48:52 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/b26ze6/article71821415.ece/alternates/LANDSCAPE_1200/AvakaiAmaravatGS4FE3BL9.3.jpg.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "5d51b040ff43e2b8e9",
+      "title": "Centre abolishes 32 Fast Track Courts trying rape and POCSO cases in Keralam",
+      "url": "https://www.thehindu.com/news/national/kerala/centre-abolishes-32-fast-track-courts-trying-rape-and-pocso-cases-in-keralam/article71827099.ece",
+      "summary": "Up to 850 FTCs were set up nationwide, with one court per 100 pending cases. Keralam, with 9,370 pendencies in 2018, got 55 courts. It reduced the pendencies to 6,352 in March 2026, the deadline of the FTC programme. Last week, the Union Law Ministry revised the ratio to one court per 600 pending cases, resulting in the abolition of those courts.",
+      "published_at": "Fri, 18 Dec 2026 10:42:27 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/pdv23k/article71827382.ece/alternates/LANDSCAPE_1200/IMG_iStock-2276922266_2_1_O3GU2L8H.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Governance & Administration": 1
+        },
+        "candidate_categories": [
+          "Governance & Administration"
+        ]
+      }
+    },
+    {
+      "raw_id": "2a8f8d96dd64cc3577",
+      "title": "Bengal mine explosion LIVE updates: Death toll rises to 42, PM Modi holds meeting with top officials",
+      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece",
+      "summary": "Bodies of 6 more miners recovered, toll goes up to 42 as search and rescue operations continue",
+      "published_at": "Fri, 18 Dec 2026 10:40:27 +0530",
       "image_url": "",
       "suggested_category": "",
       "priority_discovery": false,
@@ -5973,12 +6076,12 @@
       }
     },
     {
-      "raw_id": "5340b031cdd8a0627d",
-      "title": "AIADMK members move Madras High Court questioning Palaniswami’s actions",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/aiadmk-members-move-madras-high-court-questioning-palaniswamis-actions/article71827387.ece",
-      "summary": "They urge the court to declare as null and void Rule 20A of the party bylaws which prescribes stringent qualifications to contest for the post of general secretary",
-      "published_at": "Fri, 18 Dec 2026 00:53:42 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/5i660w/article71828619.ece/alternates/LANDSCAPE_1200/Edappadi-PalaniGB7GU6MJ2.3.jpg.jpg",
+      "raw_id": "19f5a8f0eaaf9969b5",
+      "title": "Nambike Nakshe 2.0: Building plan approvals in Bengaluru to be processed within two hours",
+      "url": "https://www.thehindu.com/news/cities/bangalore/nambike-nakshe-20-building-plan-approvals-in-bengaluru-to-be-processed-within-two-hours/article71827235.ece",
+      "summary": "Upgraded system to be extended to all five city corporations with immediate effect",
+      "published_at": "Fri, 18 Dec 2026 10:34:38 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/bnhjjl/article71827739.ece/alternates/LANDSCAPE_1200/_JAI9427.JPG",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -6002,12 +6105,12 @@
       }
     },
     {
-      "raw_id": "490460f729572613f8",
-      "title": "150 retired TTD employees felicitated on Pensioners’ Day",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/150-retired-ttd-employees-felicitated-on-pensioners-day/article71827760.ece",
-      "summary": "",
-      "published_at": "Fri, 18 Dec 2026 00:49:29 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/sdqm4s/article71828135.ece/alternates/LANDSCAPE_1200/10745_17_12_2026_16_45_43_1_IMG_20261217_WA0016.JPG",
+      "raw_id": "0928e41600d06cf5ca",
+      "title": "4.3 magnitude earthquake hits Ladakh",
+      "url": "https://www.thehindu.com/news/national/ladakh/earthquake-hits-union-territory-of-ladakh/article71829846.ece",
+      "summary": "Earthquake was recorded at a depth of 119 kilometres, with its epicentre located at latitude 36.043 degrees North and longitude 73.774 degrees East",
+      "published_at": "Fri, 18 Dec 2026 10:25:01 +0530",
+      "image_url": "https://th-i.thgim.com/public/news/national/jd8m0r/article71829863.ece/alternates/LANDSCAPE_1200/iStock-2172126887%203.jpg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -6031,12 +6134,12 @@
       }
     },
     {
-      "raw_id": "e45fb78c782a64c55e",
-      "title": "IFFK 2026 | ‘La Bola Negra’ movie review: Powerful queer drama that pulses with life, poetry and the voices of the silenced across generations",
-      "url": "https://www.thehindu.com/news/national/kerala/iffk-2026-la-bola-negra-movie-review-powerful-queer-drama-that-pulses-with-life-poetry-and-the-voices-of-the-silenced-across-generations/article71827341.ece",
-      "summary": "Grand in its ambition and sweeping in its execution, La Bola Negra glides seamlessly across three time periods, with the Spanish Civil War setting and the poetry of Spanish poet and playwright Federico Garcia Lorca serving as the binding thread to create a powerful queer drama",
-      "published_at": "Fri, 18 Dec 2026 00:38:20 +0530",
-      "image_url": "https://th-i.thgim.com/public/news/national/kerala/k2eu45/article71827312.ece/alternates/LANDSCAPE_1200/la%20bola%20negra.jpg",
+      "raw_id": "4b608966e8d9507ca7",
+      "title": "Asansol coal mine blast and rescue: Day-by-day update",
+      "url": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece",
+      "summary": "Death toll climbs to 36 on Day 6 as rescue efforts continue at Chinakuri No. 3 coal mine in Asansol after a methane explosion, with teams from multiple agencies and growing family distress",
+      "published_at": "Fri, 18 Dec 2026 10:24:47 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/7v5xvl/article71820914.ece/alternates/LANDSCAPE_1200/PTI12_16_2026_000027B.jpg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -6060,12 +6163,41 @@
       }
     },
     {
-      "raw_id": "f6e40adaf2ff243456",
-      "title": "Kakani to go on fast over release water from Somasila Reservoir for farmers",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/kakani-to-go-on-fast-over-release-water-from-somasila-reservoir-for-farmers/article71827698.ece",
-      "summary": "A memorandum was submitted to the District Collector and protest at the office of Irrigation Department Superintending Engineer yielded no results, says the YSRCP leader",
-      "published_at": "Fri, 18 Dec 2026 00:36:37 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/ff12ua/article71828063.ece/alternates/LANDSCAPE_1200/10745_17_12_2026_19_11_52_1_IMG_20261217_WA0033.JPG",
+      "raw_id": "0368ffe64d63043678",
+      "title": "Amit Shah to visit Ayodhya’s Ram Temple on December 23, inaugurate martyrs’ memorial",
+      "url": "https://www.thehindu.com/news/national/amit-shah-to-visit-ayodhyas-ram-temple-on-december-23-inaugurate-martyrs-memorial/article71827801.ece",
+      "summary": "The Martyrs’ Memorial has been erected in the courtyard outside the temple’s boundary wall to commemorate the sacrifices made by sages, kings, and karsevaks over the past 500 years",
+      "published_at": "Fri, 18 Dec 2026 10:19:19 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/6ppc6m/article71828121.ece/alternates/LANDSCAPE_1200/20261215571L.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "909d15f2f1a04895ab",
+      "title": "Bengal coal mine explosion: PM Modi holds review meeting with top officials",
+      "url": "https://www.thehindu.com/news/national/bengal-coal-mine-explosion-pm-modi-review-meeting-asansol-on-december-18-2026/article71829706.ece",
+      "summary": "The Prime Minister also appreciated the prompt action taken by the State Government and the effective coordination among the agencies involved",
+      "published_at": "Fri, 18 Dec 2026 10:19:17 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/s6qgmf/article71829709.ece/alternates/LANDSCAPE_1200/TH17-Shrabana-SGDHGUSLO8.3.jpg.jpg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -6085,88 +6217,20 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Protests": 1,
           "States & Local": 1
         },
         "candidate_categories": [
-          "Protests",
           "States & Local"
         ]
       }
     },
     {
-      "raw_id": "1c529ec17fbf003562",
-      "title": "Mumbai Police prohibit drones, paragliders and kites ahead of Amit Shah’s visit",
-      "url": "https://www.thehindu.com/news/cities/mumbai/mumbai-police-prohibit-drones-paragliders-and-kites-ahead-of-amit-shahs-visit/article71828272.ece",
-      "summary": "The preventive order will remain in force on December 18 across eight police station jurisdictions; the Union Home Minister is scheduled to address the World Hindu Congress 2026 in BKC",
-      "published_at": "Fri, 18 Dec 2026 00:35:23 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/vqll28/article71828604.ece/alternates/LANDSCAPE_1200/20261217443L.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "026c3e4a4ea3be302b",
-      "title": "‘BioMicroFrontiers 2026’  begins at SPMVV, Tirupati",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/biomicrofrontiers-2026-begins-at-spmvv-tirupati/article71827810.ece",
-      "summary": "The event brings together scientists, academicians, industry experts, research scholars and students from India and abroad, providing a platform to present research findings and exchange scientific knowledge",
-      "published_at": "Fri, 18 Dec 2026 00:34:35 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/88f7ew/article71828052.ece/alternates/LANDSCAPE_1200/10745_17_12_2026_16_46_56_1_IMG_20261217_WA0017.JPG",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Economy & Employment": 1,
-          "Society, Rights & Justice": 1,
-          "Environment, Health & Science": 2
-        },
-        "candidate_categories": [
-          "Economy & Employment",
-          "Environment, Health & Science",
-          "Society, Rights & Justice"
-        ]
-      }
-    },
-    {
-      "raw_id": "f748a4ee9065af70f5",
-      "title": "Ongole Govt. Medical College records 98.29% pass rate in second-year MBBS exams",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/ongole-govt-medical-college-records-9829-pass-rate-in-second-year-mbbs-exams/article71827449.ece",
-      "summary": "",
-      "published_at": "Fri, 18 Dec 2026 00:32:09 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/bmda4k/article71828030.ece/alternates/LANDSCAPE_1200/10745_17_12_2026_16_22_21_1_IMG_20261217_WA00131.JPG",
+      "raw_id": "1f868374cae00e045d",
+      "title": "Foetal death in Keralam’s Attappady puts maternal health concerns in tribal region in focus",
+      "url": "https://www.thehindu.com/news/national/kerala/unborn-baby-dies-at-attappady-hospital-in-keralam/article71825865.ece",
+      "summary": "The mother, from Mele Kandiyoor tribal hamlet, had been receiving treatment for preeclampsia, a pregnancy-related condition marked by high blood pressure, until the 35th week of pregnancy",
+      "published_at": "Fri, 18 Dec 2026 10:10:18 +0530",
+      "image_url": "https://th-i.thgim.com/public/news/national/kerala/onns8o/article71825884.ece/alternates/LANDSCAPE_1200/newborn%20baby1.jpg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -6194,146 +6258,12 @@
       }
     },
     {
-      "raw_id": "f1f875cea46c99e4cf",
-      "title": "Vikrama Simhapuri University to help strengthen skill development in Government Polytechnic Colleges",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/vikrama-simhapuri-university-to-help-strengthen-skill-development-in-government-polytechnic-colleges/article71827308.ece",
-      "summary": "Polytechnic students to get free access to facilities at VSU; final-year students to get project opportunities, internships and skill training at the university’s labs and Centres of Excellence",
-      "published_at": "Fri, 18 Dec 2026 00:30:49 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/kz8ueb/article71827666.ece/alternates/LANDSCAPE_1200/10745_17_12_2026_19_12_52_1_IMG_20261217_WA0032.JPG",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Society, Rights & Justice": 5
-        },
-        "candidate_categories": [
-          "Society, Rights & Justice"
-        ]
-      }
-    },
-    {
-      "raw_id": "4b347a9988b1fb9699",
-      "title": "Bombay High Court pulls up BMC for offering sweeper’s post to pharmacy graduate",
-      "url": "https://www.thehindu.com/news/cities/mumbai/bombay-high-court-pulls-up-bmc-for-offering-sweepers-post-to-pharmacy-graduate/article71828438.ece",
-      "summary": "The Court directs the civic body to appoint the woman to a post suited to her educational qualifications within two weeks",
-      "published_at": "Fri, 18 Dec 2026 00:30:25 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/f12e01/article71828600.ece/alternates/LANDSCAPE_1200/IMG_Bombay-HC-strik_G59D_2_1_NUELFO0R.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "States & Local": 1
-        },
-        "candidate_categories": [
-          "States & Local"
-        ]
-      }
-    },
-    {
-      "raw_id": "4e9947fc1d62fd16f2",
-      "title": "Andhra Pradesh pensioners seek welfare corporation, demand restoration of OPS",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-pensioners-seek-welfare-corporation-demand-restoration-of-ops/article71827395.ece",
-      "summary": "Andhra Pradesh JAC Amaravati demand solution to long-pending demands including strengthening of Employees Health Scheme and enhancement of the maximum gratuity limit to ₹25 lakh",
-      "published_at": "Fri, 18 Dec 2026 00:28:53 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/qau4iv/article71827649.ece/alternates/LANDSCAPE_1200/IMG_9775_1-8-2017_19-57-_2_1_AA9O3M9B.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Society, Rights & Justice": 4,
-          "Environment, Health & Science": 1
-        },
-        "candidate_categories": [
-          "Environment, Health & Science",
-          "Society, Rights & Justice"
-        ]
-      }
-    },
-    {
-      "raw_id": "37d68d6be307a46bb7",
-      "title": "Former Minister T.R.B. Rajaa moves Madras HC against discontinuance of Parandur greenfield airport project",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/former-minister-trb-rajaa-moves-madras-hc-against-discontinuance-of-parandur-greenfield-airport-project/article71828019.ece",
-      "summary": "His case has been listed for hearing before Chief Justice Sushrut Arvind Dharmadhikari and Justice G. Arul Murugan on December 18, 2026",
-      "published_at": "Fri, 18 Dec 2026 00:27:26 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/9pdur6/article71828598.ece/alternates/LANDSCAPE_1200/trbinterview1_12.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Society, Rights & Justice": 1
-        },
-        "candidate_categories": [
-          "Society, Rights & Justice"
-        ]
-      }
-    },
-    {
-      "raw_id": "2ed4752a13e8bdbcc4",
-      "title": "District officials visit Nipah Quarantine Centre in Karimnagar, review facilities",
-      "url": "https://www.thehindu.com/news/national/telangana/district-officials-visit-nipah-quarantine-centre-in-karimnagar-review-facilities/article71828219.ece",
-      "summary": "",
-      "published_at": "Fri, 18 Dec 2026 00:26:08 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/nfheqr/article71828308.ece/alternates/LANDSCAPE_1200/Nipha.jpg",
+      "raw_id": "2f2527b7f44543d9b3",
+      "title": "Woman murdered, body set on fire at her flat in Bengaluru; toddler rescued",
+      "url": "https://www.thehindu.com/news/cities/bangalore/woman-murdered-body-set-on-fire-at-her-flat-toddler-rescued/article71828466.ece",
+      "summary": "The child had been crying for nearly half-an-hour, prompting neighbours to check the flat",
+      "published_at": "Fri, 18 Dec 2026 10:07:42 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/nzgy9i/article71828487.ece/alternates/LANDSCAPE_1200/iStock-595759102.jpg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -6357,12 +6287,12 @@
       }
     },
     {
-      "raw_id": "f65ffc54b390611d67",
-      "title": "Mylapore Fine Arts Club’s 75th annual art festival commences",
-      "url": "https://www.thehindu.com/news/cities/chennai/mylapore-fine-arts-clubs-75th-annual-art-festival-commences/article71828246.ece",
-      "summary": "",
-      "published_at": "Fri, 18 Dec 2026 00:21:42 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/52ebyt/article71828459.ece/alternates/LANDSCAPE_1200/2501_17_12_2026_18_55_2_3_DSC_1297.JPEG",
+      "raw_id": "3bdfd827d1b2085064",
+      "title": "Rahul Gandhi slams Madhya Pradesh government over women being made to do sit-ups",
+      "url": "https://www.thehindu.com/news/national/madhya-pradesh/rahul-gandhi-slams-madhya-pradesh-government-over-women-being-made-to-sit-ups/article71827900.ece",
+      "summary": "A video, reportedly about two months old, has gone viral on on the internet showing five women being made to do uthak-baithak (sit-ups while holding their ears) as punishment for collecting green wood",
+      "published_at": "Fri, 18 Dec 2026 10:02:02 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/cbfcvu/article71828631.ece/alternates/LANDSCAPE_1200/20261217623L.jpg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -6386,70 +6316,12 @@
       }
     },
     {
-      "raw_id": "37bd0d0ff6b30b7736",
-      "title": "Police have no role in fertility clinic cases under ART Act: BRS",
-      "url": "https://www.thehindu.com/news/national/telangana/police-have-no-role-in-fertility-clinic-cases-under-art-act-brs/article71828277.ece",
-      "summary": "",
-      "published_at": "Fri, 18 Dec 2026 00:21:10 +0530",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "fe76e863a457711dd6",
-      "title": "Bharat Kalachar awards 2026 presented",
-      "url": "https://www.thehindu.com/news/cities/chennai/bharat-kalachar-awards-2026-presented/article71828341.ece",
-      "summary": "",
-      "published_at": "Fri, 18 Dec 2026 00:18:27 +0530",
-      "image_url": "https://th-i.thgim.com/public/news/national/tamil-nadu/c8nybx/article71828509.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-17%20at%2011.19.57%20PM.jpeg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "0ecb4e2dc3baeeb53d",
-      "title": "Two-day special session of Karnataka legislature to be held from December 21",
-      "url": "https://www.thehindu.com/news/national/karnataka/two-day-special-session-of-karnataka-legislature-to-be-held-from-december-21/article71828240.ece",
-      "summary": "The Karnataka Cabinet formally decided to convene a two-day special session of the State legislature to consider two Bills pertaining to State identity, flag and symbols, and also discuss the delimitation Bill passed by Parliament",
-      "published_at": "Fri, 18 Dec 2026 00:13:23 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/yr5jn/article71828578.ece/alternates/LANDSCAPE_1200/Karnataka-GoverGSMGALC12.3.jpg.jpg",
+      "raw_id": "dd389ef154cdad42ea",
+      "title": "U.P. carry out crackdown on counterfeit medicines, busts supply networks",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-carry-out-crackdown-on-counterfeit-medicines-busts-supply-networks/article71827998.ece",
+      "summary": "Uttar Pradesh Food Safety and Drug Administration said the crackdown has covered nine districts of Uttar Pradesh, including Agra, Lucknow, Raebareli, Varanasi, Saharanpur, Gonda, Meerut, Moradabad and Kanpur",
+      "published_at": "Fri, 18 Dec 2026 10:01:39 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/6tx74a/article71828630.ece/alternates/LANDSCAPE_1200/IMG_BL0709_Pulse_Lead_2_1_2PGGC0AI.jpg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -6469,7 +6341,7 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Governance & Administration": 2
+          "Governance & Administration": 1
         },
         "candidate_categories": [
           "Governance & Administration"
@@ -6477,12 +6349,12 @@
       }
     },
     {
-      "raw_id": "dcc6a4ac219e877842",
-      "title": "BSF foils infiltration bid along Punjab border; one intruder shot dead",
-      "url": "https://www.thehindu.com/news/national/india-pakistan-border-ferozepur-infiltration-bid-border-security-force/article71826394.ece",
-      "summary": "The Border Security Force lodges a strong protest with Pakistan Rangers",
-      "published_at": "Fri, 18 Dec 2026 00:11:36 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/3ylx9s/article71826402.ece/alternates/LANDSCAPE_1200/PTI11_29_2025_000284B.jpg",
+      "raw_id": "2ad27c268f636f8146",
+      "title": "Supreme Court asks Bar Council of India to consider menstrual leave policy for law students",
+      "url": "https://www.thehindu.com/news/national/supreme-court-asks-bar-council-of-india-to-consider-menstrual-leave-policy-for-law-students/article71828079.ece",
+      "summary": "The court made the observations while hearing an appeal by an LL.M. student who had been barred from her end-semester examination at Maharashtra National Law University for falling short of the minimum attendance requirement",
+      "published_at": "Fri, 18 Dec 2026 10:00:31 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/qf6l6n/article71828467.ece/alternates/LANDSCAPE_1200/Intermediaries-GVDGTPN0A.4.jpg.jpg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -6502,20 +6374,55 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Protests": 1
+          "Governance & Administration": 4,
+          "Society, Rights & Justice": 5
         },
         "candidate_categories": [
-          "Protests"
+          "Governance & Administration",
+          "Society, Rights & Justice"
         ]
       }
     },
     {
-      "raw_id": "a0ed011918c8827b4d",
-      "title": "Nagaland police chief’s WhatsApp account hacked, scammer seeks money from his contacts",
-      "url": "https://www.thehindu.com/news/national/nagaland-police-chiefs-whatsapp-account-hacked-scammer-seeks-money-from-his-contacts/article71828300.ece",
-      "summary": "The DGP says it was his wife’s presence of mind that saved the day for him",
-      "published_at": "Fri, 18 Dec 2026 00:06:33 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/nazvmj/article71828573.ece/alternates/LANDSCAPE_1200/2026-12-10T160327Z_1248356090_RC2TKW947PSH_RTRMADP_3_META-INDIA-WHATSAPP.JPG",
+      "raw_id": "e3e22abc2fd64de18e",
+      "title": "IFFK 2026 | ‘Leftover’ movie review: Salim Ahamed’s social drama is a harrowing critique of systemic imbalances",
+      "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-leftover-movie-review-salim-ahameds-social-drama-is-a-harrowing-critique-of-systemic-imbalances/article71818436.ece",
+      "summary": "‘Leftover’, a social drama screened at the 31st IFFK in the Malayalam Cinema Today category, follows forest officer Jeevan and his wife Kaveri as they chase the truth about their son’s identity",
+      "published_at": "Fri, 18 Dec 2026 09:57:12 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/2c4oh5/article71818522.ece/alternates/LANDSCAPE_1200/Copy%20of%20RMS00739%202.JPG",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Environment, Health & Science": 1
+        },
+        "candidate_categories": [
+          "Environment, Health & Science"
+        ]
+      }
+    },
+    {
+      "raw_id": "141c5650b377aca58d",
+      "title": "Stem cell therapy for autism: What the Supreme Court wants the government to stop, and why? | Explained",
+      "url": "https://www.thehindu.com/sci-tech/health/stem-cell-therapy-for-autism-what-the-supreme-court-wants-the-government-to-stop-and-why-explained/article71829772.ece",
+      "summary": "The Centre has restricted the use of stem cell therapy for autism to approved clinical trials, following a Supreme Court intervention. The move is intended to prevent clinics from offering an experimental treatment for which there is no established evidence of safety or effectiveness",
+      "published_at": "Fri, 18 Dec 2026 09:44:20 +0530",
+      "image_url": "https://th-i.thgim.com/public/sci-tech/health/m7cyoj/article71829773.ece/alternates/LANDSCAPE_1200/stemcelltherapy.jpg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -6539,12 +6446,41 @@
       }
     },
     {
-      "raw_id": "8c5f442e4b106a2704",
-      "title": "Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say",
-      "url": "https://www.thehindu.com/business/adani-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-sources-say/article71828554.ece",
-      "summary": "Billionaire Gautam Adani’s group is considering launching a new airline in the world’s third-largest ‌aviation market, which is currently dominated by IndiGo and Air India",
-      "published_at": "Thu, 17 Dec 2026 23:53:22 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/pdqvww/article71828561.ece/alternates/LANDSCAPE_1200/20261125163L.jpg",
+      "raw_id": "eef3c9f6ee622b73fb",
+      "title": "Entrepreneurs use AI for smart urban infrastructure monitoring in Kalaburagi",
+      "url": "https://www.thehindu.com/news/national/karnataka/entrepreneurs-use-ai-for-smart-urban-infrastructure-monitoring-in-kalaburagi/article71827651.ece",
+      "summary": "A start-up is helping urban local bodies improve civic governance through technology-driven monitoring of roads, sanitation",
+      "published_at": "Fri, 18 Dec 2026 09:15:14 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/wpuaob/article71827927.ece/alternates/LANDSCAPE_1200/10258_16_12_2026_20_56_59_1_KLB_AI_ROAD_MAPPING_3.JPG",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "52f96968783ac25475",
+      "title": "President Droupadi Murmu arrives in Puducherry on two-day visit",
+      "url": "https://www.thehindu.com/news/cities/puducherry/president-droupadi-murmu-arrives-in-puducherry-on-a-two-day-visit/article71827106.ece",
+      "summary": "The President will inaugurate the 53rd National-level Science Exhibition (Rashtriya Bal Vaigyanik Pardarshini) 2026 at the Old Port Ground",
+      "published_at": "Fri, 18 Dec 2026 09:10:33 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/7pdm14/article71827830.ece/alternates/LANDSCAPE_1200/2786_17_12_2026_18_27_2_1_PONDY_PRESIDENT_LG_CM.JPG",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -6564,10 +6500,76 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Economy & Employment": 1
+          "Environment, Health & Science": 1
         },
         "candidate_categories": [
-          "Economy & Employment"
+          "Environment, Health & Science"
+        ]
+      }
+    },
+    {
+      "raw_id": "99f33ccae096bec9df",
+      "title": "SC grants interim protection to journalists in SC/ST Act case lodged by Delhi Police",
+      "url": "https://www.thehindu.com/news/national/sc-grants-interim-protection-to-journalists-in-scst-act-case-lodged-by-delhi-police/article71828501.ece",
+      "summary": "",
+      "published_at": "Fri, 18 Dec 2026 09:06:11 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/q5bxio/article71828499.ece/alternates/LANDSCAPE_1200/3col_shape_withG0EGULES3.3.jpg.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "918bf93eaa2ac5d423",
+      "title": "Deciphering what might be in new round of Epstein files no easy task",
+      "url": "https://www.thehindu.com/news/international/deciphering-what-might-be-in-new-round-of-epstein-files-no-easy-task/article71828813.ece",
+      "summary": "The new law makes it easier for members of Congress, state attorneys general and victims to get access to materials the Justice Department previously failed to make public",
+      "published_at": "Fri, 18 Dec 2026 10:27:58 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/1mz1n7/article71829318.ece/alternates/LANDSCAPE_1200/2025-12-19T110300Z_44934400_RC2KTGA22L95_RTRMADP_3_USA-TRUMP-EPSTEIN.JPG",
+      "suggested_category": "International & Geopolitics",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-international",
+        "name": "The Hindu - International",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Governance & Administration": 1,
+          "Society, Rights & Justice": 1,
+          "International & Geopolitics": 8
+        },
+        "candidate_categories": [
+          "Governance & Administration",
+          "International & Geopolitics",
+          "Society, Rights & Justice"
         ]
       }
     }

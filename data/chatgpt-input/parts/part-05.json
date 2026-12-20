@@ -1,73 +1,121 @@
 {
   "task": "Review every supplied part, discover the most consequential events from the supplied evidence, cluster related reports, assign the best-fit broad news category dynamically and produce up to 150 processed stories using schema/processed-news.schema.json. The final portfolio must contain at least five well-supported stories in every category. Treat social attention as a discovery signal rather than verification. More than half of the final stories must originate with independent, local or social discovery, using the first source in each story as the discovery source; established outlets may account for no more than half.",
-  "prepared_at": "2026-12-20T05:14:44.898638+00:00",
-  "input_count": 433,
+  "prepared_at": "2026-12-20T14:41:09.085506+00:00",
+  "input_count": 437,
   "supplied_count": 200,
   "source_mix": {
-    "independent_social": 118,
-    "established_or_other": 82,
+    "independent_social": 122,
+    "established_or_other": 78,
     "independent_social_majority_required": true
   },
   "part": 5,
   "part_count": 5,
   "items": [
     {
-      "raw_id": "8b4d072eced3df9d91",
-      "title": "Ground Report/दुर्ग नगर निगम चुनाव 2026: कैसा महापौर और पार्षद चाहते हैं गांव के लोग?",
-      "url": "https://khabarlahariya.org/ground-report-durg-municipal-corporation-elections-2026-what-kind-of-mayor-and-councilors-do-the-villagers-want/",
-      "summary": "छत्तीसगढ़ के दुर्ग जिले में 22 दिसंबर को नगर निगम चुनाव होना है। चुनाव को लेकर गांवों में भी लोगों के बीच महापौर और पार्षद को लेकर उम्मीदें हैं। हमने…",
-      "published_at": "Sat, 12 Dec 2026 05:30:01 +0000",
-      "image_url": "",
-      "suggested_category": "",
+      "raw_id": "713e73552caf6d0935",
+      "title": "News from the world of Education: December 16, 2026",
+      "url": "https://www.thehindu.com/education/news-from-the-world-of-education-december-16-2026/article71824450.ece",
+      "summary": "Information on colleges, admissions, scholarships, events, MoUs, and more",
+      "published_at": "Thu, 17 Dec 2026 00:20:56 +0530",
+      "image_url": "https://th-i.thgim.com/public/education/opj15b/article71824447.ece/alternates/LANDSCAPE_1200/EPBS_Fillers.jpg",
+      "suggested_category": "Society, Rights & Justice",
       "priority_discovery": false,
       "source": {
-        "id": "khabar-lahariya",
-        "name": "Khabar Lahariya",
-        "type": "local",
-        "selection_group": "independent_social",
-        "ownership": "Independent rural and regional newsroom"
+        "id": "the-hindu-education",
+        "name": "The Hindu - Education",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
       },
       "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
+        "dynamic_rank_score": 22,
+        "observed_report_count": 3,
         "distinct_source_count": 1,
         "distinct_source_types": [
-          "local"
+          "mainstream"
         ],
         "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Society, Rights & Justice": 12
+        },
+        "candidate_categories": [
+          "Society, Rights & Justice"
+        ]
+      },
+      "related_reports": [
+        {
+          "title": "News from the world of Education: December 12, 2026",
+          "url": "https://www.thehindu.com/education/news-from-the-world-of-education-december-12-2026/article71800234.ece",
+          "source": {
+            "id": "the-hindu-education",
+            "name": "The Hindu - Education",
+            "type": "mainstream",
+            "selection_group": "established",
+            "ownership": "The Hindu Group"
+          },
+          "social_attention": null
+        },
+        {
+          "title": "News from the world of Education: December 10, 2026",
+          "url": "https://www.thehindu.com/education/news-from-the-world-of-education-december-10-2026/article71799722.ece",
+          "source": {
+            "id": "the-hindu-education",
+            "name": "The Hindu - Education",
+            "type": "mainstream",
+            "selection_group": "established",
+            "ownership": "The Hindu Group"
+          },
+          "social_attention": null
+        }
+      ]
     },
     {
-      "raw_id": "da5e2cf0e9fc1fdb1f",
-      "title": "Banda News: खटान गांव में पत्नी की कुल्हाड़ी से हत्या, पति गिरफ्तार; परिजनों ने लगाया दहेज का आरोप",
-      "url": "https://khabarlahariya.org/banda-news-wife-murdered-with-an-axe-in-khatan-village-husband-arrested-family-members-allege-dowry-related-killing/",
-      "summary": "उत्तर प्रदेश के बांदा जिले के कमासिन थाना क्षेत्र के खटान गांव में 25 वर्षीय मोनी की मौत के मामले में उसके पति सत्यनारायण निषाद को पुलिस ने गिरफ्तार किया…",
-      "published_at": "Fri, 11 Dec 2026 14:30:29 +0000",
-      "image_url": "",
-      "suggested_category": "",
+      "raw_id": "1e90406a5eae14fd3e",
+      "title": "Scholarships: December 19, 2026",
+      "url": "https://www.thehindu.com/education/scholarships-december-19-2026/article71806929.ece",
+      "summary": "Information on financial aid for students",
+      "published_at": "Sat, 19 Dec 2026 12:38:33 +0530",
+      "image_url": "https://th-i.thgim.com/public/education/itdjes/article71806908.ece/alternates/LANDSCAPE_1200/30EPBS_Scholarships.jpg",
+      "suggested_category": "Society, Rights & Justice",
       "priority_discovery": false,
       "source": {
-        "id": "khabar-lahariya",
-        "name": "Khabar Lahariya",
-        "type": "local",
-        "selection_group": "independent_social",
-        "ownership": "Independent rural and regional newsroom"
+        "id": "the-hindu-education",
+        "name": "The Hindu - Education",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
       },
       "selection_signals": {
         "dynamic_rank_score": 20,
-        "observed_report_count": 1,
+        "observed_report_count": 2,
         "distinct_source_count": 1,
         "distinct_source_types": [
-          "local"
+          "mainstream"
         ],
         "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Society, Rights & Justice": 9
+        },
+        "candidate_categories": [
+          "Society, Rights & Justice"
+        ]
+      },
+      "related_reports": [
+        {
+          "title": "Scholarships: December 12, 2026",
+          "url": "https://www.thehindu.com/education/scholarships-december-12-2026/article71760292.ece",
+          "source": {
+            "id": "the-hindu-education",
+            "name": "The Hindu - Education",
+            "type": "mainstream",
+            "selection_group": "established",
+            "ownership": "The Hindu Group"
+          },
+          "social_attention": null
+        }
+      ]
     },
     {
       "raw_id": "0faa2cd934a209f74a",
@@ -242,53 +290,6 @@
         "category_candidate_scores": {},
         "candidate_categories": []
       }
-    },
-    {
-      "raw_id": "6990faa657aec114b5",
-      "title": "Scholarships: December 12, 2026",
-      "url": "https://www.thehindu.com/education/scholarships-december-12-2026/article71760292.ece",
-      "summary": "Information on financial aid for students",
-      "published_at": "Sat, 12 Dec 2026 12:21:03 +0530",
-      "image_url": "https://th-i.thgim.com/public/education/se3d/article71760253.ece/alternates/LANDSCAPE_1200/30EPBS_Scholarships.jpg",
-      "suggested_category": "Society, Rights & Justice",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-education",
-        "name": "The Hindu - Education",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 2,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Society, Rights & Justice": 9
-        },
-        "candidate_categories": [
-          "Society, Rights & Justice"
-        ]
-      },
-      "related_reports": [
-        {
-          "title": "Scholarships: December 5, 2026",
-          "url": "https://www.thehindu.com/education/scholarships-december-5-2026/article71704664.ece",
-          "source": {
-            "id": "the-hindu-education",
-            "name": "The Hindu - Education",
-            "type": "mainstream",
-            "selection_group": "established",
-            "ownership": "The Hindu Group"
-          },
-          "social_attention": null
-        }
-      ]
     },
     {
       "raw_id": "0d36402c43ad63289b",
@@ -639,20 +640,20 @@
       }
     },
     {
-      "raw_id": "cc486200e3b50ef93f",
-      "title": "Varanasi News: वाराणसी में सस्ती हुई मटर, अब आम लोगों की थाली में भी बढ़ेगा स्वाद",
-      "url": "https://khabarlahariya.org/varanasi-news-peas-become-cheaper-in-varanasi-now-the-flavor-on-the-plates-of-common-people-will-also-be-enhanced/",
-      "summary": "वाराणसी में नवंबर की शुरुआत में बाजार में आई मटर के दाम काफी ज्यादा थे। शुरुआत में मटर करीब 250 रुपये किलो तक बिक रही थी। महंगी होने के कारण…",
-      "published_at": "Sat, 05 Dec 2026 07:44:27 +0000",
+      "raw_id": "8863f307f1f065488b",
+      "title": "‘I was nobody to forgive her’: Priyanka Gandhi on meeting father’s assassination convict Nalini",
+      "url": "https://www.thenewsminute.com/kerala/i-was-nobody-to-forgive-her-priyanka-gandhi-on-meeting-fathers-assassination-convict-nalini",
+      "summary": "Recalling the 1984 anti-Sikh violence that followed the assassination of former Prime Minister Indira Gandhi, senior Congress leader and Wayanad MP Priyanka Gandhi Vadra described the killings of innocent people as \"absolutely wrong\", also remembering how her family tried to trace and shelter Sikh employees who worked in their household as violence unfolded around them. Speaking at the Wayanad Literary Festival on Sunday, December 20, Priyanka also revisited the political and personal history of the Gandhi family, including a heated disagreement between her brother Rahul Gandhi and their father Rajiv Gandhi over India’s intervention in Sri Lanka, Sonia Gandhi’s reluctance to enter politics, and her own understanding of forgiveness after meeting Nalini Sriharan, who was convicted in her father’s assassination. The conversation, titled 'Daughter, Mother and Motherland', featured readings from Sonia Gandhi's book Belonging , followed by a discussion with journalist Vinod K Jose. Recalling the 1984 anti-Sikh violence Asked about the 1984 anti-Sikh violence, during which thousands of Sikhs were targeted following Indira Gandhi’s assassination, Priyanka said there could be no justificati",
+      "published_at": "Sun, 20 Dec 2026 12:54:46 +0000",
       "image_url": "",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
-        "id": "khabar-lahariya",
-        "name": "Khabar Lahariya",
+        "id": "the-news-minute",
+        "name": "The News Minute",
         "type": "local",
         "selection_group": "independent_social",
-        "ownership": "Independent rural and regional newsroom"
+        "ownership": "Independent regional digital newsroom"
       },
       "selection_signals": {
         "dynamic_rank_score": 20,
@@ -663,66 +664,12 @@
         ],
         "social_attention_score": 0,
         "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "b7f875f866a5af36b4",
-      "title": "Banda News: 10 साल से दलदल में थी सड़क, खबर लहरिया की खबर के बाद बनी RCC रोड",
-      "url": "https://khabarlahariya.org/banda-news-road-had-been-a-quagmire-for-10-years-rcc-road-constructed-following-a-report-by-khabar-lahariya/",
-      "summary": "बांदा जिले के चिल्ला कस्बे की नई बस्ती के कोटरा मोहल्ले में रहने वाले लोग पिछले 10 साल से दलदल भरे रास्ते से गुजरने को मजबूर थे। बरसात के दौरान…",
-      "published_at": "Sat, 05 Dec 2026 05:30:42 +0000",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "khabar-lahariya",
-        "name": "Khabar Lahariya",
-        "type": "local",
-        "selection_group": "independent_social",
-        "ownership": "Independent rural and regional newsroom"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "local"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "10eefcb491626deec3",
-      "title": "Banda News: खेतों में बेटियां, स्कूल में बेटे, पढ़ाई में इतना भेदभाव क्यों?",
-      "url": "https://khabarlahariya.org/banda-news-daughters-in-the-fields-sons-in-school-why-such-discrimination-in-education/",
-      "summary": "उत्तर प्रदेश के बड़ोखर गांव में धान की कटाई का मौसम आते ही लड़कियों की पढ़ाई प्रभावित होने लगती है। खेतों में धान काटने से लेकर घर के कामकाज तक…",
-      "published_at": "Fri, 04 Dec 2026 09:57:16 +0000",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "khabar-lahariya",
-        "name": "Khabar Lahariya",
-        "type": "local",
-        "selection_group": "independent_social",
-        "ownership": "Independent rural and regional newsroom"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "local"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {},
-        "candidate_categories": []
+        "category_candidate_scores": {
+          "Environment, Health & Science": 1
+        },
+        "candidate_categories": [
+          "Environment, Health & Science"
+        ]
       }
     },
     {
@@ -784,12 +731,12 @@
       }
     },
     {
-      "raw_id": "4c11691d1ebc5dee1d",
-      "title": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
-      "url": "https://www.thehindu.com/news/national/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea/article71837434.ece",
-      "summary": "The mission is in touch with the shipping company’s agent and is “in the process of issuing the necessary travel documents” to facilitate the seafarers’ return to India “at the earliest”",
-      "published_at": "Sun, 20 Dec 2026 09:48:56 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/do2vez/article71837437.ece/alternates/LANDSCAPE_1200/Strait_of_Hormuz_5197_.jpg",
+      "raw_id": "7d3b7b6b1acbd26ccd",
+      "title": "Chandrababu Naidu, Lokesh to attend Mega Parent-Teacher Meeting in Yemmiganur on December 22",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/chandrababu-naidu-lokesh-to-attend-mega-parent-teacher-meeting-in-yemmiganur-on-december-22/article71838511.ece",
+      "summary": "Meetings to be held in 1,448 government educational institutions across Kurnool district; 1,380 police personnel deployed for security and traffic management",
+      "published_at": "Sun, 20 Dec 2026 20:03:38 +0530",
+      "image_url": "",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -813,12 +760,12 @@
       }
     },
     {
-      "raw_id": "b985748139fcbafde8",
-      "title": "Modi government should have ministry of targeting Opposition: Sibal after FIR against Sonia",
-      "url": "https://www.thehindu.com/news/national/modi-government-should-have-ministry-of-targeting-opposition-sibal-after-fir-against-sonia/article71837334.ece",
-      "summary": "Rajya Sabha member Kapil Sibal also alleged that the central government was attempting to tide over its inability to focus on issues affecting people on a daily basis",
-      "published_at": "Sun, 20 Dec 2026 09:43:12 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/hnzs2g/article71837339.ece/alternates/LANDSCAPE_1200/PTI12_03_2026_000098B.jpg",
+      "raw_id": "230d9dacd592b69615",
+      "title": "Serve society with gratitude, compassion: NITI Aayog member to AIIMS graduates",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/serve-society-with-gratitude-compassion-niti-aayog-member-to-aiims-graduates/article71838470.ece",
+      "summary": "",
+      "published_at": "Sun, 20 Dec 2026 20:00:05 +0530",
+      "image_url": "",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -842,12 +789,215 @@
       }
     },
     {
-      "raw_id": "3b0e417518e64f77a1",
-      "title": "When Madras High Court toyed with the idea of having ‘financial emergency’ declared in Tamil Nadu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/when-madras-high-court-toyed-with-the-idea-of-having-financial-emergency-declared-in-tamil-nadu/article71835613.ece",
-      "summary": "On November 11, 2016, a three-judge Bench of the Court — Chief Justice S.K. Kaul and Justices T.S. Sivagnanam and R. Mahadevan — castigated the T.N. government for failing to allocate adequate funds for the judiciary and questioned whether the State was facing a ‘financial emergency’",
-      "published_at": "Sun, 20 Dec 2026 09:33:55 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/k48kie/article71837428.ece/alternates/LANDSCAPE_1200/Copy%20of%20Untitled%20Design%206.jpg",
+      "raw_id": "36b066283349336eac",
+      "title": "NIA court issues fresh non-bailable warrants against top JeM commander, six associates over 2016 Nagrota terror attack",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/nia-court-issues-fresh-non-bailable-warrants-against-top-jem-commander-six-associates-over-2016-nagrota-terror-attack/article71838377.ece",
+      "summary": "The NIA informed the court that it was initiating proceedings to facilitate the issuance of Interpol Red Corner Notices against the accused through official channels",
+      "published_at": "Sun, 20 Dec 2026 19:59:47 +0530",
+      "image_url": "",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "3f781aa3c02be094e8",
+      "title": "Revanth accuses BJP of targeting Sonia Gandhi out of fear of political defeat",
+      "url": "https://www.thehindu.com/news/national/telangana/revanth-accuses-bjp-of-targeting-sonia-gandhi-out-of-fear-of-political-defeat/article71838409.ece",
+      "summary": "",
+      "published_at": "Sun, 20 Dec 2026 19:59:14 +0530",
+      "image_url": "",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "ca79dd69cba3bc3fad",
+      "title": "Calicut varsity to liberalise conditions for issuing equivalency certificates",
+      "url": "https://www.thehindu.com/news/national/kerala/calicut-varsity-to-liberalise-conditions-for-issuing-equivalency-certificates/article71837587.ece",
+      "summary": "Instead of examining the similarity of syllabus content, the quality of the courses will be assessed",
+      "published_at": "Sun, 20 Dec 2026 19:55:16 +0530",
+      "image_url": "",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "9517cc71143d6aed89",
+      "title": "Man arrested in Chennai for alleged Sabarimala virtual queue booking fraud",
+      "url": "https://www.thehindu.com/news/national/kerala/man-arrested-in-chennai-for-alleged-sabarimala-virtual-queue-booking-fraud/article71838194.ece",
+      "summary": "Accused made multiple bookings for virtual queue slots, used the printed receipts to prepare fake booking confirmation for other pilgrims and then cancelled the bookings",
+      "published_at": "Sun, 20 Dec 2026 19:54:37 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/d6higy/article71838554.ece/alternates/LANDSCAPE_1200/PTI11_18_2025_000347B.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "12318fbe0af8010d97",
+      "title": "Private bus catches fire, all passengers safe",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/private-bus-catches-fire-all-passengers-safe/article71838507.ece",
+      "summary": "",
+      "published_at": "Sun, 20 Dec 2026 19:52:33 +0530",
+      "image_url": "",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "153ff87f95f3ae1da4",
+      "title": "Annamalai faces an uphill battle in Tamil Nadu’s changing political landscape",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/annamalai-faces-an-uphill-battle-in-tamil-nadus-changing-political-landscape/article71838133.ece",
+      "summary": "The former BJP State president says his outfit is preparing to usher in a new chapter in the State’s politics. However, experts believe the political space he seeks to occupy has become more difficult to claim than before, with Vijay’s TVK emerging as a strong alternative to the Dravidian majors",
+      "published_at": "Sun, 20 Dec 2026 19:48:22 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/khdr7s/article71838221.ece/alternates/LANDSCAPE_1200/9712_19_12_2026_19_15_31_3__DSC0446.JPG",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "6593a7b003a9299ea5",
+      "title": "Uttam pitches for AI-driven irrigation for timely water supply to ryots",
+      "url": "https://www.thehindu.com/news/national/telangana/uttam-pitches-for-ai-driven-irrigation-for-timely-water-supply-to-ryots/article71838278.ece",
+      "summary": "The Minister for Irrigation advocates reservoir management, satellite surveillance of canals, early detection of structural vulnerabilities with AI help",
+      "published_at": "Sun, 20 Dec 2026 19:45:40 +0530",
+      "image_url": "https://th-i.thgim.com/public/news/national/telangana/yl4aqn/article71838274.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-20%20at%206.06.07%20PM.jpeg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "f95986ae969d47e323",
+      "title": "Dynamic pricing pushes up travel fares to Keralam for Christmas-New Year season",
+      "url": "https://www.thehindu.com/news/national/kerala/dynamic-pricing-pushes-up-travel-fares-to-keralam-for-christmas-new-year-season/article71835568.ece",
+      "summary": "The upper limit of flight charges in the economy category from Delhi, Bengaluru, and Chennai to Kochi are around ₹53,000, ₹50,000, and ₹70,000. Bus fares from major cities too have shot up by 100%",
+      "published_at": "Sun, 20 Dec 2026 19:43:55 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/tag56j/article71838521.ece/alternates/LANDSCAPE_1200/-Please-releaseGU9GKF90O.5.jpg.jpg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -867,78 +1017,175 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
+          "Economy & Employment": 1
+        },
+        "candidate_categories": [
+          "Economy & Employment"
+        ]
+      }
+    },
+    {
+      "raw_id": "b5e1394c1238d000b5",
+      "title": "No loss to BCCI after Bank of Maharashtra cyberattack: Saikia",
+      "url": "https://www.thehindu.com/news/national/no-loss-to-bcci-after-bank-of-maharashtra-cyberattack-saikia/article71838337.ece",
+      "summary": "The bank reversed the entire ₹3.92 crore debited from the board's account during the incident, says BCCI secretary",
+      "published_at": "Sun, 20 Dec 2026 19:43:34 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/iyghzg/article71838489.ece/alternates/LANDSCAPE_1200/PTI08_09_2026_000247B.jpg",
+      "suggested_category": "Sports",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-sport",
+        "name": "The Hindu - Sport",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Sports": 8
+        },
+        "candidate_categories": [
+          "Sports"
+        ]
+      }
+    },
+    {
+      "raw_id": "6b16a551488d89bf09",
+      "title": "Ganja trafficking persists in three Rayalaseema districts despite police crackdown",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/ganja-trafficking-persists-in-three-rayalaseema-districts-despite-crackdown/article71838034.ece",
+      "summary": "Chittoor, Annamayya and Sri Sathya Sai districts together account for seizures of nearly 774 kg of ganja, 69 NDPS cases and 297 arrests in 2026; police intensifies checks at railway stations, bus stands and other vulnerable locations and deploys sniffer dogs and drug-detection kits",
+      "published_at": "Sun, 20 Dec 2026 19:42:59 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/jw4lm4/article71838516.ece/alternates/LANDSCAPE_1200/10745_10_2_2026_13_39_3_1_IMG_20260210_WA0019.JPG",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "04f83bc7ed92ea1f70",
+      "title": "Undertrial prisoner who ‘broke out of prison’ found with fractured leg at collectorate",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/undertrial-prisoner-who-broke-out-of-prison-found-with-fractured-leg-at-collectorate/article71837687.ece",
+      "summary": "Ajith was absent at morning roll call and police found that a portion of the wall separating the district collectorate and the jail had been breached",
+      "published_at": "Sun, 20 Dec 2026 19:41:39 +0530",
+      "image_url": "",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "8f6a686c06e94f22d5",
+      "title": "‘Vaikunta Ekadasi’ fervour grips Rayalaseema districts",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/vaikunta-ekadasi-fervour-grips-rayalaseema-districts/article71838079.ece",
+      "summary": "Temples across Chittoor, Annamayya and Sri Sathya Sai districts wear a festive look with colourful decorations, flowers and illumination, while special pujas, ‘abhishekams’, ‘archana’ and devotional programmes mark the occasion",
+      "published_at": "Sun, 20 Dec 2026 19:38:36 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/vhb49n/article71838471.ece/alternates/LANDSCAPE_1200/10745_20_12_2026_19_1_45_1_IMG_20261220_WA0156.JPG",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "e75b823d493bf7ed53",
+      "title": "Punjab polls: Kharge announces five guarantees, promises ₹2,100 monthly for women, 400 units of free power",
+      "url": "https://www.thehindu.com/news/national/punjab/400-units-of-free-power-up-to-3100-for-women-among-congresss-five-poll-guarantees-in-punjab/article71837845.ece",
+      "summary": "The promises include ₹2,100 a month for women belonging to general category and ₹3,100 for Scheduled Caste women; ₹2,500 monthly for the elderly, widows and the disabled; a legal right to 125 days of work a year; 400 units of free power a month, and self-employment for youth",
+      "published_at": "Sun, 20 Dec 2026 19:37:51 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/n90jbo/article71837866.ece/alternates/LANDSCAPE_1200/20261220130L.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Economy & Employment": 1,
           "Society, Rights & Justice": 1
         },
         "candidate_categories": [
+          "Economy & Employment",
           "Society, Rights & Justice"
         ]
       }
     },
     {
-      "raw_id": "4b608966e8d9507ca7",
-      "title": "Asansol coal mine blast and rescue: Day-by-day update",
-      "url": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece",
-      "summary": "Death toll climbs to 42 on Day 6 as rescue efforts continue at Chinakuri No. 3 coal mine in Asansol after a methane explosion, with teams from multiple agencies and growing family distress",
-      "published_at": "Sun, 20 Dec 2026 09:28:22 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/7v5xvl/article71820914.ece/alternates/LANDSCAPE_1200/PTI12_16_2026_000027B.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "644827032fc2a873a6",
-      "title": "West Bengal mine explosion LIVE: One more body recovered; 35 of 42 bodies brought to surface so far",
-      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-chinakuri-mine-asansol-blast-live-updates-search-rescue-operation-death-toll-news/article71837352.ece",
-      "summary": "The search and rescue operation has faced several challenges due to the formation of hazardous gases inside the mine, extensive damage to underground infrastructure, and ventilation limitations",
-      "published_at": "Sun, 20 Dec 2026 09:21:50 +0530",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "bd8e17e7c0d0e7d309",
-      "title": "Visakhapatnam civic body unveils 24 sanitation vehicles worth ₹4.25 crore",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/visakhapatnam-civic-body-unveils-24-sanitation-vehicles-worth-425-crore/article71835514.ece",
-      "summary": "GVMC Commissioner Ketan Garg urged households to cut plastic use, segregate waste at the source, compost wet waste and install rooftop solar panels",
-      "published_at": "Sun, 20 Dec 2026 09:00:57 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/xpmuid/article71835951.ece/alternates/LANDSCAPE_1200/6726_19_12_2026_18_59_39_1_01NEWSANITATIONVEHICLES.JPG",
+      "raw_id": "110ba5df28c300b3ee",
+      "title": "Doctors discuss symptoms, diagnosis and management of thyroid disorders",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/doctors-discuss-symptoms-diagnosis-and-management-of-thyroid-disorders/article71837772.ece",
+      "summary": "Thyroid conditions can affect several aspects of health, including metabolism, menstrual health and fertility; doctors discuss the importance of timely evaluation and appropriate treatment",
+      "published_at": "Sun, 20 Dec 2026 19:37:21 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/gxrmg2/article71837774.ece/alternates/LANDSCAPE_1200/IMG_BL2303_Pulse_Invite_2_1_4TFO8P7N.jpg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -958,77 +1205,19 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "States & Local": 4
+          "Environment, Health & Science": 1
         },
         "candidate_categories": [
-          "States & Local"
+          "Environment, Health & Science"
         ]
       }
     },
     {
-      "raw_id": "28acc4feeff1cb564a",
-      "title": "Former Union Minister Srikant Jena calls for convening a special session to frame PESA rules for Odisha",
-      "url": "https://www.thehindu.com/news/national/odisha/former-union-minister-srikant-jena-calls-for-convening-a-special-session-to-frame-pesa-rules-for-odisha/article71835469.ece",
-      "summary": "He urges Odisha Chief Minister Mohan Charan Majhi to learn from tribal unrest in neighbouring Chhattisgarh and take steps to address tribal grievances on priority basis",
-      "published_at": "Sun, 20 Dec 2026 08:35:55 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/nlcijq/article71837397.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-20%20at%2008.26.46.jpeg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "1398144c1620d89991",
-      "title": "Interim protection given to waqf land parcels in Secunderabad: Waqf Board",
-      "url": "https://www.thehindu.com/news/national/telangana/interim-protection-given-to-waqf-land-parcels-in-secunderabad-state-waqf-board/article71834970.ece",
-      "summary": "The board submits that the proposed acquisition and resumption could seriously affect the religious character and existing status of properties’; matter posted for further hearing on Thursday",
-      "published_at": "Sun, 20 Dec 2026 08:22:02 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/pj0dj3/article71837387.ece/alternates/LANDSCAPE_1200/Interim-protectGEJGV4BO9.3.jpg.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "710c7d800d5925c2af",
-      "title": "News In Frames: A mine of misery",
-      "url": "https://www.thehindu.com/photos/news-in-frames-a-mine-of-misery/article71837370.ece",
-      "summary": "On December 13, 2026, at around 7 p.m., a massive explosion at the Chinakuri Number 3 mine in Asansol, Pashchim Bardhaman district of West Bengal tore through the area",
-      "published_at": "Sun, 20 Dec 2026 08:09:29 +0530",
+      "raw_id": "74c3f30792f561675c",
+      "title": "Hridayaragam to take preventive healthcare to people’s doorsteps",
+      "url": "https://www.thehindu.com/news/national/kerala/hridayaragam-to-take-preventive-healthcare-to-peoples-doorsteps/article71838276.ece",
+      "summary": "Chief Minister V.D. Satheesan will inaugurate the project and distribute Hridayaragam unique health identifier (UHID) cards",
+      "published_at": "Sun, 20 Dec 2026 19:35:14 +0530",
       "image_url": "",
       "suggested_category": "",
       "priority_discovery": false,
@@ -1048,153 +1237,12 @@
         ],
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "c8df8569a33ccdae34",
-      "title": "Delta force: When community steps up to secure water",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/delta-force-when-community-steps-up-to-secure-water/article71834198.ece",
-      "summary": "Sinking groundwater level in the Cauvery delta is uniting communities that have embarked on a movement to save neighbourhood lakes and tanks with the help of several organisations. Above and beyond these local initiatives, the question is what the government will do to shield the farmers from water crisis in the future",
-      "published_at": "Sun, 20 Dec 2026 07:24:10 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/2j1ydq/article71835886.ece/alternates/LANDSCAPE_1200/vengadesh_TH_TRI-13_3.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "e9624633b75b154ec4",
-      "title": "On Vijay Diwas, Avadi names park after martyr",
-      "url": "https://www.thehindu.com/news/cities/chennai/on-vijay-diwas-avadi-names-park-after-martyr/article71834825.ece",
-      "summary": "Paruthipattu is the ancestral place of the martyred Indian soldier, Major Mukund Varadarajan",
-      "published_at": "Sun, 20 Dec 2026 07:08:34 +0530",
-      "image_url": "https://th-i.thgim.com/public/news/cities/chennai/8qji3p/article71834823.ece/alternates/LANDSCAPE_1200/20dcangr%20avd%20park%201%20icddd.png",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "95fef8b8160dd4cdf8",
-      "title": "Degree, with a side of dowry",
-      "url": "https://www.thehindu.com/news/national/maharashtra/degree-with-a-side-of-dowry/article71823674.ece",
-      "summary": "India’s educated elite haven’t abandoned dowry; they’ve priced their sons higher. Demands range from gold to a respectable new vocabulary: funding businesses, clearing student loans, or covering home down payments",
-      "published_at": "Sun, 20 Dec 2026 06:51:33 +0530",
-      "image_url": "https://th-i.thgim.com/public/life-and-style/wcpg10/article71827159.ece/alternates/LANDSCAPE_1200/04_Dowry%20Case%20--%20resize.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "5c70e064936c3bf440",
-      "title": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
-      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengals-draft-voter-list-puts-electorate-at-685-crore-south-24-parganas-has-most-electors/article71836362.ece",
-      "summary": "Among other districts, Hooghly has 44.12 lakh electors, Nadia 39.74 lakh and Purba Bardhaman 37.90 lakh",
-      "published_at": "Sun, 20 Dec 2026 06:40:23 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/4ndl7r/article71836461.ece/alternates/LANDSCAPE_1200/20261128325L.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "19e40546e74c64335b",
-      "title": "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42",
-      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece",
-      "summary": "Three mine rescue teams are presently deployed underground, two teams will accompany Indian Army divers to undertake further search operations inside the mine; eight bodies are yet to be retrieved, officials said",
-      "published_at": "Sun, 20 Dec 2026 02:27:25 +0530",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {},
-        "candidate_categories": []
+        "category_candidate_scores": {
+          "Environment, Health & Science": 1
+        },
+        "candidate_categories": [
+          "Environment, Health & Science"
+        ]
       }
     }
   ]

@@ -1,16 +1,45 @@
 {
   "task": "Review every supplied part, discover the most consequential events from the supplied evidence, cluster related reports, assign the best-fit broad news category dynamically and produce up to 150 processed stories using schema/processed-news.schema.json. The final portfolio must contain at least five well-supported stories in every category. Treat social attention as a discovery signal rather than verification. More than half of the final stories must originate with independent, local or social discovery, using the first source in each story as the discovery source; established outlets may account for no more than half.",
-  "prepared_at": "2026-12-21T05:51:38.348926+00:00",
-  "input_count": 441,
+  "prepared_at": "2026-12-21T18:02:06.685236+00:00",
+  "input_count": 436,
   "supplied_count": 200,
   "source_mix": {
-    "independent_social": 129,
-    "established_or_other": 71,
+    "independent_social": 122,
+    "established_or_other": 78,
     "independent_social_majority_required": true
   },
   "part": 5,
   "part_count": 5,
   "items": [
+    {
+      "raw_id": "81f8f46dd5825e9fb7",
+      "title": "Bihar Saras Mela 2026: बिहार सरस मेला में दहेज़ प्रथा और बाल विवाह को लेकर किया नुक्कड़ नाटक, लोगों को बताया कानून और सजा का प्रावधान",
+      "url": "https://khabarlahariya.org/bihar-saras-mela-2026-a-street-play-addressing-the-issues-of-the-dowry-system-and-child-marriage-was-performed-at-the-bihar-saras-mela-informing-the-public-about-the-relevant-laws-and-the-associated/",
+      "summary": "इस समय बिहार में 12 दिसंबर से 28 दिसंबर 2026 तक सरस मेले की धूम है। यह मेला पटना के गांधी मैदान में आयोजित किया जा रहा है। यह मेला…",
+      "published_at": "Tue, 15 Dec 2026 12:36:10 +0000",
+      "image_url": "",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "khabar-lahariya",
+        "name": "Khabar Lahariya",
+        "type": "local",
+        "selection_group": "independent_social",
+        "ownership": "Independent rural and regional newsroom"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "local"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
     {
       "raw_id": "0d5c731046a607e9be",
       "title": "Chhattisgarh Ground Report: मशीनों से धान कटाई, गांव के मजदूरों का छिना काम, खेती में मशीनीकरण का असर",
@@ -155,6 +184,100 @@
         "category_candidate_scores": {},
         "candidate_categories": []
       }
+    },
+    {
+      "raw_id": "1e90406a5eae14fd3e",
+      "title": "Scholarships: December 19, 2026",
+      "url": "https://www.thehindu.com/education/scholarships-december-19-2026/article71806929.ece",
+      "summary": "Information on financial aid for students",
+      "published_at": "Sat, 19 Dec 2026 12:38:33 +0530",
+      "image_url": "https://th-i.thgim.com/public/education/itdjes/article71806908.ece/alternates/LANDSCAPE_1200/30EPBS_Scholarships.jpg",
+      "suggested_category": "Society, Rights & Justice",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-education",
+        "name": "The Hindu - Education",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 2,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Society, Rights & Justice": 9
+        },
+        "candidate_categories": [
+          "Society, Rights & Justice"
+        ]
+      },
+      "related_reports": [
+        {
+          "title": "Scholarships: December 12, 2026",
+          "url": "https://www.thehindu.com/education/scholarships-december-12-2026/article71760292.ece",
+          "source": {
+            "id": "the-hindu-education",
+            "name": "The Hindu - Education",
+            "type": "mainstream",
+            "selection_group": "established",
+            "ownership": "The Hindu Group"
+          },
+          "social_attention": null
+        }
+      ]
+    },
+    {
+      "raw_id": "0e73fc631c4eb26247",
+      "title": "Wrestling: Aman, Antim may take different route to Zagreb Ranking Series",
+      "url": "https://www.thehindu.com/sport//article71841653.ece",
+      "summary": "",
+      "published_at": "Mon, 21 Dec 2026 19:19:02 +0530",
+      "image_url": "",
+      "suggested_category": "Sports",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-sport",
+        "name": "The Hindu - Sport",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 2,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Sports": 8
+        },
+        "candidate_categories": [
+          "Sports"
+        ]
+      },
+      "related_reports": [
+        {
+          "title": "Aman, Antim may take different route to Zagreb Ranking Series",
+          "url": "https://www.thehindu.com/sport/aman-antim-may-take-different-route-to-zagreb-ranking-series/article71840498.ece",
+          "source": {
+            "id": "the-hindu-sport",
+            "name": "The Hindu - Sport",
+            "type": "mainstream",
+            "selection_group": "established",
+            "ownership": "The Hindu Group"
+          },
+          "social_attention": null
+        }
+      ]
     },
     {
       "raw_id": "73e39591a8f10c8320",
@@ -679,78 +802,20 @@
       }
     },
     {
-      "raw_id": "30e82c90c12a56b106",
-      "title": "दक्षिण एशिया में महिला किसानों की बढ़ती संख्या के सामने पितृसत्ता और सामाजिक रूढ़ियाँ बन रही हैं  रुकावट",
-      "url": "https://khabarlahariya.org/patriarchy-and-social-norms-are-acting-as-barriers-in-the-face-of-the-growing-number-of-female-farmers-in-south-asia/",
-      "summary": "पूरे दक्षिण एशिया में खेती के कुल कामगारों में महिलाओं की हिस्सेदारी 57 प्रतिशत है। इसके बाद भी महिला किसानों को ज़मीन पर अधिकार पाने, लोन (कर्ज) लेने और फैसले…",
-      "published_at": "Sun, 06 Dec 2026 06:30:45 +0000",
-      "image_url": "",
+      "raw_id": "52fd2a7366e72fcd4f",
+      "title": "Hindu festivities near Charminar trigger outrage against Congress govt",
+      "url": "https://www.thenewsminute.com/telangana/hindu-festivities-near-charminar-trigger-outrage-against-congress-govt",
+      "summary": "The Congress government in Telangana is facing criticism for allowing religious celebrations near Hyderabad’s historic Charminar, with activists warning that such events could disturb the fragile communal harmony in the area, which has witnessed violence in the past. On Sunday, December 20, on the occasion of Vaikunta Ekadashi, elaborate celebrations were held at the Bhagyalakshmi temple abutting the Charminar. Organised by the Shree Balaji Seva Samithi, the event saw a temporary stage being erected near the monument, where aarti and other religious programmes were conducted. Women devotees dressed in traditional sarees and saffron turbans performed Kolatam to festive music, drawing large crowds. The celebrations have triggered questions over the Telangana government's decision to permit such events in a communally sensitive area. Activists have expressed concern that religious activities around the temple, particularly those involving temporary structures and large gatherings, could potentially trigger tensions. “The Congress govt under @revanth_anumula & @TelanganaDGP is turning Charminar into a site of conflict by granting permissions for different religious celebrations & event",
+      "published_at": "Mon, 21 Dec 2026 15:08:51 +0000",
+      "image_url": "https://cf-images.assettype.com/thenewsminute/2026-12-21/11ril8ab/Charminar.jpg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
-        "id": "khabar-lahariya",
-        "name": "Khabar Lahariya",
+        "id": "the-news-minute",
+        "name": "The News Minute",
         "type": "local",
         "selection_group": "independent_social",
-        "ownership": "Independent rural and regional newsroom"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "local"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "eb4e2356ab20d45883",
-      "title": "Mahoba News: ‘बाथरूम नहीं तो वोट नहीं’, दुकानदारों ने लगाया बैनर",
-      "url": "https://khabarlahariya.org/mahoba-news-no-bathroom-no-vote-shopkeepers-put-up-a-banner/",
-      "summary": "महोबा शहर के उदल चौक पर सार्वजनिक शौचालय की मांग को लेकर दुकानदारों ने ‘बाथरूम नहीं तो वोट नहीं’ का बैनर लगा दिया। दुकानदारों का कहना है कि करीब छह…",
-      "published_at": "Sun, 06 Dec 2026 05:30:26 +0000",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "khabar-lahariya",
-        "name": "Khabar Lahariya",
-        "type": "local",
-        "selection_group": "independent_social",
-        "ownership": "Independent rural and regional newsroom"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "local"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "21b932c056643648d2",
-      "title": "Bolenge Bulwayenge: शादी में फूफाजी की इतनी पावर क्यों?",
-      "url": "https://khabarlahariya.org/bolenge-bulwayenge-why-do-phufaji-paternal-aunts-husband-wield-so-much-power-at-weddings/",
-      "summary": "बुंदेलखंड की शादियों में फूफाजी का अपना ही रुतबा होता है। शादी की लगभग हर रस्म में उनकी भागीदारी होती है और उनकी नाराजगी का खास ध्यान रखा जाता है।…",
-      "published_at": "Sun, 06 Dec 2026 05:30:25 +0000",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "khabar-lahariya",
-        "name": "Khabar Lahariya",
-        "type": "local",
-        "selection_group": "independent_social",
-        "ownership": "Independent rural and regional newsroom"
+        "ownership": "Independent regional digital newsroom"
       },
       "selection_signals": {
         "dynamic_rank_score": 20,
@@ -824,44 +889,11 @@
       }
     },
     {
-      "raw_id": "4583efaa6e30fe6697",
-      "title": "BJP National Executive adopts 10 resolutions to take welfare to the last person",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/bjp-national-executive-adopts-10-resolutions-to-take-welfare-to-the-last-person/article71838573.ece",
+      "raw_id": "d0510c13af30094b9e",
+      "title": "Andhra Pradesh reschedules written tests for SI, police constable posts",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-reschedules-written-tests-for-si-police-constable-posts/article71842520.ece",
       "summary": "",
-      "published_at": "Mon, 21 Dec 2026 11:05:01 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/aq5l4d/article71520083.ece/alternates/LANDSCAPE_1200/Vizag-metro-raiGN6FDEMSV.3.jpg.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Society, Rights & Justice": 4
-        },
-        "candidate_categories": [
-          "Society, Rights & Justice"
-        ]
-      }
-    },
-    {
-      "raw_id": "fe672c074f9bef79e6",
-      "title": "Parliament Winter Session LIVE: Congress leaders, including Rahul Gandhi, demand discussion on rights of Scheduled Tribes communities",
-      "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-narendra-modi-rahul-gandhi-bjp-congress-live-updates/article71839971.ece",
-      "summary": "Opposition demands discussion on tribal rights, SIR; Government says Opposition raised over 50 issues during an all-party meeting but it would be impossible to accommodate all of them as the session was short and the government had also listed legislative business",
-      "published_at": "Mon, 21 Dec 2026 11:04:06 +0530",
+      "published_at": "Mon, 21 Dec 2026 23:16:40 +0530",
       "image_url": "",
       "suggested_category": "",
       "priority_discovery": false,
@@ -881,22 +913,227 @@
         ],
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "461e4ab92af3caab19",
+      "title": "Two-day Islamic conference ‘Raah-e-Rahmat’ in Vijayawada on December 26-27",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/two-day-islamic-conference-raah-e-rahmat-in-vijayawada-on-december-26-27/article71842496.ece",
+      "summary": "",
+      "published_at": "Mon, 21 Dec 2026 23:10:53 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/ah5wz8/article71842723.ece/alternates/LANDSCAPE_1200/DSC08961.JPG",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "f85a976c3611b1edee",
+      "title": "BJP blames Omar Abdullah’s tweet for Qazi Touqueer’s loss in reality TV show",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/bjp-blames-omar-abdullahs-tweet-for-qazi-touqueers-loss-in-reality-tv-show/article71842484.ece",
+      "summary": "J&K CM Abdullah, in a post on X, said, ‘Of course, many of us are bitterly disappointed that Mr. Touqeer didn’t win the Bigg Boss 2026 but the disappointment is outweighed, many times over, by the pride we felt watching him progress all the way to the final’",
+      "published_at": "Mon, 21 Dec 2026 23:10:10 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/l2hxu2/article71842586.ece/alternates/LANDSCAPE_1200/qZI.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "29fc7fc4629eda9ae4",
+      "title": "T.N. Ministerial team conducts crop damage assessment in Cuddalore, to submit report to CM",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-ministerial-team-conducts-crop-damage-assessment-in-cuddalore-to-submit-report-to-cm/article71840228.ece",
+      "summary": "Official sources said Cuddalore district had so far received only 292.92 mm of rainfall against the normal average of 698 mm due to the El Niño impact.",
+      "published_at": "Mon, 21 Dec 2026 23:01:47 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/ej23rm/article71841114.ece/alternates/LANDSCAPE_1200/2786_21_12_2026_11_36_32_1_CUDDALORE_PADDY_DAMAGED_1.JPG",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Economy & Employment": 1,
-          "Society, Rights & Justice": 4
+          "Sports": 4
         },
         "candidate_categories": [
-          "Economy & Employment",
+          "Sports"
+        ]
+      }
+    },
+    {
+      "raw_id": "af7211381c39c59e1d",
+      "title": "Four killed after tipper rams into autorickshaw in Krishna district",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/four-killed-as-speeding-tipper-hits-autorickshaw-in-krishna-district/article71842345.ece",
+      "summary": "Governor, Chief Minister, Home Minister express grief over the death of four persons in the road accident",
+      "published_at": "Mon, 21 Dec 2026 22:55:25 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/p8z5u4/article71842549.ece/alternates/LANDSCAPE_1200/10215_21_12_2026_21_29_0_1_IMG_20261221_WA0025.JPG",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "f984f2945aa7ce89c9",
+      "title": "Encroachers must not be provided with alternative accommodation unless they hand over public property voluntarily: Madras High Court",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/encroachers-must-not-be-provided-with-alternative-accommodation-unless-they-hand-over-public-property-voluntarily-madras-high-court/article71842141.ece",
+      "summary": "Chief Justice Sushrut Arvind Dharmadhikari and Justice G. Arul Murugan issue the direction while ordering removal of 2,550 encroachments at the TNUHDB tenements in VOC Nagar, Tondiarpet",
+      "published_at": "Mon, 21 Dec 2026 22:49:05 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/o9db92/article71842653.ece/alternates/LANDSCAPE_1200/Madras%20High%20Court%20Building_2.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Society, Rights & Justice": 1
+        },
+        "candidate_categories": [
           "Society, Rights & Justice"
         ]
       }
     },
     {
-      "raw_id": "46766b1af32376fe50",
-      "title": "Residents jump from Gurugram high-rise as fire engulfs ILD Greens Society, several feared trapped",
+      "raw_id": "546f7ceb513ef417d6",
+      "title": "How can Congress throw us out of MVA that Pawar helped build, asks NCP(SP)",
+      "url": "https://www.thehindu.com/news/national/maharashtra/not-out-of-maha-vikas-aghadi-but-wont-tolerate-insult-ncp-sp/article71841551.ece",
+      "summary": "Rift widens in Maharashtra Opposition alliance",
+      "published_at": "Mon, 21 Dec 2026 22:48:33 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/ayy39m/article71841577.ece/alternates/LANDSCAPE_1200/PTI12_12_2026_000240B.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "6bda5d8e1cddf73e51",
+      "title": "KPSC scam: SIT arrests three more",
+      "url": "https://www.thehindu.com/news/cities/bangalore/kpsc-scam-sit-arrests-three-more/article71842636.ece",
+      "summary": "",
+      "published_at": "Mon, 21 Dec 2026 22:47:58 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/6euxs7/article71842696.ece/alternates/LANDSCAPE_1200/iStock-1056779176.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "c66f3d796c48bf7993",
+      "title": "Woman dies after jumping from 16th-floor flat as fire engulfs Gurugram high-rise; husband, child critical",
       "url": "https://www.thehindu.com/news/national/haryana/gurugram-high-rise-building-ild-greens-society-fire-death-december-21-2026/article71840103.ece",
-      "summary": "Fire breaks out on 16th floor of Sector 37 residential tower; woman who jumped to escape shifted to hospital as firefighters launch rescue operation",
-      "published_at": "Mon, 21 Dec 2026 10:51:49 +0530",
+      "summary": "Farhana, 42, jumped from balcony to escape blaze at ILD Greens Society; fire spreads to other floors, entire tower evacuated amid allegations of faulty firefighting systems.",
+      "published_at": "Mon, 21 Dec 2026 22:45:43 +0530",
       "image_url": "https://th-i.thgim.com/public/incoming/p9et19/article71840124.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-21%20at%2010.27.40.jpeg",
       "suggested_category": "",
       "priority_discovery": false,
@@ -916,21 +1153,17 @@
         ],
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Environment, Health & Science": 1
-        },
-        "candidate_categories": [
-          "Environment, Health & Science"
-        ]
+        "category_candidate_scores": {},
+        "candidate_categories": []
       }
     },
     {
-      "raw_id": "88932398ba84c38219",
-      "title": "Two fishermen from Nagapattinam go missing mid-sea",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/two-fishermen-from-nagapattinam-go-missing-mid-sea/article71839995.ece",
-      "summary": "They were thrown into the turbulent waters due to rough sea conditions on Sunday night while returning to shore after fishing onboard their fibre boat",
-      "published_at": "Mon, 21 Dec 2026 10:24:22 +0530",
-      "image_url": "",
+      "raw_id": "d7ac22b3b668457ded",
+      "title": "Nine Visakhapatnam Cooperative Bank directors resign in line with 10-year tenure cap",
+      "url": "https://www.thehindu.com/news/cities/Visakhapatnam/nine-visakhapatnam-cooperative-bank-directors-resign-in-line-with-10-year-tenure-cap/article71840448.ece",
+      "summary": "Chairman J.V. Satyanarayana Murthy says the 10-year limit risks weakening urban cooperative banks",
+      "published_at": "Mon, 21 Dec 2026 22:44:56 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/f92z0r/article71842685.ece/alternates/LANDSCAPE_1200/VSP22_BANK%20PC%201.JPG",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -954,12 +1187,12 @@
       }
     },
     {
-      "raw_id": "c5e818bdd411800f75",
-      "title": "Coach of Mangaluru Junction-CSMT Express derails on Konkan Railway route; no casualty",
-      "url": "https://www.thehindu.com/news/cities/Mangalore/coach-of-mangaluru-junction-csmt-express-derails-on-konkan-railway-route-no-casualties/article71837733.ece",
-      "summary": "Porters helped around 300 passengers board the Madgaon Junction-Lokmanya Tilak Terminus Express (11100) by placing passengers in seats without occupants and transferring luggage",
-      "published_at": "Mon, 21 Dec 2026 10:07:21 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/anhw26/article71840079.ece/alternates/LANDSCAPE_1200/20261220207L.jpg",
+      "raw_id": "0fb97614eae37b2814",
+      "title": "Police open fire on two offenders after attack with machetes",
+      "url": "https://www.thehindu.com/news/cities/bangalore/police-open-fire-on-two-offenders-after-attack-with-machetes/article71842591.ece",
+      "summary": "",
+      "published_at": "Mon, 21 Dec 2026 22:43:05 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/67ao1m/article71842684.ece/alternates/LANDSCAPE_1200/iStock-871380072.jpg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -980,231 +1213,6 @@
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {},
         "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "0adcccd4f198516a4f",
-      "title": "Training programme on scientific groundwater management in Kalaburagi",
-      "url": "https://www.thehindu.com/news/national/karnataka/training-programme-on-scientific-groundwater-management-in-kalaburagi/article71837941.ece",
-      "summary": "The participants stressed on the need for greater institutional awareness, effective co-ordination among government departments, and collaboration between scientists, academicians and other stakeholders to ensure sustainable groundwater management",
-      "published_at": "Mon, 21 Dec 2026 09:45:15 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/vwoeme/article71840053.ece/alternates/LANDSCAPE_1200/10258_27_10_2023_18_0_31_1_KLB_GROUND_WATER_LEVEL_1.JPG",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Environment, Health & Science": 1
-        },
-        "candidate_categories": [
-          "Environment, Health & Science"
-        ]
-      }
-    },
-    {
-      "raw_id": "22760f4dbc113f97b5",
-      "title": "Yogi Adityanath invokes Charan Singh, Vajpayee on farmer welfare, highlights Govt schemes",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/yogi-adityanath-invokes-charan-singh-vajpayee-on-farmer-welfare-highlights-govt-schemes/article71840038.ece",
-      "summary": "Referring to their birth anniversaries later this week, he said December 23 is observed as National Farmers' Day in honour of Charan Singh, while December 25 is celebrated as Good Governance Day to mark Vajpayee's birth anniversary",
-      "published_at": "Mon, 21 Dec 2026 09:39:38 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/62cy8b/article71840047.ece/alternates/LANDSCAPE_1200/20261215617L.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Society, Rights & Justice": 4
-        },
-        "candidate_categories": [
-          "Society, Rights & Justice"
-        ]
-      }
-    },
-    {
-      "raw_id": "bd9bb6d43363485398",
-      "title": "Trial and error",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/trial-and-error/article71837794.ece",
-      "summary": "Documentary filmmaker Vishal Singh died in judicial custody after 17 months as an undertrial in an alleged Maoist conspiracy case. Despite repeated appeals from human rights organisations for urgent medical intervention his health deteriorated. His death has renewed scrutiny of custodial accountability, prolonged pre-trial detention under the UAPA and the State’s obligation to protect prisoners’ lives and dignity, reports Mayank Kumar",
-      "published_at": "Mon, 21 Dec 2026 09:22:59 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/g5anck/article71837811.ece/alternates/LANDSCAPE_1200/02_Vishal_Singh.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Society, Rights & Justice": 2,
-          "Environment, Health & Science": 2
-        },
-        "candidate_categories": [
-          "Environment, Health & Science",
-          "Society, Rights & Justice"
-        ]
-      }
-    },
-    {
-      "raw_id": "8c6cd254b5b4dea805",
-      "title": "Six Air India Express flights cancelled at Srinagar airport due to weather",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/six-air-india-express-flights-cancelled-at-srinagar-airport-due-to-weather/article71840025.ece",
-      "summary": "The airport authorities advised the passengers to check their flight status and contact Air India Express for rebooking or further assistance before commencing their journey to the airport",
-      "published_at": "Mon, 21 Dec 2026 09:22:46 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/sj1n0t/article71840029.ece/alternates/LANDSCAPE_1200/PTI12_17_2026_000223B.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "4ab17c893642847da5",
-      "title": "West Bengal coal mine blast: One more body recovered, death toll remains 42",
-      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-chinakuri-mine-tragedy/article71840003.ece",
-      "summary": "The total number of bodies recovered is 36, while search and recovery operations continue with the active support of the Army and NDRF",
-      "published_at": "Mon, 21 Dec 2026 09:13:01 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/p2pan0/article71840006.ece/alternates/LANDSCAPE_1200/Nearby_Shape-wiGFUGV9V8F.3.jpg.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "52a8363dc97ffb204f",
-      "title": "Months after SIR, students in Bengaluru who handled data entry work await remuneration",
-      "url": "https://www.thehindu.com/news/cities/bangalore/months-after-sir-students-in-bengaluru-who-handled-data-entry-work-await-remuneration/article71837795.ece",
-      "summary": "They were engaged to process applications and documents during the claims and objections stage of the SIR; it was done to ensure that the work was completed without delay; as part of the work, they had to upload documents, cross-check voter ID and Aadhaar details, verify information and forward the entries to AEROs for further processing",
-      "published_at": "Mon, 21 Dec 2026 08:04:10 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/2ylpr6/article71838238.ece/alternates/LANDSCAPE_1200/SIR_-Over-99_-oGSEGM5EJM.3.jpg.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Society, Rights & Justice": 4
-        },
-        "candidate_categories": [
-          "Society, Rights & Justice"
-        ]
-      }
-    },
-    {
-      "raw_id": "e7758f47015bd66c8c",
-      "title": "MEA summons Pakistan diplomat over infiltration incident along frontier in Punjab sector",
-      "url": "https://www.thehindu.com/news/national/ministry-of-external-affairs-india-summons-pakistan-diplomat-cross-border-infiltration-ferozepur-border-security/article71837751.ece",
-      "summary": "The MEA further warned Pakistani diplomat that definitive measures will be taken to prevent the recurrence of such incidents",
-      "published_at": "Mon, 21 Dec 2026 07:37:01 +0530",
-      "image_url": "https://th-i.thgim.com/public/news/national/6qs13e/article70702517.ece/alternates/LANDSCAPE_1200/iStock-1394947049.jpg",
-      "suggested_category": "International & Geopolitics",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-international",
-        "name": "The Hindu - International",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "International & Geopolitics": 8
-        },
-        "candidate_categories": [
-          "International & Geopolitics"
-        ]
       }
     }
   ]

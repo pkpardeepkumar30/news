@@ -1,16 +1,45 @@
 {
   "task": "Review every supplied part, discover the most consequential events from the supplied evidence, cluster related reports, assign the best-fit broad news category dynamically and produce up to 150 processed stories using schema/processed-news.schema.json. The final portfolio must contain at least five well-supported stories in every category. Treat social attention as a discovery signal rather than verification. More than half of the final stories must originate with independent, local or social discovery, using the first source in each story as the discovery source; established outlets may account for no more than half.",
-  "prepared_at": "2026-12-29T03:04:49.250377+00:00",
-  "input_count": 431,
+  "prepared_at": "2026-12-29T12:44:23.953852+00:00",
+  "input_count": 443,
   "supplied_count": 200,
   "source_mix": {
-    "independent_social": 117,
-    "established_or_other": 83,
+    "independent_social": 130,
+    "established_or_other": 70,
     "independent_social_majority_required": true
   },
   "part": 5,
   "part_count": 5,
   "items": [
+    {
+      "raw_id": "56ca398c962875998d",
+      "title": "Mahoba News: अंगूठा लगवाया फिर भी राशन नहीं दिया? खरका गांव में कोटेदार पर ग्रामीणों के आरोप",
+      "url": "https://khabarlahariya.org/mahoba-news-thumbprint-taken-yet-no-ration-provided-villagers-level-allegations-against-the-ration-dealer-in-kharka-village/",
+      "summary": "उत्तर प्रदेश के महोबा जिले के कबरई ब्लॉक के खरका गांव में सरकारी राशन वितरण को लेकर ग्रामीणों ने कोटेदार निशा पर गंभीर आरोप लगाए हैं। ग्रामीणों का कहना है…",
+      "published_at": "Wed, 23 Dec 2026 05:30:18 +0000",
+      "image_url": "",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "khabar-lahariya",
+        "name": "Khabar Lahariya",
+        "type": "local",
+        "selection_group": "independent_social",
+        "ownership": "Independent rural and regional newsroom"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "local"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
     {
       "raw_id": "d290175dd9e2a30068",
       "title": "Chhattisgarh: भिलाई में आखिरी दांव! विष्णुदेव साय और भूपेश बघेल ने किया धुआंधार प्रचार",
@@ -389,53 +418,6 @@
       }
     },
     {
-      "raw_id": "5cb2e0f37e0d76e89f",
-      "title": "Scholarships: December 26, 2026",
-      "url": "https://www.thehindu.com/education/scholarships-december-26-2026/article71834367.ece",
-      "summary": "Information on financial aid for students",
-      "published_at": "Sat, 26 Dec 2026 11:18:56 +0530",
-      "image_url": "https://th-i.thgim.com/public/education/6anx10/article71834366.ece/alternates/LANDSCAPE_1200/30EPBS_Scholarships.jpg",
-      "suggested_category": "Society, Rights & Justice",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-education",
-        "name": "The Hindu - Education",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 2,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Society, Rights & Justice": 9
-        },
-        "candidate_categories": [
-          "Society, Rights & Justice"
-        ]
-      },
-      "related_reports": [
-        {
-          "title": "Scholarships: December 19, 2026",
-          "url": "https://www.thehindu.com/education/scholarships-december-19-2026/article71806929.ece",
-          "source": {
-            "id": "the-hindu-education",
-            "name": "The Hindu - Education",
-            "type": "mainstream",
-            "selection_group": "established",
-            "ownership": "The Hindu Group"
-          },
-          "social_attention": null
-        }
-      ]
-    },
-    {
       "raw_id": "b5823f387fdb060f59",
       "title": "Varanasi News: दिवाली से लापता था छोटू, सर्वेंट क्वार्टर में मिला सड़ा-गला शव",
       "url": "https://khabarlahariya.org/varanasi-news-chhotu-had-been-missing-since-diwali-his-decomposed-body-was-found-in-the-servant-quarters/",
@@ -755,93 +737,6 @@
       }
     },
     {
-      "raw_id": "0d5c731046a607e9be",
-      "title": "Chhattisgarh Ground Report: मशीनों से धान कटाई, गांव के मजदूरों का छिना काम, खेती में मशीनीकरण का असर",
-      "url": "https://khabarlahariya.org/chhattisgarh-ground-report-paddy-harvesting-by-machine-deprives-village-laborers-of-work-the-impact-of-mechanization-in-agriculture/",
-      "summary": "धान कटाई का सीजन चल रहा है, लेकिन गांव के खेतिहर मजदूरों को काम नहीं मिल पा रहा है। मजदूरों का कहना है कि गांवों में खेती के काम में…",
-      "published_at": "Tue, 15 Dec 2026 05:30:44 +0000",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "khabar-lahariya",
-        "name": "Khabar Lahariya",
-        "type": "local",
-        "selection_group": "independent_social",
-        "ownership": "Independent rural and regional newsroom"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "local"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "9164a84b51a869ff0d",
-      "title": "Chitrakoot News: फोन आने पर घर से निकला गंगाराम, सुबह बगीचे में मिली खून से लथपथ लाश",
-      "url": "https://khabarlahariya.org/chitrakoot-news-gangaram-left-home-after-receiving-a-phone-call-his-blood-soaked-body-was-found-in-the-garden-the-next-morning/",
-      "summary": "उत्तर प्रदेश के चित्रकूट जिले के मऊ ब्लॉक के अहरी गांव के मजरा बालापुर में 13 दिसंबर की सुबह एक युवक का शव मिलने से इलाके में सनसनी फैल गई।…",
-      "published_at": "Mon, 14 Dec 2026 12:49:18 +0000",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "khabar-lahariya",
-        "name": "Khabar Lahariya",
-        "type": "local",
-        "selection_group": "independent_social",
-        "ownership": "Independent rural and regional newsroom"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "local"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "20061c4aff3f69f215",
-      "title": "Meghalaya Trip: मेघालय की पहाड़ियों में सात दिन, प्रकृति, दोस्ती और खुद को पहचानने का सफर",
-      "url": "https://khabarlahariya.org/meghalaya-trip-seven-days-in-the-hills-of-meghalaya-a-journey-of-nature-friendship-and-self-discovery/",
-      "summary": "खबर लहरिया की रिपोर्टर सुमन ने महिलाओं के साथ मेघालय की एक शानदार और रोमांच से भरी यात्रा की। इस सात दिवसीय सफर में उन्होंने पहाड़ों की ट्रैकिंग की, गुफाओं…",
-      "published_at": "Mon, 14 Dec 2026 11:24:23 +0000",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "khabar-lahariya",
-        "name": "Khabar Lahariya",
-        "type": "local",
-        "selection_group": "independent_social",
-        "ownership": "Independent rural and regional newsroom"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "local"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
       "raw_id": "7525a77ac5aea1bdd8",
       "title": "Is India Undoing its Foreign Policy? Asks N Ram",
       "url": "https://www.newsclick.in/india-undoing-its-foreign-policy-asks-n-ram",
@@ -900,12 +795,12 @@
       }
     },
     {
-      "raw_id": "d20a7d189200a24a4a",
-      "title": "Year of layoffs, stagnant pay for Keralam’s salaried class",
-      "url": "https://www.thehindu.com/news/national/kerala/year-of-layoffs-stagnant-pay-for-keralams-salaried-class/article71865905.ece",
-      "summary": "Retaining job was the biggest challenge in the IT sector; 2027 is unlikely to be any different, say techies",
-      "published_at": "Tue, 29 Dec 2026 07:46:24 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/barzwf/article71867267.ece/alternates/LANDSCAPE_1200/2026-11-24T103913Z_1156649596_RC25UOAPFEVH_RTRMADP_3_INDIA-MARKETS-RUPEE.JPG",
+      "raw_id": "e85420f53dc3856141",
+      "title": "Rare violet coral fungus recorded in Assam",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/rare-violet-coral-fungus-recorded-in-assam/article71868501.ece",
+      "summary": "The violet coral fungus, Clavulinopsis zollingeri, was found in Karbi Anglong during a survey conducted under a community-based natural resource management programme",
+      "published_at": "Tue, 29 Dec 2026 18:07:20 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/1n5xx5/article71868761.ece/alternates/LANDSCAPE_1200/3.jpeg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -929,41 +824,12 @@
       }
     },
     {
-      "raw_id": "0f7dcbfb7de47acc14",
-      "title": "Andhra Pradesh CM bats for expansion of APSRTC cargo services to villages",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-bats-for-expansion-of-apsrtc-cargo-services-to-villages/article71865045.ece",
-      "summary": "Naidu instructs officials to prepare an action plan to handle increasing rush during holiday seasons and festivals",
-      "published_at": "Tue, 29 Dec 2026 04:47:11 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/grhqs8/article71865711.ece/alternates/LANDSCAPE_1200/Naidu-asks-offiGBIH03R02.3.jpg.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "d25d9c9aa9b5054688",
-      "title": "Kerala BJP faces intense backlash over FB post ‘celebrating' Jayakumar’s passing",
-      "url": "https://www.thehindu.com/news/national/kerala/kerala-bjp-faces-intense-backlash-over-fb-post-celebratingjayakumars-passing/article71864878.ece",
-      "summary": "BJP leader posts a video of him bursting crackers after news broke of Jayakumar’s hospitalisation. Political condemnation of the post prompts Keralam Chief Minister to order a police investigation and the BJP to suspend him from the party’s primary membership. Leaders across the political aisle, including BJP’s Kummanam Rajasekharan, condemn the post",
-      "published_at": "Tue, 29 Dec 2026 04:29:00 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/867bs5/article71865667.ece/alternates/LANDSCAPE_1200/80693_28_12_2026_18_17_44_1_KJAYAKUMAR3.JPG",
+      "raw_id": "7b7a9b320e166f2f11",
+      "title": "Telangana’s new road safety bureau likely to be operational in two months",
+      "url": "https://www.thehindu.com/news/national/telangana/telanganas-new-road-safety-bureau-likely-to-be-operational-in-two-months/article71868235.ece",
+      "summary": "Telangana-TMARS to address traffic management, highway patrolling, road accident prevention, investigation and rail safety through a common framework. It will cover more than 32,000 km of roads across Telangana, which has over 1.8 crore registered vehicles.",
+      "published_at": "Tue, 29 Dec 2026 18:06:13 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/z8j8q3/article71868798.ece/alternates/LANDSCAPE_1200/_DSC3533.JPG",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -991,12 +857,12 @@
       }
     },
     {
-      "raw_id": "a9b69bcfc89a5ceaf0",
-      "title": "Maharashtra government approves hiring of head chef for Vidhan Sabha, CJP slams move",
-      "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-government-approves-hiring-of-head-chef-for-vidhan-sabha-cjp-slamsmove/article71865658.ece",
-      "summary": "Cockroach Janta Party (CJP), which recently initiated outreach programme for the farmers affected due to drought, slammed State government for hiring a chef for MLAs, “while the farmers are dying”",
-      "published_at": "Tue, 29 Dec 2026 03:32:55 +0530",
-      "image_url": "",
+      "raw_id": "9b90cad9276cf76936",
+      "title": "Telangana Police plan AI integration into investigations to cut probe time",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-police-plans-ai-integration-into-investigations-to-cut-probe-time/article71868247.ece",
+      "summary": "Telangana DGP C.V. Anand says technology adoption will be central to policing over the next decade, with focus on faster investigations and charge sheets",
+      "published_at": "Tue, 29 Dec 2026 18:05:09 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/cgvnr6/article71868793.ece/alternates/LANDSCAPE_1200/_DSC3574.JPG",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -1016,25 +882,273 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "States & Local": 1
+          "Governance & Administration": 4
         },
         "candidate_categories": [
-          "States & Local"
+          "Governance & Administration"
         ]
       }
     },
     {
-      "raw_id": "333d72c620591a2853",
-      "title": "Lok Sabha debate on tribal issues turns into war of words between Treasury, Opposition benches",
-      "url": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece",
-      "summary": "Parliamentary Affairs Minister Kiren Rijiju accuses Congress of neglecting tribals during its 60 years in power; Opposition amplifies concerns of Chhattisgarh protesters, such as displacement, land rights",
-      "published_at": "Tue, 29 Dec 2026 03:16:39 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/jhiwxj/article71864949.ece/alternates/LANDSCAPE_1200/PTI12_28_2026_000505B.jpg",
+      "raw_id": "899bf4f2e7f8a87620",
+      "title": "Former Karnataka minister R.L. Jalappa’s daughter-in-law arrested in ₹45 lakh medical seat fraud case",
+      "url": "https://www.thehindu.com/news/national/karnataka/former-karnataka-minister-rl-jalappas-daughter-in-law-arrested-in-45-lakh-medical-seat-fraud-case/article71868125.ece",
+      "summary": "In July 2026, Nagaveni, the second accused, was convicted and sentenced to five years in prison in the case by the Special Court for Elected Representatives. However, she went absconding after the verdict.",
+      "published_at": "Tue, 29 Dec 2026 18:03:28 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/vfid1r/article71868755.ece/alternates/LANDSCAPE_1200/iStock-1056779176.jpg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
         "id": "the-hindu-national",
         "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Governance & Administration": 4,
+          "Environment, Health & Science": 4
+        },
+        "candidate_categories": [
+          "Environment, Health & Science",
+          "Governance & Administration"
+        ]
+      }
+    },
+    {
+      "raw_id": "432505d506d36b98e7",
+      "title": "Winter Session of Parliament Day 6 LIVE updates: Calling tribals Dimagi Naxal is an insult, says Kharge",
+      "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
+      "summary": "The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai",
+      "published_at": "Tue, 29 Dec 2026 17:58:16 +0530",
+      "image_url": "",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "49c0f6d393b5336149",
+      "title": "Top 10 Tamil films of 2026: ‘Dorothy,’ ‘Baththa,’ ‘Irandu Vaanam’ and more",
+      "url": "https://www.thehindu.com/entertainment/movies/top-10-best-tamil-films-2026-dorothy-baththa-irandu-vaanam-makkal-kaavalan/article71864573.ece",
+      "summary": "Picking ten films after that golden run from Tamil cinema isn’t easy, but we are putting our bets on these ten films to be the finest Tamil films of 2026",
+      "published_at": "Tue, 29 Dec 2026 17:55:05 +0530",
+      "image_url": "https://th-i.thgim.com/public/entertainment/movies/vwxbgx/article71865366.ece/alternates/LANDSCAPE_1200/Tamil%20cinema%20top%2010%20films%202026.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "f9a0cd4fa4e1a14386",
+      "title": "Tobacco farmers split over role of FDI curbs in price fall in Andhra Pradesh",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/tobacco-farmers-split-over-role-of-fdi-curbs-in-price-fall-in-andhra-pradesh/article71868397.ece",
+      "summary": "Some blame limited competition, but a farmers’ federation says oversupply brought prices down",
+      "published_at": "Tue, 29 Dec 2026 17:51:17 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/p4jyf6/article71781233.ece/alternates/LANDSCAPE_1200/vjkvg-tobacco%206.JPG",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "a8923a6f4f3b2b5f55",
+      "title": "Aspirants protest in Prayagraj over TGT-PGT paper, accuses police of lathi charge",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/aspirants-protest-in-prayagraj-over-tgt-pgt-paper-accuses-police-of-lathi-charge/article71868679.ece",
+      "summary": "‘We are demanding re-examination; when we moved from the protest site to the Education Commission office, police used force to target students and detained several of us,’ said a candidate",
+      "published_at": "Tue, 29 Dec 2026 17:43:09 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/i3s8zd/article71868716.ece/alternates/LANDSCAPE_1200/PTI12_29_2026_000329A.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Protests": 4,
+          "Society, Rights & Justice": 2
+        },
+        "candidate_categories": [
+          "Protests",
+          "Society, Rights & Justice"
+        ]
+      }
+    },
+    {
+      "raw_id": "c03655aca8d9d5f4b4",
+      "title": "‘Close Enough’: A father’s portrayal through a daughter’s lens",
+      "url": "https://www.thehindu.com/entertainment/movies/close-enough-documentary-a-fathers-portrayal-daughters-lens-blindness-archana-vasudev/article71867827.ece",
+      "summary": "Archana Vasudev’s documentary Close Enough: The Way I See It profiles her father, PV Vasudev, a visually-challenged retired medical representative. The film unfolds the pair’s candid dynamics and Vasudev’s resilience as he navigates daily life",
+      "published_at": "Tue, 29 Dec 2026 17:39:53 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/kdmo84/article71868240.ece/alternates/LANDSCAPE_1200/DSC_3027.JPG",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Environment, Health & Science": 1
+        },
+        "candidate_categories": [
+          "Environment, Health & Science"
+        ]
+      }
+    },
+    {
+      "raw_id": "c6bcda4910bafb601b",
+      "title": "Nandyal MP Byreddy Shabari raises plight of Banganapalli mango farmers in Lok Sabha",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/nandyal-mp-byreddy-shabari-raises-plight-of-banganapalli-mango-farmers-in-lok-sabha/article71868584.ece",
+      "summary": "Union Minister Shivraj Singh Chouhan says he will take up the proposal with APEDA and other departments",
+      "published_at": "Tue, 29 Dec 2026 17:38:43 +0530",
+      "image_url": "https://th-i.thgim.com/public/news/national/andhra-pradesh/pl63qa/article71868682.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-29%20at%205.33.10%20PM.jpeg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "59d756c624821ee1ed",
+      "title": "Former CM Biren Singh appointed BJP’s Manipur poll panel chief",
+      "url": "https://www.thehindu.com/news/national/manipur/former-cm-biren-singh-appointed-bjps-manipur-poll-panel-chief/article71868379.ece",
+      "summary": "The party replaces Rajya Sabha member Adhikarimayum Sharda Devi with MLA Sapam Ranjan Singh as the State BJP president",
+      "published_at": "Tue, 29 Dec 2026 17:14:25 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/e71bny/article71868428.ece/alternates/LANDSCAPE_1200/PTI08_18_2026_000028B.jpg",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {},
+        "candidate_categories": []
+      }
+    },
+    {
+      "raw_id": "ca83bfeb032ed6bc2e",
+      "title": "U.S. attack on Cuba LIVE updates: Kremlin says Trump did not inform Putin of plans to attack Cuba",
+      "url": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece",
+      "summary": "Trump faces mounting questions over Cuba strikes as protests erupt across Europe",
+      "published_at": "Tue, 29 Dec 2026 16:40:37 +0530",
+      "image_url": "",
+      "suggested_category": "International & Geopolitics",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-international",
+        "name": "The Hindu - International",
         "type": "mainstream",
         "selection_group": "established",
         "ownership": "The Hindu Group"
@@ -1050,152 +1164,26 @@
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
           "Protests": 1,
-          "Society, Rights & Justice": 1
+          "International & Geopolitics": 8
         },
         "candidate_categories": [
-          "Protests",
-          "Society, Rights & Justice"
+          "International & Geopolitics",
+          "Protests"
         ]
       }
     },
     {
-      "raw_id": "6bd599868e1e7a4f7f",
-      "title": "Four soldiers feared dead in Kashmir avalanches",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/soldiers-feared-dead-in-kashmir-avalanches/article71866177.ece",
-      "summary": "Lieutenant Governor reviews situation and orders all possible assistance in Kupwara",
-      "published_at": "Tue, 29 Dec 2026 03:13:15 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/ylp3ub/article71866389.ece/alternates/LANDSCAPE_1200/TH27-Peerzada-KGBCH05R23.3.jpg.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "6d1544ce621963ac8f",
-      "title": "Rahul Gandhi insulted tribals by calling them ‘vanvasi’, says Minister Jual Oram",
-      "url": "https://www.thehindu.com/news/national/rahul-gandhi-insulted-tribals-by-calling-them-vanvasi-says-minister-jual-oram/article71866560.ece",
-      "summary": "Taking a swipe at the leader of the opposition, Mr. Oram challenged him to disclose his ‘gotra‘ and caste, arguing that tribal communities had distinct customs and traditions, including the prohibition on marriage within the same ‘gotra’",
-      "published_at": "Tue, 29 Dec 2026 03:05:20 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/8dyxht/article71866536.ece/alternates/LANDSCAPE_1200/Screenshot%202491.png",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Society, Rights & Justice": 1
-        },
-        "candidate_categories": [
-          "Society, Rights & Justice"
-        ]
-      }
-    },
-    {
-      "raw_id": "c48bddffc5ec0cfc4b",
-      "title": "Calcutta High Court directs DIG CID to probe into Rubel Sheikh’s encounter",
-      "url": "https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-directs-dig-cid-to-probe-into-rubel-sheikhs-encounter/article71865734.ece",
-      "summary": "The court has highlighted that there is no document on record to substantiate the allegations over the manner of Rubel’s arrest and then being killed in a police firing. In such circumstances, a report is imperative, said the division bench of the court",
-      "published_at": "Tue, 29 Dec 2026 02:48:22 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/3zx4l1/article71866564.ece/alternates/LANDSCAPE_1200/PTI12_25_2026_000130B.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {},
-        "candidate_categories": []
-      }
-    },
-    {
-      "raw_id": "c6b6f68198ba3086dc",
-      "title": "Illegal coal mining in Meghalaya will continue unless accountability fixed: High Court panel",
-      "url": "https://www.thehindu.com/news/national/meghalaya/illegal-coal-mining-in-meghalaya-will-continue-unless-accountability-fixed-high-court-panel/article71865850.ece",
-      "summary": "The Justice B.P. Katakey Commission rejects the State government’s claim that such activities have stopped",
-      "published_at": "Tue, 29 Dec 2026 02:08:09 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/mrradm/article71866553.ece/alternates/LANDSCAPE_1200/20261228742L.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "States & Local": 1,
-          "Society, Rights & Justice": 1
-        },
-        "candidate_categories": [
-          "Society, Rights & Justice",
-          "States & Local"
-        ]
-      }
-    },
-    {
-      "raw_id": "d91ff8b105d013e12f",
-      "title": "Forest dept. steps up vigil after leopard sighting report at Panunda in Kannur",
-      "url": "https://www.thehindu.com/news/national/kerala/forest-dept-steps-up-vigil-after-leopard-sighting-report-at-panunda-in-kannur/article71865920.ece",
-      "summary": "The first report came from Panunda, where a resident claimed to have seen a leopard near his house around midnight on Sunday",
-      "published_at": "Tue, 29 Dec 2026 01:46:24 +0530",
+      "raw_id": "67ea4094c73eb8418f",
+      "title": "Bengaluru track: Surge Phoenix, Surge Quantum, Born To Rise, Kiss Of Grey and Emphatic shine",
+      "url": "https://www.thehindu.com/sport/races/bengaluru-track-surge-phoenix-surge-quantum-born-to-rise-kiss-of-grey-and-emphatic-shine/article71868673.ece",
+      "summary": "",
+      "published_at": "Tue, 29 Dec 2026 17:31:28 +0530",
       "image_url": "",
-      "suggested_category": "",
+      "suggested_category": "Sports",
       "priority_discovery": false,
       "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
+        "id": "the-hindu-sport",
+        "name": "The Hindu - Sport",
         "type": "mainstream",
         "selection_group": "established",
         "ownership": "The Hindu Group"
@@ -1210,10 +1198,10 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Environment, Health & Science": 4
+          "Sports": 8
         },
         "candidate_categories": [
-          "Environment, Health & Science"
+          "Sports"
         ]
       }
     }

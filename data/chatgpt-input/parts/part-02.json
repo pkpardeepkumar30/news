@@ -1,48 +1,81 @@
 {
   "task": "Review every supplied part, discover the most consequential events from the supplied evidence, cluster related reports, assign the best-fit broad news category dynamically and produce up to 150 processed stories using schema/processed-news.schema.json. The final portfolio must contain at least five well-supported stories in every category. Treat social attention as a discovery signal rather than verification. More than half of the final stories must originate with independent, local or social discovery, using the first source in each story as the discovery source; established outlets may account for no more than half.",
-  "prepared_at": "2027-01-02T06:37:23.609814+00:00",
-  "input_count": 411,
+  "prepared_at": "2027-01-02T15:28:31.364117+00:00",
+  "input_count": 434,
   "supplied_count": 200,
   "source_mix": {
-    "independent_social": 113,
-    "established_or_other": 87,
+    "independent_social": 119,
+    "established_or_other": 81,
     "independent_social_majority_required": true
   },
   "part": 2,
   "part_count": 5,
   "items": [
     {
-      "raw_id": "5c342ff326fff834b2",
-      "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
-      "url": "https://www.thehindu.com/news/international/trump-urges-federal-probes-using-cold-war-era-law-that-outlawed-communist-party/article71878018.ece",
-      "summary": "Mr. Trump urges “investigation ‌and ⁠enforcement of the Communist Control Act ⁠against persons and organizations involved with the Communist Cuban Regime”",
-      "published_at": "Fri, 01 Jan 2027 04:50:27 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/exmf4b/article71878019.ece/alternates/LANDSCAPE_1200/2026-12-31T230209Z_855652223_RC20IPAOUADS_RTRMADP_3_USA-TRUMP-CUBA-PROBE.JPG",
-      "suggested_category": "International & Geopolitics",
+      "raw_id": "dd3751410fdcbddcf8",
+      "title": "India tightens animal import rules under CITES, but questions over past acquisitions remain",
+      "url": "https://india.mongabay.com/2026/12/india-tightens-animal-import-rules-under-cites-but-questions-over-past-acquisitions-remain/",
+      "summary": "More than a year after clearing Vantara of any wrongdoing, the Indian Supreme Court has ordered a fresh probe into the zoo’s acquisitions, as the “subsequent arrival, quarantine and custody” of animals needed to be verified. In September 2025, the Supreme Court ruled that Vantara had not violated any laws when it imported over 35,000 […]",
+      "published_at": "29 Dec 2026 09:14:53 +0000",
+      "image_url": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/28154853/SnowLeopard_zoo-768x512.jpg",
+      "suggested_category": "",
       "priority_discovery": false,
       "source": {
-        "id": "the-hindu-international",
-        "name": "The Hindu - International",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
+        "id": "mongabay-india",
+        "name": "Mongabay India",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Nonprofit environmental journalism publication"
       },
       "selection_signals": {
-        "dynamic_rank_score": 16,
+        "dynamic_rank_score": 20,
         "observed_report_count": 1,
         "distinct_source_count": 1,
         "distinct_source_types": [
-          "mainstream"
+          "independent"
         ],
         "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
+        "rationale": "includes local or independent reporting",
         "category_candidate_scores": {
-          "Governance & Administration": 6,
-          "International & Geopolitics": 8
+          "Governance & Administration": 1
+        },
+        "candidate_categories": [
+          "Governance & Administration"
+        ]
+      }
+    },
+    {
+      "raw_id": "8b2d58dc01ee17d6ce",
+      "title": "University of Hyderabad mulls shifting to online classes if water shortage worsens",
+      "url": "https://www.thenewsminute.com/telangana/university-of-hyderabad-mulls-shifting-to-online-classes-if-water-shortage-worsens",
+      "summary": "The University of Hyderabad (UoH) is considering shifting all classes online from March 1 in view of the worsening water shortage on its campus, according to an office order issued by the university registrar on Friday, January 1. The decision will depend on the availability of water on campus. In the meantime, the university has introduced interim academic arrangements for the January-June 2027 semester. Under the revised arrangements, Saturdays will also be working days to ensure that teaching requirements for the semester are completed on time. Academic units have been directed to complete all coursework requiring students’ physical presence, including practicals, laboratory work, and practice sessions, by February 27. The university has also asked its Director of the Centre for Distance and Virtual Learning to make arrangements for online classes from March 1. However, students graduating at the end of this semester will have to appear for their examinations in person. The university will arrange accommodation for students who are required to return to campus to write their examinations. Internships, except those involving final-semester students, will be deferred to the next s",
+      "published_at": "Sat, 02 Jan 2027 11:47:17 +0000",
+      "image_url": "",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-news-minute",
+        "name": "The News Minute",
+        "type": "local",
+        "selection_group": "independent_social",
+        "ownership": "Independent regional digital newsroom"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 20,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "local"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting",
+        "category_candidate_scores": {
+          "Governance & Administration": 1,
+          "Society, Rights & Justice": 5
         },
         "candidate_categories": [
           "Governance & Administration",
-          "International & Geopolitics"
+          "Society, Rights & Justice"
         ]
       }
     },
@@ -119,43 +152,6 @@
       }
     },
     {
-      "raw_id": "b3864aef32bcf26799",
-      "title": "Will the amended anti-doping law change India’s fight against doping? | Explained",
-      "url": "https://www.thehindu.com/news/national/will-the-amended-anti-doping-law-change-indias-fight-against-doping-explained/article71871202.ece",
-      "summary": "The legislation marks a shift in India’s anti-doping strategy, which has so far relied primarily on sporting sanctions against athletes found guilty of doping violations",
-      "published_at": "Wed, 30 Dec 2026 09:00:48 +0530",
-      "image_url": "https://th-i.thgim.com/public/news/national/e3iism/article71871209.ece/alternates/LANDSCAPE_1200/WADA.jpg",
-      "suggested_category": "Sports",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-sport",
-        "name": "The Hindu - Sport",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Governance & Administration": 5,
-          "Sports": 9,
-          "International & Geopolitics": 1
-        },
-        "candidate_categories": [
-          "Governance & Administration",
-          "International & Geopolitics",
-          "Sports"
-        ]
-      }
-    },
-    {
       "raw_id": "25dd559838c4658f58",
       "title": "CLAT 2027 controversy: law aspirants seek answers",
       "url": "https://www.thehindu.com/videos/webinars/clat-2027-controversy-law-aspirants-seek-answers/article71872619.ece",
@@ -205,49 +201,12 @@
       ]
     },
     {
-      "raw_id": "ca1f5733322df7aeb0",
-      "title": "Why is the GI amendment Bill in focus amid EU trade talks | Explained",
-      "url": "https://www.thehindu.com/business/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks/article71882646.ece",
-      "summary": "What does a Geographical Indication protect? What are the major changes proposed to the 1999 Act? Why does the Bill matter to the India–EU GI negotiations? How will India recognise and protect European GIs? How can Indian GIs get protection in European markets? What happened during the Rajya Sabha debate? What happens next?",
-      "published_at": "Sat, 02 Jan 2027 10:37:30 +0530",
-      "image_url": "https://th-i.thgim.com/public/news/national/6a2xtb/article71882656.ece/alternates/LANDSCAPE_1200/iStock-1327355513.jpg",
-      "suggested_category": "International & Geopolitics",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-international",
-        "name": "The Hindu - International",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Governance & Administration": 4,
-          "Economy & Employment": 5,
-          "International & Geopolitics": 8
-        },
-        "candidate_categories": [
-          "Economy & Employment",
-          "Governance & Administration",
-          "International & Geopolitics"
-        ]
-      }
-    },
-    {
-      "raw_id": "27bc1651c68f457156",
-      "title": "Zonal regulations relaxed across Bengaluru Metropolitan Region, heights of buildings raised",
-      "url": "https://www.thehindu.com/news/cities/bangalore/zonal-regulations-relaxed-across-bengaluru-metropolitan-region-heights-of-buildings-raised/article71880652.ece",
-      "summary": "The changes include relaxing building height restrictions, reducing setback requirements, allowing more construction in agricultural zones, and introducing Premium Floor Area Ratio and Transferable Development Rights in the Bengaluru Metropolitan Region.",
-      "published_at": "Sat, 02 Jan 2027 09:38:41 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/3zpqpl/article71880958.ece/alternates/LANDSCAPE_1200/IMG_0028.jpeg",
+      "raw_id": "a2650fb5b03a218a0c",
+      "title": "Public awareness needed on delimitation Bill, says senior academician in Dharwad",
+      "url": "https://www.thehindu.com/news/national/karnataka/public-awareness-needed-on-delimitation-bill-says-senior-academician-in-dharwad/article71883685.ece",
+      "summary": "",
+      "published_at": "Sat, 02 Jan 2027 20:40:26 +0530",
+      "image_url": "",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -267,12 +226,111 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
+          "Governance & Administration": 4
+        },
+        "candidate_categories": [
+          "Governance & Administration"
+        ]
+      }
+    },
+    {
+      "raw_id": "cd65a67dab5ec0d89f",
+      "title": "Parents of Kerala Administrative Service rank-holders slam delay in appointment of second batch",
+      "url": "https://www.thehindu.com/news/national/kerala/parents-of-kerala-administrative-service-rank-holders-slam-delay-in-appointment-of-second-batch/article71883754.ece",
+      "summary": "Continuing uncertainty is causing mental anguish to the young candidates who had cleared the gruelling Kerala Public Service Commission examination and recruitment process after months of preparation, say parents",
+      "published_at": "Sat, 02 Jan 2027 19:55:59 +0530",
+      "image_url": "",
+      "suggested_category": "",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-national",
+        "name": "The Hindu — National",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Governance & Administration": 4
+        },
+        "candidate_categories": [
+          "Governance & Administration"
+        ]
+      }
+    },
+    {
+      "raw_id": "0b2da1a2a1d0e734e6",
+      "title": "Andhra Deputy CM Pawan Kalyan asks Telangana to put Telugu interests above party on delimitation Bill",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-deputy-cm-pawan-kalyan-asks-telangana-to-put-telugu-interests-above-party-on-delimitation-bill/article71786087.ece",
+      "summary": "The Deputy Chief Minister says the Andhra Pradesh Reorganisation Act provided for more Assembly seats in both States, but the provision remains on paper",
+      "published_at": "Mon, 07 Dec 2026 15:13:13 +0530",
+      "image_url": "https://th-i.thgim.com/public/news/national/andhra-pradesh/hvhsqj/article71786439.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-07%20at%202.45.20%20PM.jpeg",
+      "suggested_category": "States & Local",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-states",
+        "name": "The Hindu - States",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
           "Governance & Administration": 4,
-          "Society, Rights & Justice": 1
+          "States & Local": 8
         },
         "candidate_categories": [
           "Governance & Administration",
-          "Society, Rights & Justice"
+          "States & Local"
+        ]
+      }
+    },
+    {
+      "raw_id": "fa22bc7529e6dba702",
+      "title": "Yeh Kaisa Business Hai? 💀",
+      "url": "https://www.youtube.com/shorts/JmHxjxQI19U",
+      "summary": "",
+      "published_at": "2027-01-01T11:26:42+00:00",
+      "image_url": "",
+      "suggested_category": "",
+      "priority_discovery": true,
+      "source": {
+        "id": "sarthak-goswami-youtube",
+        "name": "Sarthak Goswami",
+        "type": "independent",
+        "selection_group": "independent_social",
+        "ownership": "Independent journalist and digital video publisher"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 28,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "independent"
+        ],
+        "social_attention_score": 0,
+        "rationale": "includes local or independent reporting; comes from a configured priority discovery profile",
+        "category_candidate_scores": {
+          "Economy & Employment": 4
+        },
+        "candidate_categories": [
+          "Economy & Employment"
         ]
       }
     },
@@ -291,39 +349,6 @@
         "type": "local",
         "selection_group": "independent_social",
         "ownership": "Independent regional digital publication"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "local"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "Economy & Employment": 4
-        },
-        "candidate_categories": [
-          "Economy & Employment"
-        ]
-      }
-    },
-    {
-      "raw_id": "0cea3f68ada4b3e290",
-      "title": "1 जनवरी से India-UK Trade Deal का दूसरा चरण लागू, ब्रिटिश कारें होंगी सस्ती, स्कॉच व्हिस्की से लेकर परफ्यूम तक घटेंगे दाम, देखें पूरी लिस्ट",
-      "url": "https://theruralpress.in/national/india-uk-trade-deal-2027-british-cars-import-duty-cut/",
-      "summary": "नई दिल्ली। नए साल 2027 की शुरुआत भारत और ब्रिटेन के व्यापारिक रिश्तों के लिए एक बड़े बदलाव के साथ होने जा रही है। 1 जनवरी 2027 से भारत-ब्रिटेन व्यापक आर्थिक एवं व्यापार समझौते के दूसरे चरण की टैरिफ रियायतें लागू होंगी। इसके तहत ब्रिटेन से भारत आने वाली 3,000 से अधिक उत्पाद श्रेणियों पर […]",
-      "published_at": "Fri, 01 Jan 2027 15:41:15 +0000",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-rural-press",
-        "name": "The Rural Press",
-        "type": "local",
-        "selection_group": "independent_social",
-        "ownership": "SSB Media House"
       },
       "selection_signals": {
         "dynamic_rank_score": 20,
@@ -409,12 +434,12 @@
       }
     },
     {
-      "raw_id": "cf8b4466595d5a3b89",
-      "title": "Rural employment guarantee raised from 125 to 175 days amid drought in Kodagu district of Karnataka",
-      "url": "https://www.thehindu.com/news/national/karnataka/rural-employment-guarantee-raised-from-125-to-175-days-amid-drought-in-kodagu-district-of-karnataka/article71881142.ece",
-      "summary": "Under the VB-G RAM G scheme, 375 types of work could be undertaken. Demand boxes had been placed at gram panchayat offices through which rural workers could submit requests for employment",
-      "published_at": "Sat, 02 Jan 2027 09:19:21 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/haxi4u/article71882586.ece/alternates/LANDSCAPE_1200/Karnataka-generG2QGITGGF.4.jpg.jpg",
+      "raw_id": "81d4d51d8314958ba7",
+      "title": "Trade agreements to create more jobs, says PM Modi at Rozgar Mela",
+      "url": "https://www.thehindu.com/news/national/indias-trade-deals-mean-markets-abroad-jobs-at-home-pm-modi/article71882824.ece",
+      "summary": "The Prime Minister said since the beginning of Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY) 16 months ago, nearly 50 lakh new jobs have been created in the private sector",
+      "published_at": "Sat, 02 Jan 2027 20:42:50 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/mjsb75/article71882832.ece/alternates/LANDSCAPE_1200/PTI01_02_2027_000105B.jpg",
       "suggested_category": "",
       "priority_discovery": false,
       "source": {
@@ -434,12 +459,10 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "States & Local": 1,
-          "Economy & Employment": 5
+          "Economy & Employment": 8
         },
         "candidate_categories": [
-          "Economy & Employment",
-          "States & Local"
+          "Economy & Employment"
         ]
       }
     },
@@ -514,17 +537,17 @@
       }
     },
     {
-      "raw_id": "ebdd1ca73183742f23",
-      "title": "Malkajgiri Police step up drive against child labour, trafficking",
-      "url": "https://www.thehindu.com/news/cities/Hyderabad/malkajgiri-police-step-up-drive-against-child-labour-trafficking/article71876482.ece",
-      "summary": "Commissioner B. Sumathi calls for coordinated rescue and rehabilitation, warns establishments of prosecution for employing children illegally",
-      "published_at": "Sat, 02 Jan 2027 00:24:11 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/dqf3in/article71881328.ece/alternates/LANDSCAPE_1200/_DSC4009.JPG",
-      "suggested_category": "",
+      "raw_id": "ca1f5733322df7aeb0",
+      "title": "Why is the GI amendment Bill in focus amid EU trade talks | Explained",
+      "url": "https://www.thehindu.com/business/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks/article71882646.ece",
+      "summary": "What does a Geographical Indication protect? What are the major changes proposed to the 1999 Act? Why does the Bill matter to the India–EU GI negotiations? How will India recognise and protect European GIs? How can Indian GIs get protection in European markets? What happened during the Rajya Sabha debate? What happens next?",
+      "published_at": "Sat, 02 Jan 2027 17:16:30 +0530",
+      "image_url": "https://th-i.thgim.com/public/news/national/6a2xtb/article71882656.ece/alternates/LANDSCAPE_1200/iStock-1327355513.jpg",
+      "suggested_category": "International & Geopolitics",
       "priority_discovery": false,
       "source": {
-        "id": "the-hindu-national",
-        "name": "The Hindu — National",
+        "id": "the-hindu-international",
+        "name": "The Hindu - International",
         "type": "mainstream",
         "selection_group": "established",
         "ownership": "The Hindu Group"
@@ -539,10 +562,14 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Economy & Employment": 4
+          "Governance & Administration": 4,
+          "Economy & Employment": 5,
+          "International & Geopolitics": 8
         },
         "candidate_categories": [
-          "Economy & Employment"
+          "Economy & Employment",
+          "Governance & Administration",
+          "International & Geopolitics"
         ]
       }
     },
@@ -683,41 +710,6 @@
         "candidate_categories": [
           "Economy & Employment",
           "International & Geopolitics"
-        ]
-      }
-    },
-    {
-      "raw_id": "cdefe79abc1c99aa74",
-      "title": "Plan for a bus terminus threatens Kancheepuram’s Bhaktavatsalam Polytechnic campus in TN",
-      "url": "https://www.thenewsminute.com/tamil-nadu/plan-for-a-bus-terminus-threatens-kancheepurams-bhaktavatsalam-polytechnic-campus-in-tn",
-      "summary": "A six-decade-old polytechnic college, a proposed modern bus terminus, and a maze of conflicting revenue classifications have converged into a bitter, multi-front legal dispute between the Tamil Nadu government and the Bhaktavatsalam Educational Trust in Kancheepuram. At the heart of the conflict is a prime parcel of land abutting the Chennai-Bengaluru Highway, where the state’s push to build a Rs 35-crore Class-A bus stand to ease the town's traffic congestion has collided head-on with the campus infrastructure of Bhaktavatsalam Polytechnic College. This has led to allegations of overnight fencing, threats of land takeover, and backchannel political pressure. Founded in 1958, Bhaktavatsalam Polytechnic is a government-aided institution that enrols about 1,100 students a year — with over 1,000 currently midway through their diploma programmes. The college says it faces an immediate threat of potential eviction and demolition of key campus infrastructure. Following the Supreme Court’s dismissal of the Trust’s appeal on the 19.34 acres classified as poramboke land (government land) in August 2026, the state now has a clear path to begin construction on 10 unbuilt acres and pursue evic",
-      "published_at": "Sat, 02 Jan 2027 06:12:50 +0000",
-      "image_url": "https://cf-images.assettype.com/thenewsminute/2027-01-02/trylxrqw/1b33b2ad-c3a5-411c-9426-d6d9ee063f89.jpg",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-news-minute",
-        "name": "The News Minute",
-        "type": "local",
-        "selection_group": "independent_social",
-        "ownership": "Independent regional digital newsroom"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "local"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "States & Local": 1,
-          "Society, Rights & Justice": 2
-        },
-        "candidate_categories": [
-          "Society, Rights & Justice",
-          "States & Local"
         ]
       }
     },
@@ -884,41 +876,6 @@
           "States & Local": 8
         },
         "candidate_categories": [
-          "States & Local"
-        ]
-      }
-    },
-    {
-      "raw_id": "0b2da1a2a1d0e734e6",
-      "title": "Andhra Deputy CM Pawan Kalyan asks Telangana to put Telugu interests above party on delimitation Bill",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-deputy-cm-pawan-kalyan-asks-telangana-to-put-telugu-interests-above-party-on-delimitation-bill/article71786087.ece",
-      "summary": "The Deputy Chief Minister says the Andhra Pradesh Reorganisation Act provided for more Assembly seats in both States, but the provision remains on paper",
-      "published_at": "Mon, 07 Dec 2026 15:13:13 +0530",
-      "image_url": "https://th-i.thgim.com/public/news/national/andhra-pradesh/hvhsqj/article71786439.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-07%20at%202.45.20%20PM.jpeg",
-      "suggested_category": "States & Local",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-states",
-        "name": "The Hindu - States",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "Governance & Administration": 4,
-          "States & Local": 8
-        },
-        "candidate_categories": [
-          "Governance & Administration",
           "States & Local"
         ]
       }
@@ -1091,83 +1048,217 @@
       }
     },
     {
-      "raw_id": "2bab6870c3bc3b5c46",
-      "title": "Israel Hell-Bent on Stalling US-Iran Ceasefire Bid",
-      "url": "https://www.newsclick.in/israel-hell-bent-stalling-us-iran-ceasefire-bid",
-      "summary": "Israel's attacks on Iran and Lebanon continue unabated, voices against it grow louder worldwide.",
-      "published_at": "Fri, 10 Apr 2026 12:22:51 +0530",
+      "raw_id": "05fad221f32b133a0c",
+      "title": "Chennai entrepreneur Vardhman Jain donates 121 kg gold ornaments worth ₹207.6 crore to Tirumala temple",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/chennai-entrepreneur-vardhman-jain-donates-121-kg-gold-ornaments-worth-2076-crore-to-tirumala-temple/article71746271.ece",
+      "summary": "Vardhman Jain says he funded the 121 kg gold donation to Tirumala from the proceeds of selling his company to a New York-based private equity firm",
+      "published_at": "Fri, 27 Nov 2026 10:47:52 +0530",
+      "image_url": "https://th-i.thgim.com/public/news/national/andhra-pradesh/fgblty/article71746380.ece/alternates/LANDSCAPE_1200/Temple.jpeg",
+      "suggested_category": "States & Local",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-states",
+        "name": "The Hindu - States",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "States & Local": 8
+        },
+        "candidate_categories": [
+          "States & Local"
+        ]
+      }
+    },
+    {
+      "raw_id": "ff9848056e0208d4bb",
+      "title": "In 12 states, NGO Pratham’s Second Chance Programme is helping women school dropouts appear for their Class X Board exams",
+      "url": "https://www.thehindu.com/news/national/in-12-states-ngo-prathams-second-chance-programme-is-helping-women-school-dropouts-appear-for-their-class-x-board-exams/article71733510.ece",
+      "summary": "As a significant percentage of older girls and women in India have not completed secondary education, this 14-year-old initiative focuses on helping them restart their educational journey and direct it towards earning a livelihood",
+      "published_at": "Mon, 23 Nov 2026 12:43:17 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/743asa/article71733561.ece/alternates/LANDSCAPE_1200/ranpurodisha.jpg",
+      "suggested_category": "States & Local",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-states",
+        "name": "The Hindu - States",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "States & Local": 8,
+          "Society, Rights & Justice": 5
+        },
+        "candidate_categories": [
+          "Society, Rights & Justice",
+          "States & Local"
+        ]
+      }
+    },
+    {
+      "raw_id": "6004c6ee278a6ef60b",
+      "title": "Cricket’s greatest theatre must not fail its leading ladies",
+      "url": "https://www.thehindu.com/sport/cricket/crickets-greatest-theatre-must-not-fail-its-leading-ladies/article71880911.ece",
+      "summary": "The sport’s governing body should seriously consider Smriti Mandhana’s idea of a separate window for a women’s World Test championship. Female cricketers should not be denied the opportunity to compete in a tournament showcasing the classical format on the biggest stage",
+      "published_at": "Fri, 01 Jan 2027 20:32:00 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/49n6mb/article71880906.ece/alternates/LANDSCAPE_1200/TH02-LORDS.jpg",
+      "suggested_category": "Sports",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-sport",
+        "name": "The Hindu - Sport",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Sports": 15
+        },
+        "candidate_categories": [
+          "Sports"
+        ]
+      }
+    },
+    {
+      "raw_id": "2f80bfa4a493465b46",
+      "title": "It has been a rollercoaster ride for India in sport in 2026",
+      "url": "https://www.thehindu.com/sport/it-has-been-a-rollercoaster-ride-for-india-in-sport-in-2026/article71872548.ece",
+      "summary": "From the highs of the men’s T20 World Cup triumph and the hockey teams performing exceptionally well at the Asiad to the low of Gukesh losing the chess World Championship the year has had it all",
+      "published_at": "Wed, 30 Dec 2026 17:38:20 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/3779ng/article71872660.ece/alternates/LANDSCAPE_1200/DSC_6283.jpg",
+      "suggested_category": "Sports",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-sport",
+        "name": "The Hindu - Sport",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Sports": 14
+        },
+        "candidate_categories": [
+          "Sports"
+        ]
+      }
+    },
+    {
+      "raw_id": "f2e83e80564bb6febf",
+      "title": "Can Manas Dhamne quench Indian tennis’ singles thirst?",
+      "url": "https://www.thehindu.com/sport/tennis/can-manas-dhamne-quench-indian-tennis-singles-thirst/article71877774.ece",
+      "summary": "The teenager’s accomplishments have been modest thus far, but he is highly rated and has been receiving wholesome backing from global sports company IMG. After spending 2026 transitioning from Futures to Challengers, he hopes to scale up, with former Australian Open champion Thomas Johansson as coach and mentor",
+      "published_at": "Fri, 01 Jan 2027 00:05:06 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/tz23re/article71877767.ece/alternates/LANDSCAPE_1200/DSC_2113.JPG",
+      "suggested_category": "Sports",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-sport",
+        "name": "The Hindu - Sport",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Sports": 13
+        },
+        "candidate_categories": [
+          "Sports"
+        ]
+      }
+    },
+    {
+      "raw_id": "3c893d1523617f1fd6",
+      "title": "India need to find rhythm of T20 cricket, play aggressively: Mandhana",
+      "url": "https://www.thehindu.com/sport/cricket/india-need-to-find-rhythm-of-t20-cricket-play-aggressively-mandhana/article71877732.ece",
+      "summary": "India suffered a 1-2 defeat to South Africa in the just-concluded three-match women's T20I series after taking a 1-0 lead",
+      "published_at": "Thu, 31 Dec 2026 23:31:27 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/3fn8yq/article71877758.ece/alternates/LANDSCAPE_1200/IMG_TH08SMRITI_2_1_N9GKOOD1.jpg",
+      "suggested_category": "Sports",
+      "priority_discovery": false,
+      "source": {
+        "id": "the-hindu-sport",
+        "name": "The Hindu - Sport",
+        "type": "mainstream",
+        "selection_group": "established",
+        "ownership": "The Hindu Group"
+      },
+      "selection_signals": {
+        "dynamic_rank_score": 16,
+        "observed_report_count": 1,
+        "distinct_source_count": 1,
+        "distinct_source_types": [
+          "mainstream"
+        ],
+        "social_attention_score": 0,
+        "rationale": "retained through source-balanced review",
+        "category_candidate_scores": {
+          "Sports": 13
+        },
+        "candidate_categories": [
+          "Sports"
+        ]
+      }
+    },
+    {
+      "raw_id": "3ec1e0d856984c4270",
+      "title": "Hockey: Punjab set to host men’s junior World Cup",
+      "url": "https://www.thehindu.com/sport/hockey/punjab-set-to-host-mens-junior-world-cup/article71883905.ece",
+      "summary": "",
+      "published_at": "Sat, 02 Jan 2027 19:30:44 +0530",
       "image_url": "",
-      "suggested_category": "",
+      "suggested_category": "Sports",
       "priority_discovery": false,
       "source": {
-        "id": "newsclick",
-        "name": "Newsclick",
-        "type": "independent",
-        "selection_group": "independent_social",
-        "ownership": "Independent digital news publication"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "independent"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "International & Geopolitics": 4
-        },
-        "candidate_categories": [
-          "International & Geopolitics"
-        ]
-      }
-    },
-    {
-      "raw_id": "e633d0ec8ee953cdc3",
-      "title": "Cuba is Not a Piece of Cake, Says Ambassador on US Threat",
-      "url": "https://www.newsclick.in/cuba-not-piece-cake-says-ambassador-us-threat",
-      "summary": "The Cuban Ambassador lashes out on the US–Israel War, the Iran crisis and the politics of Western blockades that generates untold human suffering.",
-      "published_at": "Wed, 01 Apr 2026 12:20:54 +0530",
-      "image_url": "",
-      "suggested_category": "",
-      "priority_discovery": false,
-      "source": {
-        "id": "newsclick",
-        "name": "Newsclick",
-        "type": "independent",
-        "selection_group": "independent_social",
-        "ownership": "Independent digital news publication"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 20,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "independent"
-        ],
-        "social_attention_score": 0,
-        "rationale": "includes local or independent reporting",
-        "category_candidate_scores": {
-          "International & Geopolitics": 4
-        },
-        "candidate_categories": [
-          "International & Geopolitics"
-        ]
-      }
-    },
-    {
-      "raw_id": "f6f20d9ef458a8f436",
-      "title": "Did U.S. strikes on Cuba cross the line under International Law | Explained",
-      "url": "https://www.thehindu.com/news/international/did-us-strikes-on-cuba-cross-the-line-under-international-law-explained/article71879514.ece",
-      "summary": "Did the strikes violate the UN Charter? What does customary law say about force and weapons? Do regional pacts limit Washington? Did Trump need congressional approval? Can anyone hold Washington accountable?",
-      "published_at": "Fri, 01 Jan 2027 13:47:45 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/7qiic2/article71879550.ece/alternates/LANDSCAPE_1200/Washington_Cuba_US__8383.jpg",
-      "suggested_category": "International & Geopolitics",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-international",
-        "name": "The Hindu - International",
+        "id": "the-hindu-sport",
+        "name": "The Hindu - Sport",
         "type": "mainstream",
         "selection_group": "established",
         "ownership": "The Hindu Group"
@@ -1182,27 +1273,25 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Governance & Administration": 4,
-          "International & Geopolitics": 12
+          "Sports": 12
         },
         "candidate_categories": [
-          "Governance & Administration",
-          "International & Geopolitics"
+          "Sports"
         ]
       }
     },
     {
-      "raw_id": "a6eea42b51d6eae8d9",
-      "title": "Turkey expects U.S. to start lifting sanctions, restrictions as Russian-made S-400s removed",
-      "url": "https://www.thehindu.com/news/international/turkey-expects-us-to-start-lifting-sanctions-restrictions-as-russian-made-s-400s-removed/article71878823.ece",
-      "summary": "Washington ⁠had said the Russian-made defence systems received by Ankara in 2019 ⁠posed a security risk to its F-35 jets and U.S. law still bars Turkey from rejoining Lockheed Martin’s joint jet programme or buying them as long as it possesses the system",
-      "published_at": "Fri, 01 Jan 2027 05:44:44 +0530",
-      "image_url": "",
-      "suggested_category": "International & Geopolitics",
+      "raw_id": "3a716686afabf227c1",
+      "title": "Indian Super League: I have pushed myself as much as possible, says Sunil Chhetri",
+      "url": "https://www.thehindu.com/sport/football/i-have-pushed-myself-as-much-as-possible-says-sunil-chhetri/article71883875.ece",
+      "summary": "",
+      "published_at": "Sat, 02 Jan 2027 19:25:17 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/1383ip/article71883881.ece/alternates/LANDSCAPE_1200/_DSC6645.JPG",
+      "suggested_category": "Sports",
       "priority_discovery": false,
       "source": {
-        "id": "the-hindu-international",
-        "name": "The Hindu - International",
+        "id": "the-hindu-sport",
+        "name": "The Hindu - Sport",
         "type": "mainstream",
         "selection_group": "established",
         "ownership": "The Hindu Group"
@@ -1217,27 +1306,25 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Governance & Administration": 1,
-          "International & Geopolitics": 12
+          "Sports": 12
         },
         "candidate_categories": [
-          "Governance & Administration",
-          "International & Geopolitics"
+          "Sports"
         ]
       }
     },
     {
-      "raw_id": "f385ba49a0f8f29be2",
-      "title": "Trump announces Lee Zeldin as acting U.S. Ambassador to the UN",
-      "url": "https://www.thehindu.com/news/international/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un/article71878013.ece",
-      "summary": "Mr. Zeldin replaces ‌Michael ⁠Waltz, whom Mr. Trump earlier ⁠this month chose as the third White House Press Secretary of his second term",
-      "published_at": "Fri, 01 Jan 2027 04:58:26 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/docsvx/article71878023.ece/alternates/LANDSCAPE_1200/Trump_UN_Ambassador__7843.jpg",
-      "suggested_category": "International & Geopolitics",
+      "raw_id": "7bdec062ff6e77a669",
+      "title": "Vijay Hazare Trophy: Punjab coach believes hunger most important for any player, team",
+      "url": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-punjab-coach-amit-uniyal/article71883756.ece",
+      "summary": "Punjab gears up to face Andhra in the Vijay Hazare Trophy quarterfinal on January 3, 2027",
+      "published_at": "Sat, 02 Jan 2027 19:18:43 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/ps8gen/article71883857.ece/alternates/LANDSCAPE_1200/_DSC9773.JPG",
+      "suggested_category": "Sports",
       "priority_discovery": false,
       "source": {
-        "id": "the-hindu-international",
-        "name": "The Hindu - International",
+        "id": "the-hindu-sport",
+        "name": "The Hindu - Sport",
         "type": "mainstream",
         "selection_group": "established",
         "ownership": "The Hindu Group"
@@ -1252,25 +1339,25 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "International & Geopolitics": 12
+          "Sports": 12
         },
         "candidate_categories": [
-          "International & Geopolitics"
+          "Sports"
         ]
       }
     },
     {
-      "raw_id": "129b51f11c7d9657f7",
-      "title": "Nigeria recalls UN envoy over Cuba remarks",
-      "url": "https://www.thehindu.com/news/international/nigeria-recalls-un-envoy-over-cuba-remarks/article71880257.ece",
-      "summary": "The statement did not reference the remarks by Ambassador Jimoh Ibrahim, but Nigerian media reported he had condemned the strikes on Havana as a violation of international law",
-      "published_at": "Fri, 01 Jan 2027 18:48:10 +0530",
-      "image_url": "https://th-i.thgim.com/public/news/rrro85/article71880423.ece/alternates/LANDSCAPE_1200/Ambassador%20Jimoh%20Ibrahim.jpg",
-      "suggested_category": "International & Geopolitics",
+      "raw_id": "08ce6a61b255ceaca8",
+      "title": "India vs Zimbabwe ODIs: I had to abide by team decision, says Shreyas on being benched for the Sri Lanka series",
+      "url": "https://www.thehindu.com/sport/cricket/india-vs-zimbabwe-odis-i-had-to-abide-by-team-decision-says-shreyas-on-being-benched-for-the-sri-lanka-series/article71883575.ece",
+      "summary": "",
+      "published_at": "Sat, 02 Jan 2027 18:49:06 +0530",
+      "image_url": "https://th-i.thgim.com/public/incoming/s4t6bg/article71883665.ece/alternates/LANDSCAPE_1200/PTI01_01_2027_000448A.jpg",
+      "suggested_category": "Sports",
       "priority_discovery": false,
       "source": {
-        "id": "the-hindu-international",
-        "name": "The Hindu - International",
+        "id": "the-hindu-sport",
+        "name": "The Hindu - Sport",
         "type": "mainstream",
         "selection_group": "established",
         "ownership": "The Hindu Group"
@@ -1285,111 +1372,10 @@
         "social_attention_score": 0,
         "rationale": "retained through source-balanced review",
         "category_candidate_scores": {
-          "Governance & Administration": 1,
-          "International & Geopolitics": 10
+          "Sports": 12
         },
         "candidate_categories": [
-          "Governance & Administration",
-          "International & Geopolitics"
-        ]
-      }
-    },
-    {
-      "raw_id": "1f68e774c40afb76ed",
-      "title": "Iran to host regional summit as U.S. weighs new attacks",
-      "url": "https://www.thehindu.com/news/international/iran-to-host-regional-summit-as-us-weighs-new-attacks/article71879716.ece",
-      "summary": "Mediators Qatar and Pakistan are expected to take part, as well as other countries involved in diplomatic efforts during the war, Iran's Foreign Ministry spokesman said;the exact date of the meeting was not specified",
-      "published_at": "Fri, 01 Jan 2027 15:24:04 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/9r7lfz/article71879755.ece/alternates/LANDSCAPE_1200/2026-04-05T170243Z_57325735_RC23JKAM7M34_RTRMADP_3_IRAN-CRISIS.JPG",
-      "suggested_category": "International & Geopolitics",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-international",
-        "name": "The Hindu - International",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "International & Geopolitics": 10
-        },
-        "candidate_categories": [
-          "International & Geopolitics"
-        ]
-      }
-    },
-    {
-      "raw_id": "cb30b39dc5f6745864",
-      "title": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
-      "url": "https://www.thehindu.com/news/international/cuba-signals-potential-for-dialogue-after-us-strikes-as-havana-sees-increased-military-presence/article71878850.ece",
-      "summary": "The next steps for evacuating U.S. Embassy staff are unclear, and Cuban Deputy Foreign Minister Cossío said that he was unaware of any plans by the U.S. government to send a military plane to evacuate embassy personnel",
-      "published_at": "Fri, 01 Jan 2027 07:30:00 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/30cv42/article71878852.ece/alternates/LANDSCAPE_1200/APTOPIX_Cuba_US_35142.jpg",
-      "suggested_category": "International & Geopolitics",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-international",
-        "name": "The Hindu - International",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "International & Geopolitics": 10
-        },
-        "candidate_categories": [
-          "International & Geopolitics"
-        ]
-      }
-    },
-    {
-      "raw_id": "19c3201f0fe9b9543c",
-      "title": "Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
-      "url": "https://www.thehindu.com/news/international/eisenkot-says-iran-strikes-target-nuclear-capacity-seek-long-term-change/article71882530.ece",
-      "summary": "Eisenkot, less than a month into the job, said he agreed on the strikes with U.S. President Donald Trump after Washington concluded that diplomacy had “run its course” on Iran",
-      "published_at": "Sat, 02 Jan 2027 09:28:05 +0530",
-      "image_url": "https://th-i.thgim.com/public/incoming/3kmiuw/article71882531.ece/alternates/LANDSCAPE_1200/2026-12-28T100017Z_1843953234_HP1EMCM1R9B0K_RTRMADP_3_USA-TRUMP.JPG",
-      "suggested_category": "International & Geopolitics",
-      "priority_discovery": false,
-      "source": {
-        "id": "the-hindu-international",
-        "name": "The Hindu - International",
-        "type": "mainstream",
-        "selection_group": "established",
-        "ownership": "The Hindu Group"
-      },
-      "selection_signals": {
-        "dynamic_rank_score": 16,
-        "observed_report_count": 1,
-        "distinct_source_count": 1,
-        "distinct_source_types": [
-          "mainstream"
-        ],
-        "social_attention_score": 0,
-        "rationale": "retained through source-balanced review",
-        "category_candidate_scores": {
-          "International & Geopolitics": 9
-        },
-        "candidate_categories": [
-          "International & Geopolitics"
+          "Sports"
         ]
       }
     }
